@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A) , (B) , (C) , or (D) on your answer
+sheet.
 101. Dr. Braun will write ------- letters only for interns who master every task expected of a junior copy editor.
 (A) recommends
 (B) recommendation
@@ -127,7 +124,7 @@ bonuses.
 (B) during
 (C) following
 (D) regarding
-124. This year’s company retreat will focus on techniques that help people think more
+124. This year’s company retreat will focus on techniques that help people think more -------.
 (A) create
 (B) creative
 (C) creativity
@@ -171,17 +168,11 @@ choices for each question are given below the text. Select the best answer to co
 
 Questions 131-134 refer to the following press release.
 
-Cecil Munrow, founder and president of Munrow’s, Liverpool’s largest retail clothier, announced that he ------- £4,000
+Cecil Munrow, founder and president of Munrow’s, Liverpool’s largest retail clothier, announced that he (131)------- £4,000
 to the city’s new community center. The funds derive from the sale of tickets to a party held last night at his
-company’s -------. Mr. Munrow will present a check to the center
-1 *5 A.
-tomorrow at its opening ceremony. ------- the past twenty years, Mr. Munrow has organized several fund-raising events
-for charitable institutions and community services, .
-
-134. (A) The opening ceremony will begin at 10:00 A.M.
-(B) The community center offers classes for adults and children.
-(C) Last night’s event was the most successful thus far.
-(D) Mr. Munrow plans to open a new location in London next year.
+company’s (132)-------. Mr. Munrow will present a check to the center tomorrow at its opening ceremony.
+(133)------- the past twenty years, Mr. Munrow has organized several fund-raising events
+for charitable institutions and community services. (134)-------.
 
 131. (A) will donate
 (B) donated
@@ -198,20 +189,20 @@ for charitable institutions and community services, .
 (C) Between
 (D) Beneath
 
+134. (A) The opening ceremony will begin at 10:00 A.M.
+(B) The community center offers classes for adults and children.
+(C) Last night’s event was the most successful thus far.
+(D) Mr. Munrow plans to open a new location in London next year.
+
 Questions 135-138 refer to the following notice.
 
 WXO Radio Turns 50!
-On February 3 WXO Radio will celebrate its fiftieth anniversary. That’s half a century of stimulating ®ver years’ we
-TOR" our listeners breaking news, thought-provoking stories, and popular music from around the world. Now we invite you
-to celebrate with us during an open house from 5:00 P.M. to 6:30 P.M. on February 3 at our Eighth Street studio. Take a
-tour and see some of the behind-the-scenes magic. Watch a demonstration of our digital audio equipment. -TZ—-. The open
-house is free, but registration is required. We hope you can join us for this occasion.
-
-137. (A) We plan to merge with another local radio station next year.
-(B) You can even meet some of your favorite broadcasters.
-(C) This is the first event in our February schedule.
-(D) This station continues to be a vital part of your community.
-24
+On February 3 WXO Radio will celebrate its fiftieth anniversary. That’s half a century of stimulating (135)-------.
+Over the years, we (136)------- our listeners breaking news, thought-provoking stories, and popular music from around
+the world. Now we invite you to celebrate with us during an open house from 5:00 P.M. to 6:30 P.M. on February 3 at our
+Eighth Street studio. Take a tour and see some of the behind-the-scenes magic. Watch a demonstration of our digital
+audio equipment. (137)-------. The open house is free, but registration is required. We hope you can join us for this
+(138)------- occasion.
 
 135. (A) concerts
 (B) discussions
@@ -223,6 +214,11 @@ house is free, but registration is required. We hope you can join us for this oc
 (C) will offer
 (D) have offered
 
+137. (A) We plan to merge with another local radio station next year.
+(B) You can even meet some of your favorite broadcasters.
+(C) This is the first event in our February schedule.
+(D) This station continues to be a vital part of your community.
+
 138. (A) special
 (B) specialize
 (C) especially
@@ -230,12 +226,12 @@ house is free, but registration is required. We hope you can join us for this oc
 
 Questions 139-142 refer to the following article.
 
-June 8—Today the Bratton City Council approved an agreement with KGRM Enterprises. Under the agreement, KGRM (139)
-------- the 22-acre lot on Mueller Street. The proposal calls for building both offices and retail stores on the site.
-Bratton’s mayor, Keith Wercler, says he welcomes the ------- 140. opportunities this project will bring to the area. “We
+June 8—Today the Bratton City Council approved an agreement with KGRM Enterprises. Under the agreement, KGRM (139)-------
+the 22-acre lot on Mueller Street. The proposal calls for building both offices and retail stores on the site.
+Bratton’s mayor, Keith Wercler, says he welcomes the (140)------- opportunities this project will bring to the area. “We
 expect the project to create 700 permanent full-time jobs,” he said. “I am glad it was finally approved after so many
-postponements.” ------- KGRM spokesperson Katie Cornyn expects the project will take five years to complete, yet
-cautions that setbacks may still occur. “We’ve provided the council our best -------, ^ut it s not possible to foresee
+postponements.” (141)------- KGRM spokesperson Katie Cornyn expects the project will take five years to complete, yet
+cautions that setbacks may still occur. “We’ve provided the council our best (142)-------, but it's not possible to foresee
 all issues that may arise,” Cornyn said.
 
 139. (A) to develop
@@ -454,7 +450,9 @@ We provide
 
 Questions 160-162 refer to the following job advertisement.
 
-(http://www.youronlinejobfinder.com J ►Your Online ob Finder/^ Work for the best!
+(http://www.youronlinejobfinder.com
+Your Online ob Finder
+Work for the best!
 Other companies ask their salespeople to make countless calls to potential customers who are not expecting to be
 contacted. At AJQ Insurance, customers call us for their insurance needs! Our insurance sales associates take only
 inbound sales calls from interested potential policyholders. These positions are free from the pressure of selling on
@@ -992,6 +990,7 @@ Thanks again, Leo Contreras, Cordova Preservation Society Community Organizer
 Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
 your work.
 
+TEST 2
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -1000,7 +999,7 @@ separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
 sentence. Select the best answer to complete the sentence. Then mark the letter (A) , (B) , (C) , or (D) on your answer
-sheet
+sheet.
 101. The travel ------- will be processed as soon as they are received.
 (A) document
 (B) documents
@@ -1061,7 +1060,7 @@ sheet
 (B) transporting
 (C) transports
 (D) transported
-113. According to experts, Flash Maxe dishwashing detergent consistently delivers results.
+113. According to experts, Flash Maxe dishwashing detergent consistently delivers ------- results.
 (A) exceptionally
 (B) exceptional
 (C) exception
@@ -1168,10 +1167,11 @@ Date: Friday, 2 November 9:49 P.M.
 Subject: Web site inquiry
 Dear Mr. Campion:
 Thank you for your recent comment on our Web site about the instruction manual for the BX2000 miniature camera. We agree
-with you ------- the instructions for uploading pictures to a mobile I ul ■ phone are potentially confusing. -------.
-Our documentation team has -yrx- revised the section to clarify the type of cable and software needed in order to
-transfer pictures from your camera. You can find the ------- version of the manual in the Product Information section of
-our Web site, or we 134. can send you a print version in the mail if you prefer. Delivery usually takes 1 to 2 weeks.
+with you (131)------- the instructions for uploading pictures to a mobile I ul ■ phone are potentially confusing.
+(132)-------.
+Our documentation team has (133)------- revised the section to clarify the type of cable and software needed in order to
+transfer pictures from your camera. You can find the (134)------- version of the manual in the Product Information section of
+our Web site, or we can send you a print version in the mail if you prefer. Delivery usually takes 1 to 2 weeks.
 Sincerely,
 Madoka Kanemitsu
 Customer service representative
@@ -1182,15 +1182,15 @@ Takada Camera Company
 (C) what
 (D) of
 
-133. (A) instead
-(B) likewise
-(C) therefore
-(D) nevertheless
-
 132. (A) The BX2000 camera is one of our top-selling models.
 (B) Instruction manuals can be downloaded from our Web site.
 (C) We received similar feedback from other customers.
 (D) We are always looking for talented staff to join our team.
+
+133. (A) instead
+(B) likewise
+(C) therefore
+(D) nevertheless
 
 134. (A) original
 (B) updated
@@ -1302,7 +1302,7 @@ From: Amar Hadi, 555-0174
 To: Wendy Sorenson
 Monday, September 19, 10:48 A.M.
 
-Wendy, wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww is almost dead. I left my power cord at the office. Could you call my next sales client and
+Wendy, my computer battery is almost dead. I left my power cord at the office. Could you call my next sales client and
 tell her I'll be about 30 minutes late? Driving back to the office to get the cord now.
 
 147. Why did Mr. Hadi send the text message to Ms. Sorenson?
@@ -1907,11 +1907,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A) , (B) , (C) , or (D) on your answer
+sheet.
 101. All shelves in the holiday merchandise section need to remain ------- stocked.
 (A) full
 (B) fully
@@ -2899,11 +2896,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet. 110
+sentence. Select the best answer to complete the sentence. Then mark the letter (A) , (B) , (C) , or (D) on your answer
+sheet.
 101. Sales clerks at Sylla Bazaar receive additional pay when ------- work in the evening.
 (A) their
 (B) they
@@ -3873,11 +3867,8 @@ answer as many ques ions as p the time allowed.
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence, en mar e e e
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A) , (B) , (C) , or (D) on your answer
+sheet.
 101. Mr. Ashburton has been ------- recommended by all three of his references.
 (A) high
 (B) higher
