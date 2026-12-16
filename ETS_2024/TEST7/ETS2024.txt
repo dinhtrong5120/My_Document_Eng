@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Passengers must keep ------- boarding passes and luggage with them at all times.
 (A) their
 (B) his
@@ -178,10 +175,10 @@ Attachment: Logistics coordinator description
 Dear Ms. Richter,
 Thank you for coming to our office to interview for the assistant import manager position last week. We were impressed
 with your credentials and enthusiasm. (131) ------- we are moving ahead with another candidate, we would like to offer
-you a different position that just became available: logistics coordinator. -------. The attached document contains the
-detailed job description and pay rate. This -------
-132. 133. has not yet been posted publicly. If you are -------, please let me know by the end of this week.
-134.
+you a different position that just became available: logistics coordinator. (132) -------. The attached document
+contains the detailed job description and pay rate. This (133) -------
+ 133. has not yet been posted publicly. If you are (134) -------, please let me know by the end of this week.
+
 Sincerely,
 Watanu Sakamoto
 Human Resource Manager, RHN Imports
@@ -210,10 +207,11 @@ Questions 135-138 refer to the following notice.
 
 The Oakville Horticulture Club (135) ------- a plant sale on Saturday, 9 September. The sale will be held from 9:00 A.M.
 to 4:00 P.M. at the Oakville Community Centre at 478 Hill Avenue. There will be great deals on hanging baskets, grasses,
-and herbs. -------. We ------- have a delicious selection
-136. 137. of fruits and vegetables available for purchase. Enjoy live talks and demonstrations ------- the day. For more
+and herbs. (136) -------. We (137) ------- have a delicious selection
+ 137. of fruits and vegetables available for purchase. Enjoy live talks and demonstrations (138) ------- the day.
+For more
 information, visit the Oakville Horticulture Web site:
-138.
+
 www.oakvillehorticultureclub.co.uk/events.
 
 135. (A) host
@@ -240,10 +238,11 @@ Questions 139-142 refer to the following letter.
 
 July 2
 Dear Mr. Arakaki:
-I am writing to inform you of scheduled road maintenance on Briggs Avenue. Beginning on July 15, Briggs Avenue -------
-reduced to one lane from Elm Street to Bay Road. -------. Although
-139. 140. your ------- is not located in this section of Briggs Avenue, traffic on most of the street will move
-141.
+I am writing to inform you of scheduled road maintenance on Briggs Avenue. Beginning on July 15, Briggs Avenue
+(139) -------
+reduced to one lane from Elm Street to Bay Road. (140) -------. Although
+ 140. your (141) ------- is not located in this section of Briggs Avenue, traffic on most of the street will move
+
 more slowly than usual while work is being performed. You may (142) ------- consider advising your employees to take
 alternate routes to work during this time. The project is expected to be completed on or before October 22. Thank you
 for your cooperation and assistance.
@@ -279,9 +278,10 @@ Franklin Planetarium to Move Downtown
 home. Construction is underway on the downtown facility, part of a complex that includes the new Natural History Museum.
 Both (143) ------- are expected to open to the public next September.
 The current planetarium’s main attraction is a 300-seat theater, where visitors can view projections of stars and
-planets on the dome above. a larger theater, the new planetarium will feature an upgraded digital projection system.
--------. Visitors will be able ------- the night sky
-145. 146. more clearly and explore other planets and galaxies through new, interactive displays.
+planets on the dome above. (144) ------- a larger theater, the new planetarium will feature an upgraded digital
+projection system.
+(145) -------. Visitors will be able (146) ------- the night sky
+ 146. more clearly and explore other planets and galaxies through new, interactive displays.
 
 143. (A) trails
 (B) buildings

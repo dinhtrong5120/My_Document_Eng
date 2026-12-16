@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Before operating your handheld device, please ------- the enclosed cable to charge it.
 (A) plan
 (B) remain
@@ -174,9 +171,10 @@ Date: January 15
 Subject: Order update
 Dear Ms. Hahn,
 Your (131) ------- order of a red oak dining table and six matching chairs arrived at our store this morning. We would
-now like to arrange for the delivery of the ------- • p|ease call us at 517-555-0188 and ask ------- to Coleman Cobb,
-our delivery manager. -------.
-133. > y 134 Customer Service, Dellwyn Home Store
+now like to arrange for the delivery of the (132) ------- • p|ease call us at 517-555-0188 and ask (133) ------- to
+Coleman Cobb,
+our delivery manager. (134) -------.
+ > y 134 Customer Service, Dellwyn Home Store
 
 131. (A) specially
 (B) specialize
@@ -202,11 +200,11 @@ Questions 135-138 refer to the following advertisement.
 
 Keep Cool Service Contractors can bring you peace of mind. As part of an annual contract, we will service your
 air-conditioning system, ensuring your (135) ------- and comfort. This includes inspecting the system, making repairs as
-needed, and professionally cleaning your air ducts. -------, if
-136. necessary, we can replace your old air-conditioning system with a new, cost-efficient one.
-Our workers are highly qualified licensed technicians who stay up-to-date with ongoing training. -------. We promise you
-fair prices and professional work, ------- by our Keep Cool guarantee.
-137. 138.
+needed, and professionally cleaning your air ducts. (136) -------, if
+ necessary, we can replace your old air-conditioning system with a new, cost-efficient one.
+Our workers are highly qualified licensed technicians who stay up-to-date with ongoing training. (137) -------. We
+promise you fair prices and professional work, (138) ------- by our Keep Cool guarantee.
+ 138.
 Call 1-868-555-0129 for a free quote today.
 
 135. (A) safe
@@ -237,12 +235,13 @@ Date: March 6
 Subject: Information
 Dear Light Idea Customers,
 Light Idea is enacting a price increase on select energy-efficient products, effective April 17. Specific product
-pricing will -------. Please contact your sales representative for details and
+pricing will (139) -------. Please contact your sales representative for details and
 139 ■
 questions.
-The last date for ordering at current prices is April 16. All orders after this date will follow the new price list.
--------. Customers will be able to find this on our Web site.
-141.
+The last date for ordering at current prices is April 16. All orders (140) ------- after this date will follow the new
+price list.
+(141) -------. Customers will be able to find this on our Web site.
+
 We will continue to provide quality products and serv'ce to our valued customers. Thank you for your business.
 Sincerely,
 Arvin Squires

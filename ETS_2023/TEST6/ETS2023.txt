@@ -871,8 +871,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Mobile phone upgrades will be discounted with the ------- of a one-year service plan.
 (A) purchase
 (B) purchaser
@@ -933,7 +933,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) except
 (C) upon ,
 (D) for
-113. Da-Xia Ting is seeking a patent for the heat-exchange valve she ------- .
+113. Da-Xia Ting is seeking a patent for the heat-exchange valve she -------.
 (A) inventor
 (B) inventing
 (C) invented
@@ -943,7 +943,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) where
 (C) thus
 (D) yet
-115. A small water leak often leads to major problems if not fixed ------- .
+115. A small water leak often leads to major problems if not fixed -------.
 (A) immediately
 (B) especially
 (C) previously
@@ -953,12 +953,12 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) Within
 (C) During
 (D) Among
-117. The electrical work in the lobby today is not expected to interfere with normal business ------- .
+117. The electrical work in the lobby today is not expected to interfere with normal business -------.
 (A) operator
 (B) operates
 (C) operations
 (D) operational
-118. Because the accounting team worked so ------- ,the report was completed ahead of schedule.
+118. Because the accounting team worked so -------, the report was completed ahead of schedule.
 (A) securely
 (B) efficiently
 (C) respectively
@@ -978,7 +978,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) her own
 (C) she
 (D) herself
-122. Mr. Zasio will need to reschedule his appointment today as his train was unexpectedly ------- .
+122. Mr. Zasio will need to reschedule his appointment today as his train was unexpectedly -------.
 (A) delay
 (B) delays
 (C) delayed
@@ -1272,13 +1272,17 @@ environment.
 I see that your order was placed on October 21 and arrived on October 24. I hope that you have been pleased with the
 product thus far. Please remember that your purchase is covered by a three-year warranty. If you experience any issues
 with its operation, feel free to reach out to our customer service team at 1-800-555-0168.
-Would you mind taking two minutes to complete a brief survey? Your responses will enable US to learn more about our
+Would you mind taking two minutes to complete a brief survey? Your responses will enable us to learn more about our
 customers so that we can more effectively market our products and services. To access the survey, please visit our Web
 site at www.naturalspringgardenproducts.com/review.
 Sincerely,
 Ken Iwata
-Customer Support, Natural spring Garden Products
-159.
+Customer Support, Natural Spring Garden Products
+159. What is Mr. Foster asked to do?
+(A) Write an online review
+(B) Provide feedback
+(C) Confirm a delivery date
+(D) Update his address
 160. What product did Mr. Foster most likely purchase?
 (A) A water purifier
 (B) A bird feeder
@@ -1288,11 +1292,7 @@ Customer Support, Natural spring Garden Products
 (A) described
 (B) protected
 (C) continued
-(D) allowed What is Mr. Foster asked to do?
-(A) Write an online review
-(B) Provide feedback
-(C) Confirm a delivery date
-(D) Update his address 184
+(D) allowed
 Questions 162-164 refer to the following article.
 
 Home Style Clothing Line Debuts
@@ -1549,11 +1549,6 @@ live on Lefroy Street.
 (B) To seek permission from a property owner
 (C) To provide an explanation for a delay
 (D) To persuade a customer to switch Internet providers
-189. What can be concluded about Ms. Susilo?
-(A) She agreed to Ms. Mortimer's request.
-(B) She is employed by Raxconnect.
-(C) She plans to move to a different Glasgow neighborhood.
-(D) She produces video content for the Internet.
 187. What is suggested about Finnieston in the article?
 (A) It recently experienced power outages.
 (B) It houses Raxconnect's headquarters.
@@ -1564,6 +1559,11 @@ live on Lefroy Street.
 (B) Phase 2
 (C) Phase 3
 (D) Phase 4
+189. What can be concluded about Ms. Susilo?
+(A) She agreed to Ms. Mortimer's request.
+(B) She is employed by Raxconnect.
+(C) She plans to move to a different Glasgow neighborhood.
+(D) She produces video content for the Internet.
 190. What does the notice suggest about people who live on Lefroy street?
 (A) They will have access to a shuttle service to their homes.
 (B) They will receive free Internet service for one week,

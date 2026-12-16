@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. ------- your order is being processed, please call customer service with any questions.
 (A) Still
 (B) Either
@@ -175,23 +172,14 @@ Date: February 15
 Subject: Florence Shawn
 Hi Everyone, I have news to share about a (131) ------- in the human resources department. After nearly twenty years
 with Cometti Creative, Florence Shawn has decided to retire from the position of director of human resources.
-Our current senior manager of human resources, Makoto Ichise, will replace Ms. Shawn when she retires. Ms. Shawn (132)
-------- Mr. Ichise since he joined the company five years ago. Ms. Shawn’s (133) ------- day will be February 22. A
+Our current senior manager of human resources, Makoto Ichise, will replace Ms. Shawn when she retires. Ms. Shawn
+(132) ------- Mr. Ichise since he joined the company five years ago. Ms. Shawn’s (133) ------- day will be February 22.
+A
 retirement party will be held for her on that day
 at 4:00 P.M. in the Terey Lobby. (134) -------.
 Best,
 Yoreli Costa
 Director of Operations, Cometti Creative
-
-133. (A) last
-(B) original
-(C) flexible
-(D) alternate
-
-134. (A) Cometti Creative will hire a replacement soon.
-(B) We hope that you can all attend to wish her well.
-(C) Ms. Shawn was the first director of human resources at Cometti Creative.
-(D) The first project will be the creation of a talent development program.
 
 131. (A) difference
 (B) strategy
@@ -202,6 +190,16 @@ Director of Operations, Cometti Creative
 (B) is mentoring
 (C) will mentor
 (D) has been mentoring
+
+133. (A) last
+(B) original
+(C) flexible
+(D) alternate
+
+134. (A) Cometti Creative will hire a replacement soon.
+(B) We hope that you can all attend to wish her well.
+(C) Ms. Shawn was the first director of human resources at Cometti Creative.
+(D) The first project will be the creation of a talent development program.
 
 Questions 135-138 refer to the following advertisement.
 
@@ -237,10 +235,9 @@ Call 431-555-0168 to speak to an agent or visit www.lovittrealestate.ca for more
 
 Questions 139-142 refer to the following introduction.
 
-Welcome to “Distributing Your Savings.” This slide ------- is the third of a twelve-segment
-1 39B
-educational series called “Preparing for Retirement.” -------.
-140.
+Welcome to “Distributing Your Savings.” This slide (139) ------- is the third of a twelve-segment
+educational series called “Preparing for Retirement.” (140) -------.
+
 This series provides only (141) ------- advice. It should not replace the guidance of your investment planner. The
 series has been developed as background material to help you ask key questions when (142) ------- with your investment
 planner. We hope you find this information helpful.
@@ -383,14 +380,15 @@ Thank you for reserving a River Thames tour with us. We are eager to welcome you
 tour includes a luncheon served at 1:00 p.m. Please consult our Web site for a menu. Should you have any dietary
 restrictions and like to request a special meal, please contact our customer experience manager, Martin Tbrma, at least
 48 hours prior to your tour. This reservation also entitles you to a 10 percent discount on a walking tour by Edgerton
-Walking Tours—-just provide your confirmation code when booking.
+Walking Tours—just provide your confirmation code when booking.
 Name: Lewis Califf
 Purchase Date: 18 April
 Confirmation Code: H102057
 Tour Start: 1 May, 11:30 a.m.
 Quantity: 4
 Total: £180.00
-Payment: Credit card ending in 1037 Please note: Boarding ends 10 minutes before departure time. Tours cannot be
+Payment: Credit card ending in 1037
+Please note: Boarding ends 10 minutes before departure time. Tours cannot be
 rescheduled.
 
 
@@ -401,7 +399,8 @@ rescheduled.
 (D) It sells out quickly.
 154. How many tickets did Mr. Califf purchase?
 (A) 1
-(B) 3 (0 4
+(B) 3
+(C) 4
 (D) 7
 155. How can customers receive a discount on a walking tour?
 (A) By making a reservation online

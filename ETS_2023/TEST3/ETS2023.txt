@@ -5,14 +5,14 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Video game designers need a broad ------- of computer programming.
 (A) knowledge
 (B) known
 (C) knowing
 (D) know
-102. Concerning the item that was lost in transit, we will take responsibility for ------- .
+102. Concerning the item that was lost in transit, we will take responsibility for -------.
 (A) it
 (B) its
 (C) its own
@@ -53,7 +53,7 @@ five years.
 (B) Apparently
 (C) As expected
 (D) In contrast
-110. The process for estimating our yearly expenses is ------- , so we can start planning staffing for next year.
+110. The process for estimating our yearly expenses is -------, so we can start planning staffing for next year.
 (A) careless
 (B) full
 (C) entire
@@ -262,8 +262,8 @@ about their plans, filmgoers were not sure what to expect when the doors opened 
 there are now three theatres inside the complex instead of just one. (144) -------. On the one hand, filmgoers now have
 access to more of the independent films that Clairmont Cinema has long been proud of offering. On the other hand, these
 films are showing on very small screens. (145) -------, I felt like I was at home watching television. Still, the
-multiple offerings are fantastic, as is the new refreshment stand, so I encourage all film lovers to discover for (146)
-------- what the new Clairmont Cinema has to offer.
+multiple offerings are fantastic, as is the new refreshment stand, so I encourage all film lovers to discover for
+(146) ------- what the new Clairmont Cinema has to offer.
 143. (A) vague
 (B) flexible
 (C) joyful
@@ -295,16 +295,16 @@ planting the flowers, shrubs, and trees of their choice. We hope you participate
 garden!
 Sincerely,
 Moon Township Committee for Green Spaces
-148. What are families encouraged to do?
-(A) Use a community pool
-(B) Purchase flowers
-(C) Vote for township committee members
-(D) Help to plant a garden
 147. During which season of the year was the notice most likely written?
 (A) Winter
 (B) Spring
 (C) Summer
 (D) Autumn
+148. What are families encouraged to do?
+(A) Use a community pool
+(B) Purchase flowers
+(C) Vote for township committee members
+(D) Help to plant a garden
 Questions 149-150 refer to the following gift certificate.
 
 Sparkling Creek Coffeehouse & Grill
@@ -332,16 +332,16 @@ Onboarding
 Announce start dates Include information about social gathering to welcome new hires and allow them to meet company
 leaders Contact the Technology Team to create e-mail accounts D Prepare new ID badges and keys Prepare benefits packages
 (health insurance and retirement) Personally meet new hires upon their arrival
-152. What is one goal of the social gathering?
-(A) To meet managers
-(B) To learn about benefits
-(C) To receive identification documents
-(D) To begin training exercises
 151. What is the purpose of the checklist?
 (A) To announce a new e-mail system
 (B) To prepare for new employees
 (C) To assist people who are leaving a company
 (D) To notify trainers of a schedule
+152. What is one goal of the social gathering?
+(A) To meet managers
+(B) To learn about benefits
+(C) To receive identification documents
+(D) To begin training exercises
 Questions 153-154 refer to the following text-message chain.
 
 Lucy O’Malley (1:36 P.M.)
@@ -378,11 +378,6 @@ continues for more than two hours (for domesticflights) or three hours (for inte
 return to the gate, and passengers can get off the plane. Passengers will receive notifications at the gate every 30
 minutes regarding the status of the delay. These notifications will include the reasons for the delay and whether
 further amenities will be available such as meal or hotel vouchers.
-157. The word "status” in paragraph 1, line 7, is closest in meaning to
-(A) rank
-(B) lateness
-(C) condition
-(D) supervisor
 155. What is the purpose of the notice?
 (A) To apologize for a flight delay
 (B) To list in-flight beverage options
@@ -393,6 +388,11 @@ further amenities will be available such as meal or hotel vouchers.
 (B) If the flight is canceled due to poor visibility
 (C) If the flight is more than two hours long
 (D) If the plane temporarily returns to the gate "!•
+157. The word "status” in paragraph 1, line 7, is closest in meaning to
+(A) rank
+(B) lateness
+(C) condition
+(D) supervisor
 Questions 158-160 refer to the following article.
 
 MARIGOLD CITY (11 May)—The Marigold
@@ -459,11 +459,6 @@ Executive Director John Stojanowslci. “Her deep theatrical knowledge will help
 endeavors after the departure of Mr. Freeland and during the search for a permanent artistic director.” — [4] —. The
 board of directors is committed to taking its time in its search for a permanent artistic director. The board is
 pursuing candidates from across the country and expects the hiring process to take six to nine months.
-166. What is indicated about the hiring process for a permanent artistic director?
-(A) It should be completed within nine months.
-(B) Interviews will be conducted in six months.
-(C) Only local job candidates will be considered.
-(D) Successful candidates will have directing experience.
 164. What is suggested about the Itami Theater?
 (A) It focuses on new playwrights.
 (B) It is searching for a new costume designer.
@@ -474,6 +469,11 @@ pursuing candidates from across the country and expects the hiring process to ta
 (B) She is new to Itami Theater.
 (C) She performs different roles in her current job.
 (D) She is hiring new actors.
+166. What is indicated about the hiring process for a permanent artistic director?
+(A) It should be completed within nine months.
+(B) Interviews will be conducted in six months.
+(C) Only local job candidates will be considered.
+(D) Successful candidates will have directing experience.
 167. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? "She has
 directedthe plays Summer and Fall and Love and Other Adventures in the Snow."
 (A) [1]
@@ -493,11 +493,6 @@ marketing budget, contact Ms. Lin directly. Finally, Vladimir Ikram led a discus
 advertisements have been successful in the past and are cheaper than television. Digital advertisements were also
 considered. The final decision was to start with print advertisements in The Southtown Times. The next meeting will be
 on August 17.
-170. Who can provide information about the marketing budget?
-(A) Ms. Lin
-(B) Ms. Taylor
-(C) Mr. Ikram
-(D) Ms. Ivanova
 168. What does the company intend to do in the future?
 (A) Open a series of tea shops
 (B) Expand its product line
@@ -508,6 +503,11 @@ on August 17.
 (B) A factory supervisor
 (C) A store owner
 (D) A packaging designer
+170. Who can provide information about the marketing budget?
+(A) Ms. Lin
+(B) Ms. Taylor
+(C) Mr. Ikram
+(D) Ms. Ivanova
 171. Where will the products initially be advertised?
 (A) In a newspaper
 (B) In an online magazine
@@ -530,26 +530,26 @@ No,I’m not! I’m out making a delivery right now, but I’ll be back soon.You
 inside our building’s delivery entrance. Just putit back when you’re done so that I can findit the next time I need it.
 Joanne Matos (12:04 P.M.)
 No problem. Thanks!
-174. Where is Mr. Thomas most likely texting from?
-(A) The tent
-(B) The building entrance
-(C) His home
-(D) A delivery site
 172. Why did Ms. Matos begin the text-message chain?
 (A) She needs help locating something.
 (B) She is wondering what time Mr. Thomas will arrive.
 (C) She wants to know why the tent is up today.
 (D) She wants help putting up decorations.
-175. At 12:04 P.M., what does Ms. Matos most likely mean when she writes, "No problem”?
-(A) She will probably be finished soon.
-(B) She will meet Mr. Thomas at the entrance.
-(C) She will return an item to its original location.
-(D) She understands Ms. Nguyen's explanation.
 173. What will happen this afternoon?
 (A) There will be an outdoor event.
 (B) There will be a sale.
 (C) Ms. Nguyen will order a signboard.
 (D) Mr. Thomas will deliver an additional tent.
+174. Where is Mr. Thomas most likely texting from?
+(A) The tent
+(B) The building entrance
+(C) His home
+(D) A delivery site
+175. At 12:04 P.M., what does Ms. Matos most likely mean when she writes, "No problem”?
+(A) She will probably be finished soon.
+(B) She will meet Mr. Thomas at the entrance.
+(C) She will return an item to its original location.
+(D) She understands Ms. Nguyen's explanation.
 Questions 176-180 refer to the following schedule and review.
 
 Central Art Museum
@@ -581,21 +581,11 @@ room near the gift shop for a hands-on experience. During my first trip,the room
 Visitors took pictures of themselves, and for a small fee,Igot a printout of myself as ifI were holding a flag on the
 moon! Like the special exhibits,the activities at the interactive room change every month, so you will always find
 something new and interesting to do.
-179. What does Ms. Walsh recommend that readers do?
-(A) Take a guided tour of the museum
-(B) Call the museum for more information
-(C) Buy something at the museum gift shop
-(D) Participate in an activity at the museum
 176. According to the schedule, what would a visitor most likely see at the first special exhibit?
 (A) Shoes
 (B) Furniture
 (C) Radios
 (D) Paintings
-180. What exhibit did Ms. Walsh visit on the first trip to the museum?
-(A) Worldwide Fashion
-(B) Jeffrey Lamb: Naturalist
-(C) Humans in Art
-(D) Everyday Art
 177. What is indicated about the special exhibit in February?
 (A) It includes mostly paintings done by local artists.
 (B) It will end before the other exhibits listed on the Web site.
@@ -606,6 +596,16 @@ something new and interesting to do.
 (B) She wanted to see more of the museum.
 (C) She accidentally left an item at the museum.
 (D) She got a discount on a ticket.
+179. What does Ms. Walsh recommend that readers do?
+(A) Take a guided tour of the museum
+(B) Call the museum for more information
+(C) Buy something at the museum gift shop
+(D) Participate in an activity at the museum
+180. What exhibit did Ms. Walsh visit on the first trip to the museum?
+(A) Worldwide Fashion
+(B) Jeffrey Lamb: Naturalist
+(C) Humans in Art
+(D) Everyday Art
 Questions 181-185 refer to the following product information and form.
 
 Home Improvement Supply - Materials Overview
@@ -638,16 +638,6 @@ Project contract and deposit were received on April 1.
 (B) in a product catalog
 (C) In a store
 (D) In a newspaper advertisement
-184. What material will probably NOT be used to make the cabinets for the project?
-(A) Golden oak
-(B) Dark redwood
-(C) Black walnut
-(D) Synthetic laminate
-185. What is indicated about the marble and granite?
-(A) They are not eligible for a discount offer.
-(B) They are no longer being manufactured.
-(C) They are produced in limited colors.
-(D) They are very popular with customers.
 182. Who most likely completed the form?
 (A) An appliance repair person
 (B) A restaurant chef
@@ -658,6 +648,16 @@ Project contract and deposit were received on April 1.
 (B) Approval for work to begin
 (C) Proof of homeowner’s insurance
 (D) Decisions on two types of materials
+184. What material will probably NOT be used to make the cabinets for the project?
+(A) Golden oak
+(B) Dark redwood
+(C) Black walnut
+(D) Synthetic laminate
+185. What is indicated about the marble and granite?
+(A) They are not eligible for a discount offer.
+(B) They are no longer being manufactured.
+(C) They are produced in limited colors.
+(D) They are very popular with customers.
 Questions 186-190 refer to the following article, Web page, and review.
 
 Alexandria’s Restaurant Showcase
@@ -694,21 +694,11 @@ Nori Sato
 Ihighly recommend Fresh Fish Grill.It was my first time eating there, and not only was the food excellent,but the staff
 was welcoming and efficient.I had some clients in town and was lucky enough to get a reservation on the last day of the
 restaurant showcase.We all really enjoyed the experience.I would gladly take clients there again.
-189. How much does it cost to eat at Roberto’s Pizzeria during Alexandria’s Restaurant Showcase?
-(A) $8
-(B) $15
-(C) $20
-(D) $30
 186. What does the article mention about Alexandria’s Restaurant Showcase?
 (A) Every restaurant in Alexandria participates.
 (B) Restaurants are open seven days a week.
 (C) It is the busiest time of year for restaurants.
 (D) Restaurants are open only for dinner. w
-190. What is suggested about Ms. Sato?
-(A) She went to Fresh Fish Grill on July 25.
-(B) She went to Fresh Fish Grill with her family.
-(C) She has dined at the Fresh Fish Grill many times,
-(D) She knows the owner of Fresh Fish Grill.
 187. What is indicated about Alexandria’s first Restaurant Showcase?
 (A) It took place eight years ago.
 (B) It had 40 participating restaurants.
@@ -719,6 +709,16 @@ restaurant showcase.We all really enjoyed the experience.I would gladly take cli
 (B) They serve the same type of food.
 (C) They require a reservation.
 (D) They are in the same neighborhood.
+189. How much does it cost to eat at Roberto’s Pizzeria during Alexandria’s Restaurant Showcase?
+(A) $8
+(B) $15
+(C) $20
+(D) $30
+190. What is suggested about Ms. Sato?
+(A) She went to Fresh Fish Grill on July 25.
+(B) She went to Fresh Fish Grill with her family.
+(C) She has dined at the Fresh Fish Grill many times,
+(D) She knows the owner of Fresh Fish Grill.
 Questions 191-195 refer to the following job advertisement and e-mails.
 
 Student Activities Coordinator
@@ -771,11 +771,6 @@ person at the Rollervy University main campus. If you are still interested, plea
 free at 9 A.M. on either October 8 or October 9.
 Kind regards,
 Lisa Cooper
-194. What does the second e-mail indicate about the hiring process?
-(A) Every applicant must fill in a form online.
-(B) Applicants should submit two reference letters.
-(C) Some applicants will have an in-person interview.
-(D) Applicants with four-year degrees are preferred.
 191. According to the job advertisement, what is one responsibility of the Student Activities Coordinator?
 (A) Help students with difficult assignments
 (B) Inform students about local events
@@ -786,16 +781,21 @@ Lisa Cooper
 (B) She participated in several cultural excursions.
 (C) She recruited high schoolstudents to be tutors.
 (D) She started a sports group.
-195. Who most likely is Ms. Cooper?
-(A) The Human Resources Manager
-(B) An office assistant
-(C) A university admissions counselor
-(D) The Student Activities Coordinator ,-isv-
 193. What information did Ms. Bradbury leave out of her cover letter?
 (A) Her relevant job experience
 (B) Her interest in the position
 (C) Her professional strengths
 (D) Her areas for improvement
+194. What does the second e-mail indicate about the hiring process?
+(A) Every applicant must fill in a form online.
+(B) Applicants should submit two reference letters.
+(C) Some applicants will have an in-person interview.
+(D) Applicants with four-year degrees are preferred.
+195. Who most likely is Ms. Cooper?
+(A) The Human Resources Manager
+(B) An office assistant
+(C) A university admissions counselor
+(D) The Student Activities Coordinator ,-isv-
 Questions 196-200 refer to the following e-mail, meeting agenda, and policy.
 
 *** E-mail ***

@@ -863,8 +863,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. After software updates, our customers report significant ------- in both speed and reliability.
 (A) improvable
 (B) improvements
@@ -923,7 +923,7 @@ planned.
 (C) securely
 (D) secureness
 112. Before we sign a contract with the heating company, we must confirm that its proposal meets our installation
-------- .
+-------.
 (A) customers
 (B) businesses
 (C) requirements
@@ -1037,8 +1037,8 @@ the railway is one of the oldest in the nation. The recent closure was necessary
 tracks and train cars. (131) -------, renovations were made to the historic station.
 Sightseers on the railway will enjoy a trip through the Evergreen Forest as they (132) ------- to the top of Walden
 Mountain. Here the train will make an hour-long stop for visitors to tour the new visitor center or (133) ------- enjoy
-the views from the highest mountain in the region. The return trip takes a different route back to the station. (134)
--------. Tickets for this amazing journey are available online.
+the views from the highest mountain in the region. The return trip takes a different route back to the station.
+(134) -------. Tickets for this amazing journey are available online.
 131. (A) Additionally
 (B) However
 (C) Nevertheless
@@ -1065,8 +1065,8 @@ Attachment: Renewal form
 Dear Mr. Witt:
 Greetings from the Nevy Corporation. I hope this message finds you well.
 As I mentioned on our recent call, we are conducting a review of our current (135) -------. This includes your agency.
-(136) ------- the difficult year, we have been impressed with your agency’s professionalism and positive results. (137)
--------. Please sign the attached document and return it to us at your earliest convenience.
+(136) ------- the difficult year, we have been impressed with your agency’s professionalism and positive results.
+(137) -------. Please sign the attached document and return it to us at your earliest convenience.
 We (138) ------- forward to strengthening our relationship with you and your team. If you have any questions or
 concerns, please let us know.
 Sincerely,
@@ -1121,8 +1121,8 @@ Subject: Service Fee
 Date: 27 May, 10:34 A.M.
 Dear Ms. Liu,
 (143) ------- an error in our internal computer processing system, a service fee was incorrectly deducted from your
-savings account on 23 May. This error has been fixed, and a refund was posted to your account on 25 May. You (144)
-------- this deposit on your next statement under the description “Fee adjustment.”
+savings account on 23 May. This error has been fixed, and a refund was posted to your account on 25 May. You
+(144) ------- this deposit on your next statement under the description “Fee adjustment.”
 We apologize if this has resulted in any (145) -------. Please contact us if you have any concerns regarding this issue.
 (146) -------.
 Sincerely,
@@ -1189,16 +1189,16 @@ Arrival time: 8:23 P.M.
 Room #: 1296
 Guest: Devon Tolga
 Clerk:Malina Babic
-150. What is indicated about Ms. Novak?
-(A) She works at the front desk.
-(B) She will check out on May 25.
-(C) She helps set up sightseeing trips.
-(D) She is Ms. Babic’s supervisor.
 149. What is indicated about Internet access at the Mirjana Springs Hotel?
 (A) It does not require a password.
 (B) It is not very reliable in the evening.
 (C) It is not available in room 1296.
 (D) Guests do not have to pay for it.
+150. What is indicated about Ms. Novak?
+(A) She works at the front desk.
+(B) She will check out on May 25.
+(C) She helps set up sightseeing trips.
+(D) She is Ms. Babic’s supervisor.
 Questions 151-152 refer to the following advertisement.
 
 Mini-pure: Portable Air Purifier Mountain Clear Air, a leader in air purifying devices, introduces Mini-pure, the first
@@ -1211,16 +1211,16 @@ negative ions! Plus, it’s small and convenient, so you can take it with you wh
 • For use at home, in the office, or anywhere
 -£1
 Find out more at Minipureairclean.com.
-152. What is NOT indicated about the air purifier?
-(A) Its size
-(B) Its purpose
-(C) Its cost
-(D) Its power source
 151. For whom is the advertisement most likely intended?
 (A) Medical engineers
 (B) Hotel operators
 (C) Environmental specialists
 (D) Everyday consumers
+152. What is NOT indicated about the air purifier?
+(A) Its size
+(B) Its purpose
+(C) Its cost
+(D) Its power source
 Questions 153-154 refer to the following text-message chain.
 
 Jim Szymanski (9:42 A.M.)
@@ -1243,16 +1243,16 @@ way, and we'll have time for an afternoon lunch break.
 Jim Szymanski (9:49 A.M.)
 Exactly. Let me know if you need anything else this morning.
 81$
-154. At 9:47 A.M., what does Mr. Szymanski imply when he writes, "The students are on school holiday”?
-(A) Parking will be easy to find.
-(B) No students live in Building A.
-(C) The apartments should be vacant.
-(D) Students often make their own repairs.
 153. What will Mr. Szymanski and Ms. Munoz do this morning?
 (A) Remove litter from parking areas
 (B) Service some air conditioners
 (C) Repair broken water pipes
 (D) Install kitchen appliances t 122
+154. At 9:47 A.M., what does Mr. Szymanski imply when he writes, "The students are on school holiday”?
+(A) Parking will be easy to find.
+(B) No students live in Building A.
+(C) The apartments should be vacant.
+(D) Students often make their own repairs.
 Questions 155-157 refer to the following e-mail.
 
 *** E-mail ***
@@ -1268,11 +1268,6 @@ Sofas Bedroom setsl 1 HmlA Over 1,000 items on sale. Hurry! Inventory is going f
 www.minnichfurniture.com 0 Limited quantities of certain items are available.Limit 2 sale items per customer. ° Offer
 applies to Internet orders only. Additional cost for shipping. ° Returns must be initiated within 30 days. ° See Web
 site for full details and photos of all offerings.
-157. What is indicated in the e-mail?
-(A) The sale will end in 30 days.
-(B) Returns of discounted items are not allowed.
-(C) Customers can buy only two items at sale price.
-(D) Only 1,000 items are left in stock;
 155. Who most likely is Ms. Lee?
 (A) A potential customer
 (B) A sales representative
@@ -1283,6 +1278,11 @@ site for full details and photos of all offerings.
 (B) By visiting the central warehouse
 (C) By phoning the call center
 (D) By placing an online order
+157. What is indicated in the e-mail?
+(A) The sale will end in 30 days.
+(B) Returns of discounted items are not allowed.
+(C) Customers can buy only two items at sale price.
+(D) Only 1,000 items are left in stock;
 Questions 158-161 refer to the following letter.
 
 Johan Krueger Xolani Publishing 291 Waring Road Pretoria 0002 South Africa 16 June Nadja Abdi, Office Manager 64 Kenda
@@ -1298,11 +1298,6 @@ Johow/ KriAeger
 Johan Krueger, Xolani Publishing P.S. We publish magazines for a variety of readers worldwide, including popular titles
 such as Sports Today, Home Repair Journal, and Budget Traveler Monthly. As a business, you can request a complimentary
 trial issue of any title in our catalogue. Just visit our Web site today!
-160. What is indicated about Xolani Publishing?
-(A) Its products appeal to people with various interests.
-(B) It mainly publishes academic journals.
-(C) Its customer base is limited to South Africa.
-(D) It sells mostly digital subscriptions.
 158. What type of business does Ms. Abdi most likely manage?
 (A) A hair salon
 (B) A dental clinic
@@ -1313,6 +1308,11 @@ trial issue of any title in our catalogue. Just visit our Web site today!
 (B) happen
 (C) elapse
 (D) overlook
+160. What is indicated about Xolani Publishing?
+(A) Its products appeal to people with various interests.
+(B) It mainly publishes academic journals.
+(C) Its customer base is limited to South Africa.
+(D) It sells mostly digital subscriptions.
 161. What is NOT offered to Ms. Abdi in the letter?
 (A) A free trial issue of another magazine
 (B) A discounted subscription rate
@@ -1369,11 +1369,6 @@ not automatically transfer over. Be sure to update your card on file for allpref
 subscriptions to ensure continued access. We hope that you enjoy your new card. For any questions regarding your
 contactless technology Impala card, feel free to contact customer service at
 1-610-555-0168.
-168. What do customers need to do when activating their new card?
-(A) Select a PIN
-(B) Cancel their current card
-(C) Enter the security number
-(D) Transfer outstanding balances
 166. What is the purpose of the notice?
 (A) To request customer feedback
 (B) To alert customers of credit card fraud
@@ -1384,6 +1379,11 @@ contactless technology Impala card, feel free to contact customer service at
 (B) It does not need to be removed from a wallet for use.
 (C) It cannot be used for app subscriptions.
 (D) It will contain the same identification information as the old card.
+168. What do customers need to do when activating their new card?
+(A) Select a PIN
+(B) Cancel their current card
+(C) Enter the security number
+(D) Transfer outstanding balances
 Questions 169-172 refer to the following online chat.
 
 ft
@@ -1416,16 +1416,16 @@ if there's anything urgent that comes up.
 (B) She has another work obligation.
 (C) She is taking time off for personal reasons.
 (D) She has a doctor's appointment.
-171. What is indicated about the Riverwalk?
-(A) It will likely bring extra business to the area.
-(B) It is located in the center of the city.
-(C) Ms. Alswith is skeptical about its benefits.
-(D) The construction on it has progressed quickly. II 4s;
 170. At 9:22 A.M., what does Ms. Jung most likely mean when she writes, "I don’t think that’s necessary”?
 (A) She is frustrated with Mr. Everett.
 (B) She is confident in the abilities of Mr. Everett and Ms. Alswith.
 (C) She does not enjoy reading e-mails.
 (D) She thinks the meeting should be canceled.
+171. What is indicated about the Riverwalk?
+(A) It will likely bring extra business to the area.
+(B) It is located in the center of the city.
+(C) Ms. Alswith is skeptical about its benefits.
+(D) The construction on it has progressed quickly. II 4s;
 172. What is suggested about Ms. Alswith's . report?
 (A) It has never been submitted late.
 (B) It will be submitted to the legislature office.
@@ -1490,11 +1490,6 @@ Name and e-mail address: Julia Cruz <jcruz@northwing.nz>
 The play was a fascinating story, and the acting was brilliant. I'm delighted to be a subscribing member of the theatre
 this season. If all the shows are this good, I'll be very happy. There did seem to be a problem with the concession
 stand. There was a long line for food and drinks, and it did not move very quickly.
-179. What is suggested about Ms. Cruz?
-(A) She heard about a theater from an e-mail.
-(B) She enjoyed the food and drinks offered.
-(C) She did not think the acting was very good.
-(D) She saw the first play performed in a new theater.
 176. What is the purpose of the article?
 (A) To examine the history that a play is based on
 (B) To attract participation from amateur actors
@@ -1505,16 +1500,21 @@ stand. There was a long line for food and drinks, and it did not move very quick
 (B) A banker
 (C) A department head
 (D) A director of tourism
-180. What does Ms. Cruz indicate in the survey?
-(A) She recently moved to Auckland.
-(B) She works at a nearby restaurant.
-(C) She is a season subscriber.
-(D) She stopped at a theater after
 178. What does the article mention about the shopping. m building on Darby Street?
 (A) It contains apartments for many families.
 (B) It was once a bank.
 (C) It is the oldest building on the street.
 (D) It offers a community jobs program. in H I'& •? 1
+179. What is suggested about Ms. Cruz?
+(A) She heard about a theater from an e-mail.
+(B) She enjoyed the food and drinks offered.
+(C) She did not think the acting was very good.
+(D) She saw the first play performed in a new theater.
+180. What does Ms. Cruz indicate in the survey?
+(A) She recently moved to Auckland.
+(B) She works at a nearby restaurant.
+(C) She is a season subscriber.
+(D) She stopped at a theater after
 Questions 181-185 refer to the following instructions and form.
 
 Blendora Coffee
@@ -1615,21 +1615,11 @@ dream job, I am having doubts. The new location seems so far away. I would rarel
 mH I Iwouldwelcomeyourhelpinthismatter.Couldwegettogetherinthenextfewdays for lunch or coffee? As you know, I have
 always valued your input, and I have missed i:: our lunchtime conversations since you retired. 4*
 Quentin
-189. According to the second e-mail, why does Mr. Rines want to meet with Mr. Melville?
-(A) To offer him a job
-(B) To request a loan
-(C) To ask for advice
-(D) To thank him for his help
 186. According to the online profile, what is Mr. Rines's current job?
 (A) Director
 (B) Assistant manager
 (C) Loan officer
 (D) Teller
-190. What is suggested about Mr. Melville?
-(A) He lives in George Town.
-(B) He contacted Mr. Rines using the Dialed-ln Web site.
-(C) He is a friend of Ms. Huy’s.
-(D) He once worked at First Bank of Barbados.
 187. What is indicated about Mr. Rines in the first e-mail?
 (A) He was offered $1,000 to help pay for moving.
 (B) He worked with Ms. Huy at First Bank of Barbados.
@@ -1640,6 +1630,16 @@ Quentin
 (B) It requires him to move to the Cayman Islands.
 (C) It requires him to start before he is ready.
 (D) It seems to be more demanding than he originally thought.
+189. According to the second e-mail, why does Mr. Rines want to meet with Mr. Melville?
+(A) To offer him a job
+(B) To request a loan
+(C) To ask for advice
+(D) To thank him for his help
+190. What is suggested about Mr. Melville?
+(A) He lives in George Town.
+(B) He contacted Mr. Rines using the Dialed-ln Web site.
+(C) He is a friend of Ms. Huy’s.
+(D) He once worked at First Bank of Barbados.
 Questions 191-195 refer to the following process chart, letter, and product chart.
 
 The Mayan Joy Cocoa Process

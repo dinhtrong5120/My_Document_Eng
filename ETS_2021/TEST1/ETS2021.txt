@@ -1,3 +1,4 @@
+TEST 1
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -5,11 +6,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Mr. Sokolov ------- a positive review of his stay at the Olana Hotel.
 (A) write
 (B) wrote
@@ -40,7 +38,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) intent
 (C) assembly
 (D) policy
-107. Passengers should not leave their seats a flight attendant gives them permission to do so.
+107. Passengers should not leave their seats ------- a flight attendant gives them permission to do so.
 (A) unless
 (B) rather
 (C) instead
@@ -70,7 +68,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) except for
 (C) previously
 (D) because
-113. Most banks now offer clients the option of receiving their statements electronically or mail.
+113. Most banks now offer clients the option of receiving their statements electronically or ------- mail.
 (A) from
 (B) of
 (C) in
@@ -178,7 +176,7 @@ steadily growing in popularity. Last year, it attendees from Australia and aroun
 Conference, which will be held from 20 to 23 March, will offer more than 100 workshops, plus keynote speeches and
 plenary sessions. This year, several opportunities for professional networking will be added. Attendees will have the
 chance to market (132) ------- to firms in several different industries. Periods for networking will be included in the
-------- each day. Whether you are a design enthusiast, student, 133 freelance designer, or business owner, Design
+(133) ------- each day. Whether you are a design enthusiast, student, 133 freelance designer, or business owner, Design
 Present has something for you.
 
 131. (A) attracted
@@ -241,10 +239,11 @@ Questions 139-142 refer to the following newspaper article.
 
 LOWELL (March 3)—Just one year after opening, Viggo’s Sweet Shop on Park Street has become the place to go for residents
 wishing to satisfy their sugary cravings. Says owner Viggo Magnusson, “Returning customers bring friends and relatives
-with them, so the shop is always (140) ------- Mr. Magnusson credits the success of his business to the recipes he
-inherited from his grandmother about a decade ago.
-But the popularity of the pastry shop ------- Mr. Magnusson with an unanticipated problem: lack of store space. So when
-the shoe store next door went out of business recently, he purchased the property to allow for the ------- of his shop.
+with them, so the shop is always (139) -------.” Mr. Magnusson credits the success of his business to the recipes he
+inherited from his grandmother about a decade ago. (140) -------. But the popularity of the pastry shop (141) -------
+Mr. Magnusson with an unanticipated problem: lack of store space. So when
+the shoe store next door went out of business recently, he purchased the property to allow for the (142) ------- of his
+shop.
 Renovations will start in April.
 
 139. (A) doubted
@@ -560,11 +559,6 @@ but only after much trial and error. Nonetheless, everyone I spoke with was nice
 application, but I have to be certain that I can quickly get it running again if something goes wrong. — [4] —. After
 this experience with S-Tor’s help desk, I have decided to look at similar products to see how they compare.
 —Adele Mohlmann
-170. Why was Ms. Mohlmann unhappy with S-Tor’s customer service?
-(A) Her issue took too long to resolve.
-(B) The instructions given were not clear.
-(C) Help-desk employees were unfriendly.
-(D) She felt pressured to make a purchase.
 168. Who most likely is Ms. Mohlmann?
 (A) A product tester
 (B) An event planner
@@ -575,6 +569,11 @@ this experience with S-Tor’s help desk, I have decided to look at similar prod
 (B) She prefers paper documents.
 (C) She receives software for free.
 (D) She gives frequent presentations.
+170. Why was Ms. Mohlmann unhappy with S-Tor’s customer service?
+(A) Her issue took too long to resolve.
+(B) The instructions given were not clear.
+(C) Help-desk employees were unfriendly.
+(D) She felt pressured to make a purchase.
 171. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “Instructing me to
 repeat the same steps over and over seemed pointless.”
 (A) [1]
@@ -910,6 +909,8 @@ your work.
 (B) Her fresh leadership ideas
 (C) Her awareness of national issues
 (D) Her experience in supporting local groups
+
+TEST 2
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -917,11 +918,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The Pangea Company will send ------- an e-mail confirming receipt of the application.
 (A) your
 (B) yourselves
@@ -1064,7 +1062,8 @@ updated.
 (B) entering
 (C) entry
 (D) enter
-129. Over the years, Garnet Advertising has supported its employees’ volunteer work for charitable organizations.
+129. Over the years, Garnet Advertising has ------- supported its employees’ volunteer work for charitable
+organizations.
 (A) currently
 (B) upwardly
 (C) severely
@@ -1165,11 +1164,6 @@ Thank you for your cooperation.
 (C) Materials
 (D) Licenses
 
-142. (A) Moreover
-(B) However
-(C) Similarly
-(D) Previously
-
 140. (A) were providing
 (B) will be provided
 (C) will provide
@@ -1180,6 +1174,11 @@ Thank you for your cooperation.
 (C) Boxes will be shipped at the company’s expense.
 (D) Extra boxes and tape can be found in the front lobby.
 
+142. (A) Moreover
+(B) However
+(C) Similarly
+(D) Previously
+
 Questions 143-146 refer to the following e-mail.
 
 To: Rudolf Crowley <rcrowiey@crowley.com.au>
@@ -1188,9 +1187,9 @@ Subject: Decision on proposal
 Date: 12 August
 Dear Mr. Crowley:
 I am pleased to inform you that at the Tuesday night meeting the city council approved your proposal to build an inn at
-17 Dickinson Street. You ------- a formal letter of approval this week. -------. Specifically, they were concerned about
-noise and on-street parking. However, your -------
-144. 145. that the inn would only serve breakfast to guests and would not have a restaurant open to the tucked into the
+17 Dickinson Street. You (143) ------- a formal letter of approval this week. (144) -------. Specifically, they were
+concerned about noise and on-street parking. However, your -------
+ 145. that the inn would only serve breakfast to guests and would not have a restaurant open to the tucked into the
 back of the property, so curbside parking along the street should not be affected. Please let me know if you have any
 questions.
 Sincerely,
@@ -1396,16 +1395,16 @@ groupie From home page to sale
 32% of total users never left the home page
 48% visited individual product pages without purchasing an item
 20% purchased an item
-162. What type of products does www.hejmo.com most likely sell?
-(A) Books
-(B) Furniture
-(C) Advertisements
-(D) Gardening equipment
 161. What Web site traffic source does Takani Analytics recommend increasing?
 (A) Direct traffic
 (B) Redirected traffic
 (C) Search engine traffic
 (D) Social media traffic
+162. What type of products does www.hejmo.com most likely sell?
+(A) Books
+(B) Furniture
+(C) Advertisements
+(D) Gardening equipment
 163. What is indicated about www.hejmo.com?
 (A) It advertises on other Web sites.
 (B) It gets more direct traffic than similar Web sites do.
@@ -1616,11 +1615,6 @@ January 4 Wellfleet Diner Breakfast $13.35
 January 4 Gasoline Transportation $18.42
 Total: $168.68
 Please remember to scan and attach all receipts and/or credit card statements.
-183. In the memo, the word “well” in paragraph 2, line 5, is closest in meaning to
-(A) right
-(B) much
-(C) closely
-(D) successfully
 181. According to the memo, what will happen on January 2 ?
 (A) A Web site will be updated.
 (B) A new procedure will go into effect.
@@ -1631,6 +1625,11 @@ Please remember to scan and attach all receipts and/or credit card statements.
 (B) They require a manager’s signature.
 (C) They must be submitted electronically.
 (D) They should be submitted monthly.
+183. In the memo, the word “well” in paragraph 2, line 5, is closest in meaning to
+(A) right
+(B) much
+(C) closely
+(D) successfully
 184. What amount will NOT be reimbursed to Mr. Santos?
 (A) $12.74
 (B) $18.42
@@ -1854,6 +1853,8 @@ Z 1S31
 (B) His insurance payments are up-to-date.
 (C) He lives near the Crossroads Shopping Plaza.
 (D) His shop is located on Kempton Road.
+
+TEST 3
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -1861,11 +1862,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. An interview with author Tito Flores about ------- new book will be broadcast tonight.
 (A) himself
 (B) him
@@ -1931,7 +1929,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) during
 (C) since
 (D) when
-114. The printer on the second floor will be out of until the technician arrives on Friday.
+114. The printer on the second floor will be out of ------- until the technician arrives on Friday.
 (A) purpose
 (B) variety
 (C) service
@@ -1972,12 +1970,12 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) interests
 (C) interesting
 (D) interestingly
-122. Mr. Choo was chosen to head the committee for consumer protection from a pool of candidates.
+122. Mr. Choo was chosen to head the committee for consumer protection from a ------- pool of candidates.
 (A) sizable
 (B) practiced
 (C) consecutive
 (D) missing
-123. Please save spreadsheets periodically when updating them to prevent data from
+123. Please save spreadsheets periodically when updating them to prevent data from -------.
 (A) is lost
 (B) lost
 (C) being lost
@@ -2026,17 +2024,19 @@ choices for each question are given below the text. Select the best answer to co
 
 Questions 131-134 refer to the following notice.
 
-This notice ------- your reservation for two double rooms, with check-in on Sunday, March 5, and I O I ■ checkout on
+This notice (131) ------- your reservation for two double rooms, with check-in on Sunday, March 5, and I O I ■ checkout
+on
 Thursday, March 9. I see here that you have a special request for one extra set of blankets and two extra pillows in
-each room; please note ------- the items will be placed in each
+each room; please note (132) ------- the items will be placed in each
 I
-room, on top of the dresser. There will be no extra charge for this request. , check-in time is at 3:00 P.M., and
+room, on top of the dresser. There will be no extra charge for this request. (133) ------- check-in time is at 3:00
+P.M., and
 checkout is at noon. Some people wish to check in at an your scheduling needs. We look forward to having you stay with
 us.
 
 
 134. . This will help us ensure that we can accommodate
-133.
+
 
 
 
@@ -2061,15 +2061,16 @@ Questions 135-138 refer to the following e-mail.
 To: claimscenter@cheapsure.com From: lgreenberg@cheapsure.com Date: November 15
 Re: Updates to Office Layout
 Dear Claims Specialists:
-On January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting -------
+On January 1, Cheapsure will begin offering homeowners insurance as well as automobile insurance. This exciting
+(135) -------
 will require a surge in hiring and adjustments to the layout of our
 I 00.
-office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the ------- changes.
-We have ------- flexibility with the floor plan and would like your input.
-Sincerely,
+office space. Tomorrow, I will hold a meeting at 2:00 P.M. in the main conference room to discuss the (136) -------
+changes.
+We have (137) ------- flexibility with the floor plan and would like your input. (138) -------. Sincerely,
 Lee Greenberg
 Facilities Administrator
-138. ’
+ ’
 
 135. (A) performance
 (B) merger
@@ -2093,18 +2094,14 @@ Facilities Administrator
 
 Questions 139-142 refer to the following instructions.
 
-Before making travel arrangements, all Saffler Bank employees ------- authorization. Only after approval has been
+Before making travel arrangements, all Saffler Bank employees (139) ------- authorization. Only after approval has been
 granted can travel plans be made. To request authorization, fill out the first side of the Travel Reimbursement Form.
-Here you will provide the reason for your ■ Next> submit the form ------- an estimate for the cost of travel to your
+Here you will provide the reason for your (140) -------, Next> submit the form (141) ------- an estimate for the cost of
+travel to your
 destination. Upon returning, do not forget to
-141.
+
 fill out the second side of the form, where you will report mileage and expenses. Inclusion of receipts is required.
 Expenses for which you cannot show a receipt, such as parking meters and tips, are also reimbursable. (142) ------- ■
-
-142. (A) It is customary to leave a tip.
-(B) Parking is limited, so arrive early.
-(C) These expenses should be supported with a written statement.
-(D) However, routine travel does not require managerial approval.
 
 139. (A) will receive
 (B) must receive
@@ -2121,16 +2118,22 @@ Expenses for which you cannot show a receipt, such as parking meters and tips, a
 (C) according to
 (D) in the event ofTEST 3 85
 
+142. (A) It is customary to leave a tip.
+(B) Parking is limited, so arrive early.
+(C) These expenses should be supported with a written statement.
+(D) However, routine travel does not require managerial approval.
+
 Questions 143-146 refer to the following announcement.
 
 Mason Brothers Makes Major Organizational Change
 We at Mason Brothers, Inc., are making a significant change to our corporate operations. To improve our focus on our
 customers’ needs, we have adopted an organizational system that employs regional offices. This new system will allow us
-to analyze the demands of our customers based on their . Consequently, we —-- able to more quickly supply building and
-143. 144. maintenance items in the regions of the country where they are most in demand. This change will also help us
+to analyze the demands of our customers based on their (143) -------, Consequently, we (144) ------- able to more
+quickly supply building and
+ 144. maintenance items in the regions of the country where they are most in demand. This change will also help us
 to better support our managers as they work to improve the operations of the individual stores they oversee. 30 years,
-listening to our customers has been an integral component of our corporate strategy.
-146. ' — Max Mason, President and CEO
+listening to our customers has been an integral component of our corporate strategy. (146) -------. Max Mason, President
+and CEO
 
 86
 I am confident that
@@ -2578,11 +2581,6 @@ your local Fitness National gym’s Web page. Basic Weights—Build strength thr
 Groove and Move—Get a cardio workout while dancing to your favorite music.
 Quick Cycle—Follow your instructor on a challenging ride on a stationary bicycle. Splash for Strength—Tone your muscles
 safely with a low-impact workout in the pool.
-188. What is most likely true about Ms. Okoye’s friend?
-(A) She works in customer service.
-(B) She does not live in Washington State.
-(C) She was not able to update her schedule.
-(D) She helped organize a job fair.
 186. What is the purpose of the article?
 (A) To describe the expansion of a business
 (B) To provide details about job openings
@@ -2593,6 +2591,11 @@ safely with a low-impact workout in the pool.
 (B) She studied at Veloa Dance School.
 (C) She currently works for Cadia Gym.
 (D) She wants a part-time position.
+188. What is most likely true about Ms. Okoye’s friend?
+(A) She works in customer service.
+(B) She does not live in Washington State.
+(C) She was not able to update her schedule.
+(D) She helped organize a job fair.
 189. What class would Ms. Okoye be most qualified to teach?
 (A) Basic Weights
 (B) Groove and Move
@@ -2759,6 +2762,8 @@ may go back to Parts 5, 6, and 7 and check your work.
 (B) On August 5
 (C) On August 10
 (D) On August 20
+
+TEST 4
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -2766,11 +2771,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. ------- is currently Ms. Wonderle’s first year working as our office’s administrative assistant.
 (A) This
 (B) That
@@ -2781,7 +2783,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) pleasure
 (C) please
 (D) pleased
-103. Sang-Joon Park is retiring after 25 years of with Dahl Legal Consultants.
+103. Sang-Joon Park is retiring after 25 years of ------- with Dahl Legal Consultants.
 (A) service
 (B) profession
 (C) knowledge
@@ -2841,7 +2843,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) specifically
 (C) specifiable
 (D) specified
-115. Executives at Wess Lumber were praised for addressing employees’ concerns in a manner.
+115. Executives at Wess Lumber were praised for addressing employees’ concerns in a ------- manner.
 (A) constructing
 (B) construction
 (C) constructive
@@ -2851,7 +2853,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) to offer
 (C) offering
 (D) offers
-117. Clarkson Smith Legal Services requires that client files be kept in off-site storage for seven years.
+117. Clarkson Smith Legal Services requires that ------- client files be kept in off-site storage for seven years.
 (A) misplaced
 (B) inactive
 (C) unable
@@ -2887,7 +2889,7 @@ financial magazine.
 (C) whenever
 (D) because
 124. The number of people working at Yolen Laboratory’s two locations keeps increasing, and there are now 452 employees
-.
+-------.
 (A) apart
 (B) enough
 (C) yet
@@ -2934,10 +2936,11 @@ Questions 131-134 refer to the following notice.
 Hollydale Medical Center
 To All Office Staff:
 The move to our new medical center building will take place this weekend. (131) -------, all items in your desks must be
-packed before the end of the day on Friday. The empty boxes ------- to you by I oz..
+packed before the end of the day on Friday. The empty boxes (132) ------- to you by I oz..
 8:00 A.M. on Thursday. When you arrive at our new location on Monday morning, your boxes
-should already be in your new office, ------- I oo. notify me immediately so we can make other arrangements.
-We appreciate your cooperation in helping to make this transition to our new location go as ------- 134. as possible.
+should already be in your new office, (133) ------- I oo. notify me immediately so we can make other arrangements.
+We appreciate your cooperation in helping to make this transition to our new location go as (134) ------- 134. as
+possible.
 Jian Tang, Office Manager
 
 
@@ -2965,9 +2968,10 @@ Questions 135-138 refer to the following flyer.
 
 This yeai marks the twentieth anniversary of Hispanic Heritage Month. (135) -------, the food court at the Swift
 Business Complex will feature cuisines from Hispanic and Latin American countries. Visit the food court today to kick
-off the ------- I Free tapas (small bites) and drinks will be available for 136. tasting. -------, the Swift Business
+off the (136) ------- I Free tapas (small bites) and drinks will be available for 136. tasting. (137) -------, the Swift
+Business
 Complex will be hosting a Hispanic Heritage Expo the week of October
-137.
+
 10 in the center of the main atrium. International businesses as well as local vendors will be participating in this
 one-of-a-kind event. Each afternoon at 3 P.M., two lucky shoppers will win leather handbags from Cuero Suave, a
 Colombia-based trading company located on the fourth floor. (138) -------.
@@ -3000,7 +3004,7 @@ From: Globiance Technologies
 Subject: Information
 Date: 5 June
 Dear Ms. Lee,
-Thank you for ------- the Sciorama X200 social science database. Your selection is a preferred one
+Thank you for (139) ------- the Sciorama X200 social science database. Your selection is a preferred one
 3 139.
 confidential. -------.
 142.
@@ -3038,18 +3042,19 @@ Questions 143-146 refer to the following instructions.
 
 Armanfax Logistics
 Vehicle Inspection Policy
-This section deals with completing your vehicle inspection reports. The purpose of these
-143.
+This section deals with completing your (143) ------- vehicle inspection reports. The purpose of these
+
 reports is to ensure proper vehicle maintenance and operation safety. As an Armanfax Logistics delivery driver, you must
 complete posttrip checks on your vehicle and to report a problem may result in a breakdown of the vehicle. Note that
-reports must be completed at the end of each day. Pretrip checks are completed by reviewing the previous driver’s
+reports must be completed at the end of each day. (145) -------. Pretrip checks are completed by reviewing the previous
+driver’s
 inspection report. If it notes
 
 
 
 116
 list any defects on special report forms.
-145. ’ any
+ ’ any
 146. ’ you must acknowledge that necessary repairs have been performed.
 
 143. (A) regular
@@ -3669,6 +3674,8 @@ your work.
 (B) They are all adults.
 (C) They have already paid for the tour.
 (D) They will receive a discount.
+
+TEST 5
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -3676,11 +3683,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Free Internet service ------- available in the lobby but not in the guest rooms.
 (A) being
 (B) to be
@@ -3736,7 +3740,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) entitled
 (C) previous
 (D) spacious
-112. Blue Form Company offers its employees in their working location and hours.
+112. Blue Form Company offers its employees ------- in their working location and hours.
 (A) flexible
 (B) flex
 (C) flexibility
@@ -3783,7 +3787,7 @@ Thursday.
 (B) officiate
 (C) officials
 (D) officially
-121. Each year the Metro Enterprise Association honors a local business that has made a impact on the city.
+121. Each year the Metro Enterprise Association honors a local business that has made a ------- impact on the city.
 (A) comfortable
 (B) significant
 (C) difficult
@@ -3814,7 +3818,8 @@ is humor.
 (B) authorizes
 (C) authorize
 (D) authorized
-127. Mr. Itomitsu’s recent book on fitness encourages readers to strive for a healthy between physical exertion and
+127. Mr. Itomitsu’s recent book on fitness encourages readers to strive for a healthy ------- between physical exertion
+and
 rest.
 (A) quantity
 (B) supply
@@ -3830,7 +3835,8 @@ rest.
 (B) other
 (C) who
 (D) whose
-130. The design team considered many possible before settling on the red and black color scheme for the corporate Web
+130. The design team considered many possible ------- before settling on the red and black color scheme for the
+corporate Web
 site.
 (A) functions
 (B) combinations
@@ -3878,7 +3884,8 @@ Questions 135-138 refer to the following notice.
 
 Please note that the south lobby of the building will be closed from 7:00 P.M. this evening to 7:00 A.M. tomorrow
 morning. Routine (135) ------- will be performed on the heating and cooling systems. (136) -------, the central air
-conditioning will be turned off between these hours. We have scheduled any necessary ------- to take place outside of
+conditioning will be turned off between these hours. We have scheduled any necessary (137) ------- to take place outside
+of
 regular business hours.
 I VI I
 . If you need access to the building during these hours, please use the north lobby or the 138. basement-level

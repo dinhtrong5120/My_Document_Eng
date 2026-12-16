@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Mr. Liu is known for negotiating employee disputes -------.
 (A) calm
 (B) calmly
@@ -203,7 +200,7 @@ About in Queensville. Ms. Dees is now (135) ------- for coordinating schedules, 
 managing media relations. (136) -------, the station hired sound editor Virginia Thacker and production assistant Reggie
 Dietrich to support Ms. Dees in her new role. (137) -------.
 Out and About in Queensville, which has been airing for 30 years, is performed live weekly from September to May in the
-Orpheum Theater in downtown Queensville. The show ------- musical guests, writers, and storytellers for an hour of
+Orpheum Theater in downtown Queensville. The show (138) ------- musical guests, writers, and storytellers for an hour of
 weekly programming.
 
 135. (A) responsive
@@ -234,12 +231,13 @@ From: Artie Romanche <service@northwestbags.ca>
 Date: 12 July
 Subject: Order number 71280
 Dear Ms. Barga:
-We received your recent order asking for your name to be stitched on a Klamath Kool handbag. We are, -------, eager to
-complete your order. Unfortunately, our seamstress who fulfills
+We received your recent order asking for your name to be stitched on a Klamath Kool handbag. We are, (139) -------,
+eager to complete your order. Unfortunately, our seamstress who fulfills
 139 ■
-personalisation requirements will be on leave for the next three days. We wanted to let you know that her ------- will
+personalisation requirements will be on leave for the next three days. We wanted to let you know that her (140) -------
+will
 cause a delay in shipping your bag.
-140.
+
 for the wait, we would like to offer you a 10 percent discount on your current order. Or, if 141. you prefer, you can
 opt for free personalisation on your next order. (142) -------. At Northwest Bags, we strive for 100 percent customer
 satisfaction!
@@ -270,29 +268,30 @@ Customer Service Representative, Northwest Bags
 Questions 143-146 refer to the following article.
 
 Sehelec Announces Wind-Solar Hybrid Project
-MUMBAI (15 March)—Sehelec Ltd. announced it will begin construction on a 500-megawatt windsolar hybrid power -------
-outside of Bangalore, India. -------. Sehelec expects to begin
-143. 144. operations within 24 months, and it will sell the power to Indian energy giant Novaseon Industries. “Our
-contract with Novaseon to provide ------- power moves us closer to our long-term corporate
-145.
+MUMBAI (15 March)—Sehelec Ltd. announced it will begin construction on a 500-megawatt windsolar hybrid power
+(143) -------
+outside of Bangalore, India. (144) -------. Sehelec expects to begin
+ 144. operations within 24 months, and it will sell the power to Indian energy giant Novaseon Industries. “Our
+contract with Novaseon to provide (145) ------- power moves us closer to our long-term corporate
+
 goal,” said Sumit Varma, CEO of Sehelec. “Our objective is to achieve a capacity of 20 gigawatts within five years.
-Doing so will make us one of India’s largest green power companies. And that, in turn, will help the country (146)
-------- its carbon-reduction target.”
+Doing so will make us one of India’s largest green power companies. And that, in turn, will help the country
+(146) ------- its carbon-reduction target.”
 
 143. (A) plant
 (B) planter
 (C) planting
 (D) planted
 
-145. (A) renew
-(B) renewers
-(C) renewable
-(D) to renew
-
 144. (A) Windy conditions can cause damage to tall buildings.
 (B) The facility will consist of a mix of solar panels and wind turbines.
 (C) Electric vehicles have fewer emissions than other vehicles have.
 (D) The pace of upgrades to India’s power grid slowed slightly this year.
+
+145. (A) renew
+(B) renewers
+(C) renewable
+(D) to renew
 
 146. (A) understand
 (B) explain

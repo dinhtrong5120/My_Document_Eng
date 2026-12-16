@@ -859,8 +859,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The building contract was ------- awarded to Zhong Builders of Manchester.
 (A) slowly
 (B) exactly
@@ -911,7 +911,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) she
 (C) herself
 (D) they
-111. Since the Orchid Ridge Hotel is in a remote area, the Web site includes a map and detailed ------- .
+111. Since the Orchid Ridge Hotel is in a remote area, the Web site includes a map and detailed -------.
 (A) renovations
 (B) directions
 (C) settings
@@ -946,7 +946,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) exponentially
 (C) severely
 (D) eagerly
-118. Mr. Melo argued that Vantimore’s inventory tracking system is too ------- .
+118. Mr. Melo argued that Vantimore’s inventory tracking system is too -------.
 (A) complexes
 (B) complex
 (C) complexity
@@ -977,7 +977,7 @@ dine-in service.
 (B) Experiencing
 (C) Further
 (D) Considering
-124. A portfolio of promising uniform designs was submitted to the client for ------- .
+124. A portfolio of promising uniform designs was submitted to the client for -------.
 (A) evaluation
 (B) description
 (C) inscription
@@ -999,7 +999,7 @@ emergency repairs.
 (B) acknowledged
 (C) determined
 (D) criticized
-128. Mr. Chen spoke ------- , and his material was very well organized.
+128. Mr. Chen spoke -------, and his material was very well organized.
 (A) distinct
 (B) distinctly
 (C) distinctive
@@ -1068,8 +1068,9 @@ Abel's Market has not stated whether Fill-Your-Cup Day will become an annual eve
 Questions 139-142 refer to the following Web page.
 
 Castak Recruiting: What We Do
-Since we started our operations more than ten years ago, we have helped countless job seekers find employment (139)
-------- our online listings of job openings. However, that is not all we (140) -------. We also help employers find the
+Since we started our operations more than ten years ago, we have helped countless job seekers find employment
+(139) ------- our online listings of job openings. However, that is not all we (140) -------. We also help employers
+find the
 most qualified candidates to fill their vacant positions in the shortest amount of time possible. Most human resources
 directors who use Castak Recruiting (141) ------- hire new staff within two weeks of posting their job openings on our
 Web site. Castak Recruiting's service for companies is subscription based and provides numerous affordable and
@@ -1095,8 +1096,9 @@ Questions 143-146 refer to the following information.
 Medical and Research Space for Lease
 Etoile Centre, in the city of Brussels, is an outstanding place to work. Its ideal location (143) ------- on-site staff
 unbeatable access to public parks and local amenities. Etoile Centre’s campus is also in close proximity to top medical
-and academic institutions. Consequently, tenants report how easy it is to nurture collaborations with leading (144)
-------- who live and work in the area. (145) -------, Etoile Centre’s campus itself offers access to large conference
+and academic institutions. Consequently, tenants report how easy it is to nurture collaborations with leading
+(144) ------- who live and work in the area. (145) -------, Etoile Centre’s campus itself offers access to large
+conference
 rooms, several cafes, and two cafeterias. While Etoile Centre's North Tower is currently fully occupied, much of the
 soon-to-be-opened South Tower is still available. (146) -------.
 143. (A) affords
@@ -1160,17 +1162,17 @@ with Simple Trip!
 (B) It is focused on air travel.
 (C) It provides information only for major airports.
 (D) Travel experts developed it.
+150. What is a benefit of using Simple Trip?
+(A) Secure user information
+(B) Airline seating upgrades
+(C) Discounts on airline fares
+(D) Complimentary checked bags 240
 151. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “It will guide you
 through the steps to set up and personalize your account.”
 (A) [1]
 (B) [2]
 (C) [3]
 (D) [4]
-150. What is a benefit of using Simple Trip?
-(A) Secure user information
-(B) Airline seating upgrades
-(C) Discounts on airline fares
-(D) Complimentary checked bags 240
 Questions 152-153 refer to the following text-message chain.
 
 Manuel Cabrera [9:18 A.M.] Hello, Sara. Our client Mr. Forsyth is changing his mind about the color scheme for his
@@ -1179,16 +1181,16 @@ Sara Baird [9:20 A.M.] Sure. Do you want me to send just the kitchen pictures? M
 the kitchen and living room, please. Sara Baird [9:22 A.M.] They are on their way. I have also included pictures of the
 Thackers’ kitchen from a couple of years ago. We created a similar style for them.
 Manuel Cabrera [9:23 A.M.] Good thinking. Thank you!
-153. At 9:23 A.M., what does Mr. Cabrera most likely mean when he writes, "Good thinking”?
-(A) He expects that the additional pictures Ms. Baird sent will be helpful.
-(B) He is certain that the client will like the new color scheme.
-(C) He is impressed with the work Ms. Baird did on the Maroney project.
-(D) He remembers how much the Thackers liked their kitchen.
 152. In what type of business do the writers most likely work?
 (A) Interior decorating
 (B) Fine dining
 (C) Photography
 (D) Appliance sales
+153. At 9:23 A.M., what does Mr. Cabrera most likely mean when he writes, "Good thinking”?
+(A) He expects that the additional pictures Ms. Baird sent will be helpful.
+(B) He is certain that the client will like the new color scheme.
+(C) He is impressed with the work Ms. Baird did on the Maroney project.
+(D) He remembers how much the Thackers liked their kitchen.
 Questions 154-155 refer to the following notice.
 
 Please Note
@@ -1217,11 +1219,6 @@ testing and fine-tuning. The system promises to delight the senses, not only thr
 superb, lifelike sound projected to the listeners from all sides.
 Single-ticket prices for adults and special rates for youngsters, families, and school groups will be announced soon.
 The anticipated public debut for the programme is 1 July.
-158. What is mentioned about the Envelop, system?
-(A) It was expensive to build.
-(B) It is used to record videos.
-(C) It will be operational by July 1.
-(D) It is currently being shipped to Toronto.
 156. What is indicated about Out of This World?
 (A) It requires a tour guide.
 (B) It includes animated video.
@@ -1232,6 +1229,11 @@ The anticipated public debut for the programme is 1 July.
 (B) proposed
 (C) calculated
 (D) transmitted m 'ft in ft H ft-: ft: oo ft ft b
+158. What is mentioned about the Envelop, system?
+(A) It was expensive to build.
+(B) It is used to record videos.
+(C) It will be operational by July 1.
+(D) It is currently being shipped to Toronto.
 Questions 159-160 refer to the following e-mail.
 
 *** E-mail ***
@@ -1279,16 +1281,16 @@ the increase in the number of more routes to be added later in the month. travel
 (B) To respond to complaints from neighboring airports
 (C) To carry cargo on behalf of shipping companies
 (D) To improve air travel to and from Encino Pass
-163. What is NOT mentioned as part of the city's plan to increase tourism in the area?
-(A) Providing discounted parking
-(B) Offering shuttle bus service
-(C) Building a new terminal
-(D) Improving car rental booths gS& j Wi III
 162. What is suggested about Rapido Airline?
 (A) It has lost business to other airlines.
 (B) It offers more flights than other airlines.
 (C) it has a reputation for prioritizing safety.
 (D) It is used primarily by business travelers.
+163. What is NOT mentioned as part of the city's plan to increase tourism in the area?
+(A) Providing discounted parking
+(B) Offering shuttle bus service
+(C) Building a new terminal
+(D) Improving car rental booths gS& j Wi III
 Questions 164-167 refer to the following text-message chain.
 
 Casey Willard (7:43 A.M.)
@@ -1307,26 +1309,26 @@ Thank you, Lucas. We need all the help we can get! If the order is not on the tr
 delivery until Monday.
 Lucas Suarez (7:54 A.M.)
 IGot it.I'll be there as soon asIcan.
-166. What must happen by 6:00 P.M.?
-(A) A truck must be loaded.
-(B) An employee must go home.
-(C) A payment must be received.
-(D) A customer must confirm an order.
 164. Why did Ms. Willard text her colleagues?
 (A) Some workers are unexpectedly absent.
 (B) Shipping clerks are working ahead of schedule.
 (C) Two of the company’s forklifts are having mechanical difficulties.
 (D) Too few forklift drivers were scheduled to work.
-167. At 7:54 A.M., what does Mr. Suarez most likely mean when he writes, "Got it”?
-(A) He will cancel an order.
-(B) He understands a situation.
-(C) He knows how to reach Ms. Kwon.
-(D) He has received the key to a truck.
 165. What does Ms. Yoneda suggest that Ms. Willard do?
 (A) Work longer hours
 (B) Offer additional pay
 (C) Contact another employee
 (D) Bring in temporary workers
+166. What must happen by 6:00 P.M.?
+(A) A truck must be loaded.
+(B) An employee must go home.
+(C) A payment must be received.
+(D) A customer must confirm an order.
+167. At 7:54 A.M., what does Mr. Suarez most likely mean when he writes, "Got it”?
+(A) He will cancel an order.
+(B) He understands a situation.
+(C) He knows how to reach Ms. Kwon.
+(D) He has received the key to a truck.
 Questions 168-171 refer to the following article.
 
 Yum and Walk Food Tours “From the beginning, my goal has been Adding a New Destination to help people discover great
@@ -1346,26 +1348,26 @@ Beacon.
 Yum and Walk Food Tours offers
 Tickets are $50 each. The ten-week
 touring season begins on July 2 and lasts until September 3. Tours take place on Sundays from 1 P.M. to 4 P.M.
-170. What is indicated about private tours?
-(A) They cost extra to attend.
-(B) They are not available in all cities.
-(C) They must be scheduled at least ten weeks in advance.
-(D) They can be arranged for people who avoid certain foods.
 168. Why most likely did Mr. Lopez start Yum and Walk Food Tours?
 (A) To take advantage of his experience leading tours
 (B) To share his love of food with people
 (C) To provide advertising opportunities for local restaurants
 (D) To allow himself to work closer to home
-171. What is true about Ms. Garcia?
-(A) She thinks the tours will be good for local businesses.
-(B) She owns the Spice Rub Stop.
-(C) She has participated in the food tour.
-(D) She is from San Antonio.
 169. What is NOT indicated about the Yum and Walk Food Tour in College Station?
 (A) It will last for three hours.
 (B) It will be led by Mr. Lopez.
 (C) It will be advertised in the Texas Beacon.
 (D) It will bring visitors to five restaurants.
+170. What is indicated about private tours?
+(A) They cost extra to attend.
+(B) They are not available in all cities.
+(C) They must be scheduled at least ten weeks in advance.
+(D) They can be arranged for people who avoid certain foods.
+171. What is true about Ms. Garcia?
+(A) She thinks the tours will be good for local businesses.
+(B) She owns the Spice Rub Stop.
+(C) She has participated in the food tour.
+(D) She is from San Antonio.
 Questions 172-175 refer to the following e-mail.
 
 *** E-mail ***
@@ -1441,21 +1443,11 @@ restocking fee equal to 20% of the cover price.
 be returned for full credit. Individual paperback books will receive partial credit, j
 •Software products and subscription fees are not refundable.
 • No credit will be issued for damaged or out-of-print books. Mi
-179. What will Rossfield Hotels Ltd. most likely pay in December?
-(A) A restocking fee
-(B) A subscription fee
-(C) A past-due invoice
-(D) A refund for unused services
 176. Why did Ms. Feehan write to Parleganis Publishing?
 (A) She offered feedback on a publication.
 (B) She would like to exchange some training materials.
 (C) She received an incorrect shipment.
 (D) She needs to return some damaged books.
-180. What is stated about the Food Safety Course Book?
-(A) It is available in electronic format.
-(B) It was published in October.
-(C) it will soon be out of print.
-(D) It is sold in packs of ten.
 177. What is indicated about Rossfield Hotels Ltd.?
 (A) Some of its workers must earn certificates.
 (B) It recently hired a food services manager.
@@ -1466,6 +1458,16 @@ be returned for full credit. Individual paperback books will receive partial cre
 (B) initial
 (C) ancient
 (D) creative
+179. What will Rossfield Hotels Ltd. most likely pay in December?
+(A) A restocking fee
+(B) A subscription fee
+(C) A past-due invoice
+(D) A refund for unused services
+180. What is stated about the Food Safety Course Book?
+(A) It is available in electronic format.
+(B) It was published in October.
+(C) it will soon be out of print.
+(D) It is sold in packs of ten.
 Questions 181-185 refer to the following online review and menu.
 
 I Review: Pizza in Bobbingworth Submitted by: Gerard Landis
@@ -1493,11 +1495,6 @@ Dessert Pizzas (with brown butter sauce)
 Cinnamon maple £11
 Maple walnut £11
 ALL BEVERAGES: £2
-184. Which pizza is available with a white sauce?
-(A) Maple ham
-(B) Pineapple
-(C) Meatball
-(D) Cinnamon maple
 181. What does Mr. Landis think about the restaurant’s menu?
 (A) There are too few vegetarian options.
 (B) He preferred the restaurant’s previous menu.
@@ -1508,16 +1505,21 @@ ALL BEVERAGES: £2
 (B) pleasing
 (C) sugary
 (D) dear
-185. What is suggested about the restaurant?
-(A) It prepares dessert pizza in only one size.
-(B) It accepts payments in cash only.
-(C) It makes home deliveries.
-(D) It has moved to a larger location. %
 183. How much was the pizza that Mr. Landis’ group ordered for their main course?
 (A) £5
 (B) £11
 (C) £13
 (D) £17
+184. Which pizza is available with a white sauce?
+(A) Maple ham
+(B) Pineapple
+(C) Meatball
+(D) Cinnamon maple
+185. What is suggested about the restaurant?
+(A) It prepares dessert pizza in only one size.
+(B) It accepts payments in cash only.
+(C) It makes home deliveries.
+(D) It has moved to a larger location. %
 Questions 186-190 refer to the following Web page, contact form, and e-mail.
 
 [ https://www.northamcarparts.co.uk/home Home Catalogue Contact Form About Us We Have the Parts You Need Northam Car
@@ -1553,11 +1555,6 @@ that the path from the street to your door is clear of obstructions so the drive
 Thank you for choosing Northam Car Parts to help find your part!
 Bethany Turnhout
 Sales Representative, Northam Car Parts J]
-189. According to the e-mail, what service does IHE provide?
-(A) It sells car insurance.
-(B) It repairs vintage cars.
-(C) It transports packages.
-(D) It cleans streets.
 186. According to the Web page, what has changed recently at Northam Car Parts?
 (A) The hours of operation
 (B) The number of customer inquiries
@@ -1568,16 +1565,21 @@ Sales Representative, Northam Car Parts J]
 (B) He needs a new steering wheel.
 (C) He has owned his car for many years.
 (D) He has a friend who works for Northam Car Parts.
-190. What can be concluded about Northam Car Parts?
-(A) It was recently purchased by Ms. Turnhout.
-(B) It maintains warehouses in several countries.
-(C) It ships to countries that are not listed on its Web page.
-(D) It does not respond to customer inquiries after 8:00 P.M.
 188. What is most likely true about the part that Mr. Aldegunde needs?
 (A) It.was manufacturedinGermany.
 (B) It will take four business days to ship.
 (C) It is too large to transport internationally.
 (D) It is not included in Northam Car Parts’ catalog.
+189. According to the e-mail, what service does IHE provide?
+(A) It sells car insurance.
+(B) It repairs vintage cars.
+(C) It transports packages.
+(D) It cleans streets.
+190. What can be concluded about Northam Car Parts?
+(A) It was recently purchased by Ms. Turnhout.
+(B) It maintains warehouses in several countries.
+(C) It ships to countries that are not listed on its Web page.
+(D) It does not respond to customer inquiries after 8:00 P.M.
 Questions 191-195 refer to the following press release, Web page, and text message.
 
 RHC Continues to Impress
@@ -1612,21 +1614,11 @@ For after-hours service,call
 0904 6802,and someone
 will assist you.
 Alicia Rajani,Office Manager
-194. Why did Ms. Rajani send a text message to Mr. Goh?
-(A) To introduce him to a new neighbor
-(B) To notify him that his wallet was found
-(C) To respond to his request for information
-(D) To provide the leasing office’s hours of operation
 191. According to the press release, what is true about RHC?
 (A) It has an international presence.
 (B) It specializes in designing work spaces.
 (C) It was founded by two construction engineers.
 (D) It has been in business for five years.
-195. Where does Mr. Goh most likely live?
-(A) AtAsten Estates
-(B) At Lakeside Manor
-(C) At Tampines Tower
-(D) At Yishun Terrace
 192. What does the press release suggest about Ms. Badawi?
 (A) She appreciates RHC's approach to expanding housing.
 (B) She owns a unit at one of RHC’s properties.
@@ -1637,6 +1629,16 @@ Alicia Rajani,Office Manager
 (B) 28
 (C) 40
 (D) 60 Mi 4-
+194. Why did Ms. Rajani send a text message to Mr. Goh?
+(A) To introduce him to a new neighbor
+(B) To notify him that his wallet was found
+(C) To respond to his request for information
+(D) To provide the leasing office’s hours of operation
+195. Where does Mr. Goh most likely live?
+(A) AtAsten Estates
+(B) At Lakeside Manor
+(C) At Tampines Tower
+(D) At Yishun Terrace
 Questions 196-200 refer to the following Web page, text-message chain, and online review.
 
 [ https://www.camsfurniture.ca/about us

@@ -1,3 +1,4 @@
+TEST 1
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -5,11 +6,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Ms. Durkin asked for volunteers to help ------- with the employee fitness program.
 (A) she
 (B) her
@@ -35,7 +33,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) about
 (C) upon
 (D) except
-106. With the Gema XTI binoculars, users can -....... see objects that are more than 100 meters away.
+106. With the Gema XTI binoculars, users can ------- see objects that are more than 100 meters away.
 (A) ease
 (B) easy
 (C) easily
@@ -172,17 +170,21 @@ choices for each question are given below the text. Select the best answer to co
 Questions 131-134 refer to the following advertisement.
 
 With Global Strength Gym’s 30-day trial period, you get the opportunity to try out our classes, equipment, and
-facilities. -------. It’s completely risk-free! To sign up, we require your contact lol. information and payment
-details, but you will only be charged if you are a member for ------- 30 days. If you decide within this time that you
-no longer want to be a member of I oz.
-Global Strength, ------- visit our Web site at www.gsgym.com. On the Membership page, elect to
-100.
-134 y°Ur merr|bership and enter the necessary information. It’s that easy!
+facilities. (131) -------. It’s completely risk-free! To sign up, we require your contact information and payment
+details, but you will only be charged if you are a member for (132) ------- 30 days. If you decide within this time that
+you no longer want to be a member of Global Strength, (133) ------- visit our Web site at www.gsgym.com. On the
+Membership
+page, elect to (134) ------- your membership and enter the necessary information. It’s that easy!
 
 131. (A) Throughout the trial, you pay nothing and sign no contract.
 (B) Weight-lifting classes are not currently available.
 (C) A cash deposit is required when you sign up for membership.
 (D) All questions should be e-mailed to customerservice@gsgym.com.
+
+132. (A) noteven
+(B) almost
+(C) over
+(D) less than
 
 133. (A) justly
 (B) regularly
@@ -194,20 +196,13 @@ Global Strength, ------- visit our Web site at www.gsgym.com. On the Membership 
 (C) cancel
 (D) initiate
 
-132. (A) noteven
-(B) almost
-(C) over
-(D) less than
-
 Questions 135-138 refer to the following instructions.
 
 As a Hanson-Roves employee, you are entitled to sick absences, during which you will be paid for time off work for
-health ------- ■ To avoid deductions to your pay, you
-I
-“136't0 provide a physician-signed note as documentation of your illness. ------- — should include the date you were
+health (135) -------. To avoid deductions to your pay, you (136) ------- to provide a physician-signed note as
+documentation of your illness. (137) ------- should include the date you were
 seen by the doctor, a statement certifying that you are unable to perform the duties of your position, and your expected
-date of return. Your supervisor will then forward the documentation to Human Resources. -------
-138.
+date of return. Your supervisor will then forward the documentation to Human Resources. (138) -------.
 Employee health records can be accessed only by those with a valid business reason for reviewing them.
 
 135. (A) reasons
@@ -235,20 +230,18 @@ From: btakemoto@arolischems.co.uk
 Date: 15 July
 Subject: Your first day at Arolis
 Dear Mr. Contini,
-assistant. We look forward to your arrival on 1 August in the Harris Building. Please report to the (141) ------- all
-documents necessary to start work. Note that because of its large size, the Leicester campus of Arolis can be difficult
-to navigate. Studying a campus map will help orient you to the location of the different buildings. Should you have any
-questions, please do not hesitate to contact me.
+Welcome to Arolis Chemicals! Thank you for (139) ------- the full-time, permanent position of laboratory assistant. We
+look forward to your arrival on 1 August in the Harris Building. Please report to the front desk and ask for Jack
+McNolan. He (140) ------- you to the Human Resources office. There, you will obtain your employee badge (141) -------
+all documents necessary to start work.
+
+Note that because of its large size, the Leicester campus of Arolis can be difficult to navigate. Studying a campus map
+will help orient you to the location of the different buildings. (142) -------. Should you have any questions, please do
+not hesitate to contact me.
+
 Sincerely,
 Brandon Takemoto
 HR Administrative Officer
-
-Welcome to Arolis Chemicals! Thank you for (140) ------- the full-time, permanent position of laboratory front desk and
-ask for Jack McNolan. He you to the Human Resources office. There, you will obtain your employee badge
-
-
-
-142. '
 
 139. (A) offering
 (B) accepting
@@ -269,12 +262,11 @@ ask for Jack McNolan. He you to the Human Resources office. There, you will obta
 Questions 143-146 refer to the following article.
 
 (18 April)—MKZ Foods, Inc., the region’s largest exporter of pecans, expects its outgoing shipments to increase
-significantly over the next few months. This the region’s pecan farmers expanded their land area by 20 percent last
-year. According to spokesperson Katharina Seiler, MKZ’s exports could reach a colossal 50,000 metric tons this (143)
-------- is based on the fact that year.
-144. ' MKZ buys most of the yield from the region’s pecan farms and processes it exPort
-145.
-throughout the world. "The availability of new land for in the region is creating opportunities for growth,” said Ms.
+significantly over the next few months. This (143) ------- is based on the fact that the region’s pecan farmers expanded
+their land area by 20 percent last year. According to spokesperson Katharina Seiler, MKZ’s exports could reach a
+colossal 50,000 metric tons this year. (144) -------. MKZ buys most of the yield from the region’s pecan farms and
+processes it (145) ------- export throughout the world. "The availability of new land for (146) ------- in the region is
+creating opportunities for growth,” said Ms.
 Seiler. “I believe MKZ is going to have a truly outstanding year.”
 
 143. (A) cost
@@ -282,15 +274,15 @@ Seiler. “I believe MKZ is going to have a truly outstanding year.”
 (C) decision
 (D) forecast
 
-145. (A) on
-(B) for
-(C) in
-(D) by
-
 144. (A) Such a figure is unprecedented in the company’s history.
 (B) Moreover, Ms. Seiler holds an advanced degree in economics.
 (C) Pecans are high in vitamins and minerals.
 (D) Still, MKZ shares have been profitable in recent years.
+
+145. (A) on
+(B) for
+(C) in
+(D) by
 
 146. (A) farming
 (B) farmer
@@ -896,6 +888,8 @@ Vietnam.
 (B) At Hotel Lenoir
 (C) At Picard Seafood
 (D) At the Delphine Street Grill
+
+TEST 2
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -903,11 +897,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Ms. Carpenter will be attending the conference with ------- marketing team.
 (A) she
 (B) her
@@ -923,7 +914,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) wins
 (C) winning
 (D) winner
-104. Ireland’s largest software producer will be opening a large facility in Cork.
+104. Ireland’s largest software producer will ------- be opening a large facility in Cork.
 (A) soon
 (B) such
 (C) ever
@@ -953,7 +944,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) representatives
 (C) represented
 (D) represent
-110. I have attached my resume detailing my experience in the hotel industry.
+110. I have attached my resume detailing my ------- experience in the hotel industry.
 (A) extensive
 (B) punctual
 (C) prospective
@@ -1006,7 +997,7 @@ the position.
 (B) equal
 (C) obliged
 (D) essential
-120. Choosing the best software tool to eliminate computer viruses is rarely simple, -...........- it is . important to
+120. Choosing the best software tool to eliminate computer viruses is rarely simple, ------- it is important to
 seek expert advice.
 (A) why
 (B) then
@@ -1055,7 +1046,7 @@ purposes.
 (B) Seldom
 (C) However
 (D) Thoroughly
-129. The long-awaited Weka 2XG digital camera will finally be - ....... at a product exhibition on August 16.
+129. The long-awaited Weka 2XG digital camera will finally be ------- at a product exhibition on August 16.
 (A) reduced
 (B) unveiled
 (C) consulted
@@ -1113,7 +1104,8 @@ Thanks for a great year! In case you haven’t heard, Henwith Home Supply will b
 spring. This additional retail site will be located in the shopping centre at the corner of Aberton Parkway and Sutton
 Avenue in Derbyshire.
 We will be accepting applications for cashiers and sales positions (137) ------- 1 April. The personnel 136. director
-will review applicants’ qualifications from 2 April to 6 April, and --•— is scheduled to begin one week later. -------
+will review applicants’ qualifications from 2 April to 6 April, and --•— is scheduled to begin one week later.
+(138) -------
 Best, Amy Henwith, CEO
 Henwith Home Supply
 
@@ -1127,15 +1119,15 @@ Henwith Home Supply
 (C) according to
 (D) for
 
-138. (A) Feel free to share this news with any interested friends.
-(B) Make sure you have received all of the material.
-(C) Contact Henwith Home Supply if you are still waiting for a response.
-(D) Access to the main entrance will be blocked by construction.
-
 137. (A) trainer
 (B) training
 (C) train
 (D) trained
+
+138. (A) Feel free to share this news with any interested friends.
+(B) Make sure you have received all of the material.
+(C) Contact Henwith Home Supply if you are still waiting for a response.
+(D) Access to the main entrance will be blocked by construction.
 
 Questions 139-142 refer to the following article.
 
@@ -1177,8 +1169,8 @@ Dear Mr. Parker,
 has recently bought this product to inform them that certain models are being recalled for repair. In these models, the
 electronic chip that enables the digital conversion of light is faulty. i'44’' P'ease ’i'45” whether your camera has
 this problem by checking the serial number on the bottom of the camera. If it ends with the letters TVX, a repair will
-be required. Daqtex will pay all shipping costs for sending your Mini-V back to us. In addition, we will repair (146)
-------- free of charge.
+be required. Daqtex will pay all shipping costs for sending your Mini-V back to us. In addition, we will repair
+(146) ------- free of charge.
 Thank you,
 Inez Lofaro, Customer Service Manager Daqtex Industries
 
@@ -1807,6 +1799,8 @@ your work.
 (B) Katowice
 (C) Cracow
 (D) Wroclaw
+
+TEST 3
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -1814,11 +1808,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. York Development Corporation marked the ------- of the Ford Road office complex with a ribbon-cutting ceremony.
 (A) opens
 (B) opening
@@ -1902,7 +1893,8 @@ needs.
 (B) measure
 (C) problem
 (D) ability
-117. At Derwin Securities, trainees alternate attending information sessions and working closely with assigned mentors.
+117. At Derwin Securities, trainees alternate ------- attending information sessions and working closely with assigned
+mentors.
 (A) along
 (B) against
 (C) between
@@ -1984,9 +1976,10 @@ Questions 131-134 refer to the following article.
 
 (3 September)—Five years ago, Brian Trang signed a five-year lease to open his restaurant, Trang’s Bistro, at 30 Luray
 Place. Mr. Trang admits that the first two years of operation were quite 131 ' "^e °^er SP'cy f°oc* frorri vietnam’s
-centra' re9l0n’” he explains. “We didn’t do well at first -y~- the cuisine is based on unfamiliar herbs and hot flavors.
+centra' re9l0n’” he explains. “We didn’t do well at first (132) ------- the cuisine is based on unfamiliar herbs and hot
+flavors.
 It took a while to catch on with
-132.
+
 customers.” But Mr. Trang was confident the food would gain in popularity, and he was correct. next year.
 
 133. Mr. Trang has just signed another five-year lease, and he is planning ------- ^e space
@@ -2050,8 +2043,9 @@ Congratulations on your recent
 139.
 in Tuchman’s Autopay system. Thank you for signing up for this convenient billing system. Your automatic payments will
 begin with the next billing cycle on
-1 March. . Your statements will come to you electronically and your payment will be
-deducted from your designated bank account. You may ------- the account from which the funds 141. are withdrawn. Simply
+1 March, (140) -------. Your statements will come to you electronically and your payment will be
+deducted from your designated bank account. You may (141) ------- the account from which the funds are withdrawn.
+Simply
 log in to the My Account section on our Web site https://www.tuchmans.ky, select Autopay, and follow the instructions to
 enter the alternate account information. Please contact customer service if you have 142 us'n9 Tuchman’s Autopay.
 Tuchman’s Billing Department
@@ -2061,15 +2055,15 @@ Tuchman’s Billing Department
 (C) enrolls
 (D) enrollment
 
-141. (A) own
-(B) settle
-(C) open
-(D) change
-
 140. (A) Our billing clerks are happy to serve you.
 (B) You will no longer receive a bill by post.
 (C) We appreciate our loyal customers.
 (D) Take advantage of our special offers.
+
+141. (A) own
+(B) settle
+(C) open
+(D) change
 
 142. (A) any difficulties
 (B) more difficult
@@ -2767,6 +2761,8 @@ your work.
 (C) Reply to the message with the hours they can work
 (D) Go to a different distribution center
 Raven Notifications
+
+TEST 4
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -2774,11 +2770,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The regional manager will arrive tomorrow, so please ensure that all ------- documents are ready.
 (A) she
 (B) her
@@ -2814,7 +2807,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) is admitting
 (C) admitted
 (D) to admit
-108. To receive an electronic reminder when payment is due, set up an online account Albright Bank.
+108. To receive an electronic reminder when payment is due, set up an online account ------- Albright Bank.
 (A) of
 (B) about
 (C) over
@@ -2983,8 +2976,8 @@ Date: 25 October
 Subject: Registration complete
 Dear Ms. Sandoval,
 Welcome to the Source Work jobs network, the leading online career matching service. Your receive periodic notifications
-about open positions in your area. 137 ' Therefore, we will not share your name or address with anyone. At any point,
-you can select the link at the bottom of any e-mail you receive from us to unsubscribe or change your e-mail
+about open positions in your area. (137) -------. Therefore, we will not share your name or address with anyone. At any
+point, you can select the link at the bottom of any e-mail you receive from us to unsubscribe or change your e-mail
 preferences. If you have any questions or comments, feel free to contact us.
 Sincerely,
 The Source Work team
@@ -3022,11 +3015,11 @@ Date: February 8
 Re: Payroll changes
 Beginning on March 15, we will be using a new payroll service that will affect a number of our current payroll
 processes. First, weekly payroll checks will be mailed on Thursday instead of Friday. Direct-deposit payroll payments
-will also be processed a day direct-deposit payments will no longer be e-mailed. Instead, employees will be able to this
-information by accessing their payroll accounts online.
+will also be processed a day direct-deposit payments will no longer be e-mailed. Instead, employees will be able to
+(140) ------- this information by accessing their payroll accounts online.
 Other processes will remain the same. All time cards will continue to be due to the payroll . A complete, updated list
-of instructions for payroll procedures ------- to all employees on or before March 1. If you have any questions before
-then, please contact Leonti Belousov at ext. 5810. . Second, pay stubs for
+of instructions for payroll procedures (142) ------- to all employees on or before March 1. If you have any questions
+before then, please contact Leonti Belousov at ext. 5810. . Second, pay stubs for
 department by Monday at 6:00 P.M.
 
 139. (A) twice
@@ -3053,11 +3046,14 @@ Questions 143-146 refer to the following article.
 
 Tasty Treat in Kentron
 Kentron’s own Groovato Gelato was founded in 2010 when Luciano Algieri, an Italian immigrant to the United States,
-bought a ------- on Coverby Avenue. The building had previously housed the Hopscotch Ice Cream Company, and Algieri was
-able to hire many former Hopscotch employees. Teaching —- ice-cream crafters to make gelato proved to be an easy task.
-------- his product, Algieri started with an old family recipe. He then enhanced the flavor with
-145.
-secret ingredients plus unusual combinations of fruits and nuts, ------- ■ There are now three store locations in the
+bought a (143) ------- on Coverby Avenue. The building had previously housed the Hopscotch Ice Cream Company, and
+Algieri was
+able to hire many former Hopscotch employees. Teaching (144) ------- ice-cream crafters to make gelato proved to be an
+easy task.
+(145) ------- his product, Algieri started with an old family recipe. He then enhanced the flavor with
+
+secret ingredients plus unusual combinations of fruits and nuts. (146) -------. There are now three store locations in
+the
 Kentron area. Residents are lucky to have this gem!
 
 146. (A) Banana walnut is slightly more expensive.
@@ -3744,6 +3740,8 @@ friend on the piano Stop! This is the end of the test. If you finish before time
 (B) “Dinner by the Riverbank”
 (C) “A Single Morning”
 (D) “Everybody Smiles”
+
+TEST 5
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -3751,11 +3749,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Ms. Tillinghast has received several awards ------- her innovative ideas.
 (A) away
 (B) for
@@ -3796,7 +3791,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) includes
 (C) is included
 (D) including
-109. Cabinetmaker Finley Orcheta uses the finest woodworking machines imported Denmark.
+109. Cabinetmaker Finley Orcheta uses the finest woodworking machines imported ------- Denmark.
 (A) from
 (B) against
 (C) about
@@ -3821,7 +3816,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) closely
 (C) recently
 (D) newly
-117. A marketing campaign was designed to target of the three demographics we identified.
+117. A marketing campaign was designed to target ------- of the three demographics we identified.
 (A) which
 (B) other
 (C) either
@@ -3846,7 +3841,7 @@ Cafe.
 -------.
 (A) themselves
 (B) their own
-114. The poll shows how often company executives make financial decisions that are by employee opinions.
+114. The poll shows how often company executives make financial decisions that are ------- by employee opinions.
 (A) acted
 (B) trained
 (C) reminded
@@ -3868,7 +3863,7 @@ Cafe.
 (B) institutions
 (C) sensations
 (D) reductions
-123. After the team meeting next week, Ms. Li whether the project deadline needs to be changed.
+123. After the team meeting next week, Ms. Li ------- whether the project deadline needs to be changed.
 (A) to decide
 (B) deciding
 (C) will decide
@@ -3921,15 +3916,11 @@ choices for each question are given below the text. Select the best answer to co
 Questions 131-134 refer to the following announcement.
 
 We are pleased to announce that the installation of the new manufacturing equipment in our main plant has been
-completed. The new machines work flow by allowing for flexibility in
+completed. The new machines (131) ------- work flow by allowing for flexibility in production. With six mixing tanks of
+(132) ------- sizes, we expect to be able to fill a wider range of orders, from small to very large. This (133) -------
+is an important way to ensure that Balm Manufacturing continues to be a leader in the fragrance industry.
 
-
-
-
-production. With six mixing tanks of sizes, we expect to be able to fill a wider range of orders, from small to very
-large. This (134) ------- is an important way to ensure that Balm I Manufacturing continues to be a leader in the
-fragrance industry. . Jim Martel, who is organizing this effort, will contact each of you soon with details.
-131.
+(134) -------. Jim Martel, who is organizing this effort, will contact each of you soon with details.
 
 131. (A) have been improved
 (B) were improving
@@ -3951,7 +3942,8 @@ Questions 135-138 refer to the following Web page.
 
 www.kateweicommunications.com Marketing your business can be confusing. Newspapers and magazines are , social media
 platforms have become even more critical marketing outlets. Kate Wei Communications utilizes both traditional outlets
-and the latest communication platforms. ------- — . In addition to exceptional print services, Kate Wei Communications
+and the latest communication platforms. (137) -------. In addition to exceptional print services, Kate Wei
+Communications
 has the strengthen your company’s image today!
 
 
@@ -4018,16 +4010,18 @@ Questions 143-146 refer to the following article.
 
 Sparkle Pro Enterprises Opens American Factory
 Worldwide News
-MANCHESTER (10 April)—Sparkle Pro Enterprises, a leading Belgium-based ------- ofcleaning products, is expanding its
-territory. The company has just opened its first plant in the United States, in Indianapolis. For more than forty years,
+MANCHESTER (10 April)—Sparkle Pro Enterprises, a leading Belgium-based (143) ------- ofcleaning products, is expanding
+its territory. The company has just opened its first plant in the United States, in Indianapolis. For more than forty
+years,
 Sparkle Pro has been making and distributing household and industrial cleaners to a wide range of vendors, including
-retail outlets and hotel chains, throughout Europe. -------.
-144.
-The Indianapolis facility will require the company to hire 300 additional employees ------- the end 145. of this year in
-order for it to achieve full capacity. According to Egon Bretz, the new director of North American operations, Sparkle
+retail outlets and hotel chains, throughout Europe. (144) -------.
+
+The Indianapolis facility will require the company to hire 300 additional employees (145) ------- the end 145. of this
+year in order for it to achieve full capacity. According to Egon Bretz, the new director of North American operations,
+Sparkle
 Pro is confident that it will be able to train a large number of personnel quickly. Mr. Bretz expects no significant
-------- in meeting these needs.
-146.
+(146) ------- in meeting these needs.
+
 
 
 
@@ -4686,6 +4680,8 @@ BDW Evening
 (B) £39.00
 (C) £45.00
 (D) £52.00
+
+TEST 6
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -4693,11 +4689,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Jesper Associates currently has ------- with 26 different food suppliers.
 (A) contracting
 (B) contracts
@@ -4748,7 +4741,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) inspected
 (C) attached
 (D) managed
-111. WRUZ Radio will broadcast a new show to business news and economic analysis.
+111. WRUZ Radio will broadcast a new show ------- to business news and economic analysis.
 (A) allowed
 (B) prepared
 (C) dedicated
@@ -4784,7 +4777,7 @@ service in Quebec.
 (B) widen
 (C) width
 (D) wide
-118. Mr. Kim considers punctuality a crucial for all his assistants to have.
+118. Mr. Kim considers punctuality a crucial ------- for all his assistants to have.
 (A) device
 (B) type
 (C) action
@@ -4824,7 +4817,7 @@ enter the site.
 (B) fully
 (C) nearly
 (D) well
-126. The Klassin Group’s booth at the Liberty Architecture Expo has garnered much .
+126. The Klassin Group’s booth at the Liberty Architecture Expo has garnered much -------.
 (A) interest
 (B) interests
 (C) interested
@@ -4932,9 +4925,10 @@ through 36. We have contacted Higwam, our elevator maintenance contractor, who (
 shafts.
 This is to alert all residents that beginning tomorrow and through the end of the week, you are likely to see Higwam
 technicians working in the lobby. They are planning to work on one unit at a time in order to keep the others
-operational while repairs are in progress, so for the next few ------- • there may continue to be prolonged wait times.
+operational while repairs are in progress, so for the next few (141) ------- there may continue to be prolonged wait
+times.
 -------.
-141. 142.
+ 142.
 For any questions, please contact our office. We apologize for the inconvenience and appreciate your patience.
 
 139. (A) Between
@@ -4962,9 +4956,10 @@ Questions 143-146 refer to the following article.
 DAKAR (August 4)—Nentique Laboratories, Inc., announced today the development of a new variety of organic wheat that
 (143) ------- heat. Dozens of plants were cross-pollinated over many years to produce this variety, known as GR-712. It
 joins a growing list of (144) ------- that can withstand high temperatures during extended dry periods. “Some farmers in
-regions close to the equator focus on rice production because rice grows well in hot climates. But in the Sahara, it is
+regions close to the equator focus (145) ------- on rice production because rice grows well in hot climates. But in the
+Sahara, it is
 too dry
-145.
+
 for much of the year,” explains company spokesman Ahmad Niang. “But for a small investment in GR-712 seeds, farmers will
 now be able to grow wheat in our region.” can, in turn, be reinvested in better machinery, which will encourage more
 environmentally friendly farming practices. (146) -------. This added income
@@ -5125,16 +5120,16 @@ effective online seminars are a great opportunity for businesses that are new to
 utilizing the software to its full potential.
 Our instructors are professionals who have used our tools to grow their own businesses. For more information and to make
 a reservation for a seminar, please visit our Web site at kimformarketingsolutions.com/seminarsignup.
-159. According to the notice, what qualification do instructors share?
-(A) They have worked for the company for many years.
-(B) They are experienced users of the e-mail software.
-(C) They participated in designing the software.
-(D) They work in the marketing department.
 158. What is one purpose of the notice?
 (A) To inform customers about a service
 (B) To discuss a new product line
 (C) To introduce a marketing instructor
 (D) To remind customers of an upcoming deadline
+159. According to the notice, what qualification do instructors share?
+(A) They have worked for the company for many years.
+(B) They are experienced users of the e-mail software.
+(C) They participated in designing the software.
+(D) They work in the marketing department.
 160. The word "grow” in paragraph 3, line 1 is closest in meaning to
 (A) become
 (B) expand
@@ -5598,6 +5593,8 @@ your work.
 (B) Always use the water-saving setting.
 (C) Always select the extra-rinse feature.
 (D) Ensure that the soap drawer is firmly closed.
+
+TEST 7
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -5605,11 +5602,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. If ------- are not satisfied with an item, return it for a full refund within 30 days of purchase.
 (A) you
 (B) your
@@ -5691,7 +5685,7 @@ second-quarter earnings.
 (B) ahead of
 (C) nearby
 (D) close to
-117. Main Street Restaurant offers a menu of prepared lunch and dinner meals.
+117. Main Street Restaurant offers a menu of ------- prepared lunch and dinner meals.
 (A) thought
 (B) thoughtfulness
 (C) thoughts
@@ -5711,7 +5705,7 @@ second-quarter earnings.
 (B) quickest
 (C) quickly
 (D) quicken
-121. The annual report has been posted online, the director’s office has not yet received a printed copy.
+121. The annual report has been posted online, ------- the director’s office has not yet received a printed copy.
 (A) but
 (B) why
 (C) with
@@ -5772,8 +5766,9 @@ Questions 131-134 refer to the following letter.
 
 Dear PGD Account Holder,
 online- and telephone-based services, but also to our brick-and-mortar locations. Our three To assist you even better in
-the future, our Smithville branch will be temporarily closed for renovations July 8-22. -------. In the meantime, our
-other two regional branches in Pine Grove and I uu. Bradford will maintain normal business -------. We value your
+the future, our Smithville branch will be temporarily closed for renovations July 8-22. (133) -------. In the meantime,
+our other two regional branches in Pine Grove and I uu. Bradford will maintain normal business (134) -------. We value
+your
 feedback and will respond to any concerns that you may have as soon as possible.
 Sincerely,
 Edwin Chen, Operations Manager
@@ -6537,6 +6532,8 @@ Consulting.
 (B) August 15
 (C) August 19
 (D) August 22
+
+TEST 8
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -6544,11 +6541,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Ms. Villanueva has extensive experience in corporate ------- and budgeting.
 (A) financially
 (B) financed
@@ -6584,7 +6578,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) original
 (C) originals
 (D) originally
-108. Durr Island has become popular with tourists its rich culture of art and music.
+108. Durr Island has become popular with tourists ------- its rich culture of art and music.
 (A) provided that
 (B) because of
 (C) even
@@ -6752,8 +6746,8 @@ Questions 135-138 refer to the following article.
 
 Cherville Simplifies Local Tourism
 10 May—The city of Cherville boasts charming architecture and a breathtaking countryside that has long
-been appreciated by residents. Thanks to the recent introduction of a train service, tourists are now able to (136)
-------- the city as well. As a result of Cherville’s rise in popularity, existing tourism-related businesses are
+been appreciated by residents. Thanks to the recent introduction of a train service, tourists are now able to
+(136) ------- the city as well. As a result of Cherville’s rise in popularity, existing tourism-related businesses are
 booming.
 To help tourists and businesses, the Cherville Commerce Bureau has debuted the Citycard. When swiped, the card
 automatically applies ------- at local businesses and attractions. The Bureau 137. believes that the Citycard will
@@ -7463,6 +7457,8 @@ your work.
 (B) They should be phased out in the future.
 (C) They should replace in-person meetings.
 (D) They work well for quick exchanges of information.
+
+TEST 9
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -7470,11 +7466,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Every batch of sauce at Generita’s Bistro is processed meticulously by ------- expert chefs.
 (A) they
 (B) their
@@ -7485,12 +7478,12 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) greatly
 (C) greatness
 (D) greatest
-103. At Rojelle’s Fine Dining, we use the freshest available to make our salads.
+103. At Rojelle’s Fine Dining, we use the freshest ------- available to make our salads.
 (A) applications
 (B) subjects
 (C) ingredients
 (D) factors
-104. Professor Benguigui will present his paper the natural history conference tomorrow.
+104. Professor Benguigui will present his paper ------- the natural history conference tomorrow.
 (A) by
 (B) at
 (C) of
@@ -7542,7 +7535,7 @@ online services.
 (B) this
 (C) its
 (D) that
-114. Amoxitron’s research team will hire ...... ...... interns to assist with laboratory duties.
+114. Amoxitron’s research team will hire ------- interns to assist with laboratory duties.
 (A) given
 (B) several
 (C) whole
@@ -7557,7 +7550,7 @@ online services.
 (B) constructed
 (C) constructive
 (D) construct
-117. Maki Kayano’s book offers techniques for business tasks with speed and precision.
+117. Maki Kayano’s book offers techniques for ------- business tasks with speed and precision.
 (A) executing
 (B) equipping
 (C) returning
@@ -7572,7 +7565,7 @@ online services.
 (B) among
 (C) throughout
 (D) between
-120. Because Mount Akoyola is so challenging for climbers, ... ...... have reached its peak.
+120. Because Mount Akoyola is so challenging for climbers, ------- have reached its peak.
 (A) any
 (B) either
 (C) other
@@ -7680,10 +7673,10 @@ From: Northways Professional Development
 Sent: April 20
 Subject: Workshop 4/28-4/30
 DearWorkshop Participants, We look forward to seeing you at the digital storytelling workshop. On the first day, when
-you enter the Albin College campus, attendants will ------- you to lot 43 and the Toteman Building. We will
+you enter the Albin College campus, attendants will (135) ------- you to lot 43 and the Toteman Building. We will
 I 00.
-begin each day in conference room 9. Coffee, tea, snacks, and fruit ------- in the mornings. Lunch
-136.
+begin each day in conference room 9. Coffee, tea, snacks, and fruit (136) ------- in the mornings. Lunch
+
 will be sandwiches and salads from Black Horse Restaurant. (137) -------.
 In the afternoons, we will be working in the computer lab. We suggest that you assemble some images that you would like
 to use for your project. It will be (138) ------- for you to have them saved on a digital storage device beforehand. If
@@ -7695,11 +7688,6 @@ Gina Kapuski
 (C) pass
 (D) instruct
 
-138. (A) useful
-(B) surprised
-(C) difficult
-(D) amazing
-
 136. (A) will be provided
 (B) were provided
 (C) providers
@@ -7710,29 +7698,36 @@ Gina Kapuski
 (C) Please let us know if you have any dietary restrictions.
 (D) There is a one-time parking charge of fifteen dollars.
 
+138. (A) useful
+(B) surprised
+(C) difficult
+(D) amazing
+
 Questions 139-142 refer to the following article.
 
 Venley Foods Responsive to Changing Consumers
-Who cares where the tomatoes in your salad actually came from? -------, an increasing number of I OU. people do,
+Who cares where the tomatoes in your salad actually came from? (139) -------, an increasing number of I OU. people do,
 according to a study conducted by the Consumer Group. In fact, the study shows that many consumers would pay an average
-of 10 percent more when given the exact source of a fresh food product. ------- ■ Some grocery stores, such as Venley
-Foods in Boston, have taken advantage of the trend and used it to implement ------- branding and marketing. “If we can
-tell a story about our product,” says Venley Foods CEO Minji Kim, “then we’ve added ------- 'n minds of consumers.”
+of 10 percent more when given the exact source of a fresh food product. (140) ------- ■ Some grocery stores, such as
+Venley
+Foods in Boston, have taken advantage of the trend and used it to implement (141) ------- branding and marketing. “If we
+can tell a story about our product,” says Venley Foods CEO Minji Kim, “then we’ve added (142) ------- 'n minds of
+consumers.”
 
 139. (A) Carefully
 (B) Apparently
 (C) Formerly
 (D) Rarely
 
-141. (A) smarts
-(B) smartly
-(C) smarter
-(D) smartness
-
 140. (A) Fresh food can be refrigerated for up to two days.
 (B) Many grocery stores have been extending their hours.
 (C) Most studies are published in consumer magazines.
 (D) The number increases to 20 percent in large cities.
+
+141. (A) smarts
+(B) smartly
+(C) smarter
+(D) smartness
 
 142. (A) value
 (B) time
@@ -7758,11 +7753,6 @@ used to inspect these areas and then target the most likely areas of concern.
 (C) financial
 (D) finances
 
-146. (A) Meanwhile
-(B) Similarly
-(C) Otherwise
-(D) Fortunately
-
 144. (A) balance
 (B) examination
 (C) expectation
@@ -7772,6 +7762,11 @@ used to inspect these areas and then target the most likely areas of concern.
 (B) The parts have all been replaced with higher quality materials.
 (C) The next stage of the project involves scanning the affected areas.
 (D) Its style and sleek design made it popular with the public.
+
+146. (A) Meanwhile
+(B) Similarly
+(C) Otherwise
+(D) Fortunately
 
 PART 7
 Directions: In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and
@@ -8420,6 +8415,8 @@ your work.
 (B) They are held in the morning.
 (C) They last the same amount of time.
 (D) They are recorded for future playback.
+
+TEST 10
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -8427,11 +8424,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Please contact the product distributor, not the retail store, if ------- need replacement parts.
 (A) your
 (B) you
@@ -8527,7 +8521,8 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) registered
 (C) registers
 (D) registration
-120. There will be a software upgrade tomorrow, please back up any important files you have stored on the server.
+120. There will be a software upgrade tomorrow, ------- please back up any important files you have stored on the
+server.
 (A) rather
 (B) while
 (C) so
@@ -8597,25 +8592,17 @@ Questions 131-134 refer to the following memo.
 To: All Employees
 Subject: Server Maintenance Reminder
 Date: March 11
-mandatory server maintenance and
-131.
-. There will be no Internet service in the building from 7:00 P.M. Wednesday, March 12, until 9:00 A.M. Thursday, March
-13. In addition, please note there will be no remote access available. Therefore, you will not be able to log in to the
-server from outside the office. this regularly scheduled maintenance, you will not have access to your e-mail, calendar,
-or
+Please be advised it is time for the IT department to (131) ------- mandatory server maintenance and updates.
+(132) -------. There will be no Internet service in the building from 7:00 P.M. Wednesday, March 12, until 9:00 A.M.
+Thursday, March 13. In addition, please note there will be no remote access available. Therefore, you will not be able
+to log in to the server from outside the office. (133) ------- this regularly scheduled maintenance, you will not have
+access to your e-mail, calendar, or contacts. Employees should plan accordingly. We (134) ------- any inconvenience this
+may cause.
 
-
-Please be advised it is time for the IT department to updates. (132) ------- contacts. Employees should plan
-accordingly. We
-134.
-any inconvenience this may cause.
-
-
-
-131. (A)
-(B)
-(C)
-(D) suggest perform cancel revise
+131. (A) suggest
+(B) perform
+(C) cancel
+(D) revise
 132. (A) The updates will be e-mailed to all employees.
 (B) Please reply if you would like to participate.
 (C) The process will begin tomorrow evening.
@@ -8708,9 +8695,9 @@ From: Madeleine DeVries, Director of Operations To:
 All Employees
 Date: June 1
 Re: Travel Policy
-To help reduce -------, the officers have voted to change the company’s travel policy. The revised policy will be
-------- on June 15. From that point forward, employees traveling within the country will be required to submit their
-travel requests to the accounting office no later than three weeks before the date of departure. -------
+To help reduce (143) -------, the officers have voted to change the company’s travel policy. The revised policy will be
+(144) ------- on June 15. From that point forward, employees traveling within the country will be required to submit
+their travel requests to the accounting office no later than three weeks before the date of departure. -------
 145.
 146 excePt'ons t0 this policy will be decided on a case-by-case basis and must first be approved by the individual
 employee’s supervisor.
@@ -8725,15 +8712,15 @@ employee’s supervisor.
 (C) purchased
 (D) overturned
 
-146. (A) Any
-(B) Additional
-(C) Previous
-(D) These
-
 145. (A) The accounting office will be closed for renovations next week.
 (B) Travel is important for maintaining relationships with clients.
 (C) The officers periodically review and revise key company policies.
 (D) Requests for international travel must be sent at least one month in advance.
+
+146. (A) Any
+(B) Additional
+(C) Previous
+(D) These
 
 PART 7
 Directions: In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and
@@ -8892,16 +8879,16 @@ technicians and don’t need to pay anything if a device is beyond repair.
 (B) It was recently established.
 (C) It repairs mobile phones only.
 (D) It accepts payment by credit card only.
-160. In paragraph 2, line 5, the word “beyond” is closest in meaning to
-(A) superior to
-(B) very costly to
-(C) in immediate need of
-(D) outside the reach of
 159. When did Ms. Pradhan pick up her mobile phone?
 (A) On Tuesday
 (B) On Wednesday
 (C) On Thursday
 (D) On Friday '
+160. In paragraph 2, line 5, the word “beyond” is closest in meaning to
+(A) superior to
+(B) very costly to
+(C) in immediate need of
+(D) outside the reach of
 
 Questions 161-163 refer to the following memo.
 
@@ -8960,12 +8947,6 @@ J
 (B) Because she is overseeing a new project
 (C) Because she wrote a book about the town of Danton
 (D) Because she is a frequent user of the library’s computers
-167. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “It will require
-both financial resources from dedicated patrons and additional staff hours.”
-(A) [1]
-(B) [2]
-(C) [3]
-(D) [4]
 165. What is most likely true about Ms. Gonzalez?
 (A) She is a retired librarian.
 (B) She has applied for a job at the library.
@@ -8976,6 +8957,12 @@ both financial resources from dedicated patrons and additional staff hours.”
 (B) Replacing old computers
 (C) Transferring books to electronic format
 (D) Reorganizing the nonfiction section
+167. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “It will require
+both financial resources from dedicated patrons and additional staff hours.”
+(A) [1]
+(B) [2]
+(C) [3]
+(D) [4]
 
 Questions 168-171 refer to the following online chat discussion.
 

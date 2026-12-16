@@ -853,8 +853,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Edison Delivery’s trucks leave the warehouse promptly ------- 6:00 A.M. each morning.
 (A) at
 (B) on
@@ -976,7 +976,7 @@ century.
 (B) abandon
 (C) resign
 (D) discourage
-125. The state’s tourism Web site provides information on many of the area's popular ------- .
+125. The state’s tourism Web site provides information on many of the area's popular -------.
 (A) situations
 (B) appeals
 (C) demands
@@ -1002,7 +1002,7 @@ century.
 (B) intense
 (C) direct
 (D) sudden
-130. Experts recommend that the cooling system be checked by a service technician at regular ------- .
+130. Experts recommend that the cooling system be checked by a service technician at regular -------.
 (A) expanses
 (B) intervals
 (C) classifications
@@ -1050,8 +1050,9 @@ From: Victor Cotillo
 Date: March 4
 Subject: Information
 Please look at the proposed survey that was just added to our team folder. The first section asks (135) ------- to rate
-their favorite vegetables. We felt shoppers might prefer a particular vegetable only if it is fresh and in season. (136)
--------, we also ask what frozen vegetables they buy most frequently and why. In addition, we (137) ------- a series of
+their favorite vegetables. We felt shoppers might prefer a particular vegetable only if it is fresh and in season.
+(136) -------, we also ask what frozen vegetables they buy most frequently and why. In addition, we (137) ------- a
+series of
 questions about food preparation and convenience.
 We feel this survey will give us a better picture of what our customers want. Please look over everything and quickly
 respond with any thoughts. (138) -------.
@@ -1081,10 +1082,11 @@ Dear Vendors,
 Starting next month, the owners of the Grove Center Flea Market will charge a flat daily rate of $10 to use the onsite
 parking deck. This means customers who drive to our weekly flea market will no longer enjoy free parking. I’m concerned
 that this might (139) ------- some shoppers from coming, which will hurt our businesses.
-As president of the Grove Center Flea Market, I have asked the owners to consider waiving or reducing the fee. (140)
--------. The nearest other large-scale parking facility is at city hall, three long blocks from our site. Street parking
-is available but can be (141) ------- to find. Please reply to all if you have any thoughts on alternative (142)
--------.
+As president of the Grove Center Flea Market, I have asked the owners to consider waiving or reducing the fee.
+(140) -------. The nearest other large-scale parking facility is at city hall, three long blocks from our site. Street
+parking
+is available but can be (141) ------- to find. Please reply to all if you have any thoughts on alternative
+(142) -------.
 Best,
 Alan Coleman
 139. (A) remove
@@ -1182,16 +1184,16 @@ returns must be made within 30 days. A receipt is required to make a return.
 Subtotal
 Sales tax (6.25%)
 Total
-150. What must a customer do to return an item?
-(A) Complete an online form
-(B) Bring the item back within six months
-(C) Show an original store receipt
-(D) Mail the item to the manufacturer
 149. What is indicated about the T-shirt?
 (A) It was made by Lunarwave.
 (B) It is a size large.
 (C) It is made of cotton.
 (D) It was sold at a discounted price. 270
+150. What must a customer do to return an item?
+(A) Complete an online form
+(B) Bring the item back within six months
+(C) Show an original store receipt
+(D) Mail the item to the manufacturer
 Questions 151-152 refer to the following text-message chain.
 
 Monica Blanco (10:43 A.M.)
@@ -1210,16 +1212,16 @@ I'm at work right now. When I see Mr. Cho,I'll ask him if it is OK to do your sh
 mine.
 Monica Blanco (11:50 A.M.)
 Thank you! I appreciate it.
-152. Who most likely is Mr. Cho?
-(A) A temporary worker
-(B) A party planner
-(C) A supervisor
-(D) A friend of Ms. Blanco’s
 151. At 11:39 A.M., what does Ms. Morgan mean when she writes, “I might be able to"?
 (A) She could help organize a weekend event.
 (B) She could work Ms. Blanco’s hours on Friday.
 (C) She could pick up some food for a party.
 (D) She could meet with Ms. Blanco during her break.
+152. Who most likely is Mr. Cho?
+(A) A temporary worker
+(B) A party planner
+(C) A supervisor
+(D) A friend of Ms. Blanco’s
 Questions 153-154 refer to the following memo.
 
 MEMO
@@ -1259,11 +1261,6 @@ June tQ discuss the benefits and concerns about safety and traffic regulations, 
 drawbacks of driverless buses. Visit the Swansea Town Council’s Web site at www.swanseatowncouncil.gov.uk to learn more.
 becoming a reality before long, but only in specific cases. “I believe they would be particularly useful during
 festivals and special events,” he said. “I can’t imagine them being on the roads every day.”
-157. What is indicated about Ms. Deepak?
-(A) She was recently elected to the Swansea Town Council.
-(B) She collected data for a computer system.
-(C) She took notes during an emergency meeting.
-(D) She traveled to Malaga as a consultant.
 155. What is the purpose of the article-?
 (A) To explain how a new technology works
 (B) To report on a group’s recent activities
@@ -1274,6 +1271,11 @@ festivals and special events,” he said. “I can’t imagine them being on the
 (B) Traffic regulations must be revised to accommodate them.
 (C) They are practical for limited purposes.
 (D) They are appropriate for Malaga but not for Swansea.
+157. What is indicated about Ms. Deepak?
+(A) She was recently elected to the Swansea Town Council.
+(B) She collected data for a computer system.
+(C) She took notes during an emergency meeting.
+(D) She traveled to Malaga as a consultant.
 Questions 158-161 refer to the following job posting.
 
 Morves Laboratories of Seoul is seeking an associate research scientist who will work collaboratively with a team of
@@ -1296,6 +1298,11 @@ To apply, submit a resumS and cover letter to www.morveslaboratories.co.kr/caree
 (B) Its workforce is primarily based in Europe.
 (C) Its main purpose is to develop new medicines.
 (D) It partners with another company for product distribution.
+159. What is one responsibility of the position?
+(A) Analyzing information from experiments
+(B) Designing safe packaging materials
+(C) Operating manufacturing equipment
+(D) Responding to patient inquiries
 160. According to the job posting, what should an applicant possess?
 (A) Knowledge of medical regulations
 (B) Expertise in editing medical journals
@@ -1306,11 +1313,6 @@ To apply, submit a resumS and cover letter to www.morveslaboratories.co.kr/caree
 (B) By submitting a r6sum6 online
 (C) By calling a recruiting professional
 (D) By e-mailing a current employee
-159. What is one responsibility of the position?
-(A) Analyzing information from experiments
-(B) Designing safe packaging materials
-(C) Operating manufacturing equipment
-(D) Responding to patient inquiries
 Questions 162-164 refer to the following e-mail.
 
 *** E-mail ***
@@ -1372,16 +1374,16 @@ Hopper Technology Corporate Security B
 (B) To promote the sale of a new product
 (C) To alert authorities to a security problem
 (D) To announce a new company policy
-167. The word “gain” in paragraph 2, line 3, Is closest in meaning to
-(A) win
-(B) obtain
-(C) collect
-(D) increase
 166. What is suggested about Mr. Shepard?
 (A) He first contacted corporate security two days ago.
 (B) He does not use the corporate parking garage.
 (C) He does not know where Paulsen Hall is located.
 (D) He has the company app installed on his mobile device. 276
+167. The word “gain” in paragraph 2, line 3, Is closest in meaning to
+(A) win
+(B) obtain
+(C) collect
+(D) increase
 Questions 168-171 refer to the following online chat discussion.
 
 Margo Basset [9:16 A.M.] Hi, All.Where are we with the schedule for the weekly New Assets * lunch series for our new
@@ -1397,26 +1399,26 @@ by the end of this week.
 Margo Basset [9:31 A.M.] And they'll all be held at the midtown office. Stephan Ruess [9:32 A.M.]Correct.Four of our
 seven new hires are permanently assigned to the midtown office.The other new hires will be there on session days for
 required training. i #
-170. How many sessions still need speakers?
-(A) One
-(B) Three
-(C) Four
-(D) Six
 168. What is suggested about the New Assets lunch session on June 10 ?
 (A) It will be led by Ms. Abubakar.
 (B) It will be introduced by Mr. Mithat.
 (C) It will feature Ms. Basset.
 (D) It will include information about cryptocurrencies.
-171. What is true about the New Assets lunch series?
-(A) It is the main component of employee training.
-(B) It will be held in the same location every week.
-(C) It will consist exclusively of panel discussions.
-(D) It will include presenters from outside the company.
 169. At 9:27 A.M., what does Ms. Basset mean when she writes, “That sounds good”?
 (A) She is eager to attend the New Assets lunch series.
 (B) She approves of Ms. Abubakar’s idea.
 (C) She is pleased with all the session topics.
 (D) She looks forward to meeting the recently hired employees. m in H s? % vO 1I 1  -
+170. How many sessions still need speakers?
+(A) One
+(B) Three
+(C) Four
+(D) Six
+171. What is true about the New Assets lunch series?
+(A) It is the main component of employee training.
+(B) It will be held in the same location every week.
+(C) It will consist exclusively of panel discussions.
+(D) It will include presenters from outside the company.
 Questions 172-175 refer to the following article.
 
 handbook was written specifically for the rT , , , Galway Department of Transportation, its GALWAY (1 July)—Eva Urban
@@ -1482,21 +1484,11 @@ in the Westside Park a beautiful setting. The food was provided project. Accordi
 Catering, which included Manuel Yuen, “Mayor Fugate was individual chocolate cake for each guest instrumental in making
 last year’s decorated with the GNA logo, fund-raising festival for the park a huge success.” The festival raised
 thousands of “It was a delightful surprise,” said The GNA reception was held in the an
-179. In the article, the word "instrumental” in paragraph 1, line 12, is closest in meaning to
-(A) mechanical
-(B) informal
-(C) musical
-(D) essential
 176. What does the invoice suggest about Ms. Shibata?
 (A) She will be the guest of honor at an event.
 (B) She charged the GNAfor its catering order.
 (C) She is the organizer of the GNA’s reception.
 (D) She will be decorating some cakes herself. Ii
-180. How many people most likely attended the GNA reception?
-(A) 5
-(B) 50
-(C) 100
-(D) 200
 177. When was Dawn Sky Catering required to pay $500 to the GNA?
 (A) On November 30
 (B) On December 6
@@ -1507,6 +1499,16 @@ thousands of “It was a delightful surprise,” said The GNA reception was held
 (B) Mayor Fugate was asked to reduce her speech.
 (C) Mayor Fugate took questions from the audience.
 (D) Mayor Fugate was invited to join the GNA.
+179. In the article, the word "instrumental” in paragraph 1, line 12, is closest in meaning to
+(A) mechanical
+(B) informal
+(C) musical
+(D) essential
+180. How many people most likely attended the GNA reception?
+(A) 5
+(B) 50
+(C) 100
+(D) 200
 Questions 181-185 refer to the following letter and e-mail.
 
 Chisaka Gaming Systems
@@ -1546,11 +1548,6 @@ assist with this arrangement.
 Thank you!
 Jennifer Kinkaid
 Alban Computers, Games, and More 1
-184. What can be concluded about Mr. Heisenberger?
-(A) He was not satisfied with his purchase.
-(B) He called Ms. Granger to discuss options.
-(C) He did not bring his system in for repair.
-(D) He requested a two-week turnaround.
 181. Why did Mr. Matsui send the letter?
 (A) To advertise a new product
 (B) To alert a customer to a problem
@@ -1561,16 +1558,21 @@ Alban Computers, Games, and More 1
 (B) A retail store
 (C) A repair company
 (D) A game rental service
-185. What does Ms. Kinkaid request in her e-mail?
-(A) Free products
-(B) System upgrades
-(C) Computer monitors
-(D) Temporary replacements 1m
 183. In the e-mail, the word “program” in paragraph 2, line 3, is closest in meaning to
 (A) schedule
 (B) plan
 (C) broadcast
 (D) software
+184. What can be concluded about Mr. Heisenberger?
+(A) He was not satisfied with his purchase.
+(B) He called Ms. Granger to discuss options.
+(C) He did not bring his system in for repair.
+(D) He requested a two-week turnaround.
+185. What does Ms. Kinkaid request in her e-mail?
+(A) Free products
+(B) System upgrades
+(C) Computer monitors
+(D) Temporary replacements 1m
 Questions 186-190 refer to the following e-mail and Web pages.
 
 *** E-mail ***
@@ -1618,16 +1620,6 @@ The Ushindi Group at 0800 205 555, or send an e-mail to info@theushindigroup.co.
 (B) She responded to an employee questionnaire.
 (C) She is a member of the management team.
 (D) She is highly skilled in survey development.
-189. What news is reported on the second Web page?
-(A) Service rates will soon increase.
-(B) A marketing manager has been replaced.
-(C) Surveys will be conducted on a monthly basis.
-(D) An automated customer contact system will launch. :IiV:
-190. What digital marketing service will The Ushindi Group change based on responses to its survey?
-(A) Service A
-(B) Service B
-(C) Service C
-(D) Service D
 187. What will most likely happen on February 23 ?
 (A) The Ushindi Group’s Web site will be updated.
 (B) Mr. Bunyasi will review the advertising budget.
@@ -1638,6 +1630,16 @@ The Ushindi Group at 0800 205 555, or send an e-mail to info@theushindigroup.co.
 (B) It was not distributed to clients according to the origihal timetable.
 (C) It was revised after the management . team’s meeting.
 (D) It was sent to clients around the world.
+189. What news is reported on the second Web page?
+(A) Service rates will soon increase.
+(B) A marketing manager has been replaced.
+(C) Surveys will be conducted on a monthly basis.
+(D) An automated customer contact system will launch. :IiV:
+190. What digital marketing service will The Ushindi Group change based on responses to its survey?
+(A) Service A
+(B) Service B
+(C) Service C
+(D) Service D
 Questions 191-195 refer to the following article and Web pages.
 
 Director Rubio Celebrated the honor classic That House. MERRINGTON (My 20,-A„togh Mro l his Rubioaward recited -winning
@@ -1671,21 +1673,11 @@ deal. I thought this would be an excellent way to spend a Saturday, so I went! I
 films I saw was new to me: it was about scientists on a mission in space. I loved it! ;S: For a movie fan like me,
 Merrington Cinema’s promotion was perfect. I understand there will be a similar promotion for Meredeth Bui’s films in
 October. I'll be sure to I take advantage of great offers like this again. :! —Talia Pak
-194. What did Ms. Pak find surprising about Mr. Rubio?
-(A) He is teaching at a local film school.
-(B) He directed movies for nearly 40 years.
-(C) He worked in many genres.
-(D) He has opened his own movie theater.
 191. According to the article, how did Mr. Rubio become interested in the cinema?
 (A) His family worked in the movie business.
 (B) He participated in a film club at school.
 (C) He visited a movie theater frequently in his youth.
 (D) He used to be a ticket seller in a movie theater.
-195. What movie did Ms. Pak see recently for the first time?
-(A) Put a Roof on It
-(B) Through a Diamond Rain
-(C) Weekends and Memories
-(D) The Strange Drive
 192. According to the first Web page, why is Merrington Cinema offering a promotion?
 (A) It recently opened and wants to attract customers.
 (B) It is celebrating a director’s birthday.
@@ -1696,6 +1688,16 @@ October. I'll be sure to I take advantage of great offers like this again. :! �
 (B) They all focus on friendships.
 (C) They are all early films of Mr. Rubio’s.
 (D) They have all received awards.
+194. What did Ms. Pak find surprising about Mr. Rubio?
+(A) He is teaching at a local film school.
+(B) He directed movies for nearly 40 years.
+(C) He worked in many genres.
+(D) He has opened his own movie theater.
+195. What movie did Ms. Pak see recently for the first time?
+(A) Put a Roof on It
+(B) Through a Diamond Rain
+(C) Weekends and Memories
+(D) The Strange Drive
 Questions 196-200 refer to the following policy and e-mails.
 
 Submission Policy

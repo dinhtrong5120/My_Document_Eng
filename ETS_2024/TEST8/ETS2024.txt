@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The order is estimated to arrive ------- November 15.
 (A) by
 (B) until
@@ -116,12 +113,13 @@ Group in February.
 (B) near
 (C) in
 (D) of
-122. Central Oregon Power must renew the at least 30 days before the current one expires.
+122. Central Oregon Power must renew the ------- at least 30 days before the current one expires.
 (A) contractor
 (B) contract
 (C) contracting
 (D) contracted
-123. Please park on the west side of the building parking spaces closer to the entrance can be used by customers.
+123. Please park on the west side of the building ------- parking spaces closer to the entrance can be used by
+customers.
 (A) instead of
 (B) so that
 (C) resulting from
@@ -157,7 +155,7 @@ program.
 (B) formula
 (C) article
 (D) decision
-130. Rayel Pharmaceutical provides a list of its and their affiliations on its Web site.
+130. Rayel Pharmaceutical provides a list of its ------- and their affiliations on its Web site.
 (A) research
 (B) researching
 (C) researched
@@ -175,11 +173,11 @@ From: jblaire@blaireaccounting.ca
 Re: AUTOMATIC REPLY
 Date: 9 January, 10:34 AM
 Hello, and thank you for contacting Blaire Accounting. I will be out of the office until 31 January. I will respond to
-your message when I -------. If you need ------- ass's^ance’ please contact Susan Lewis, my administrative assistant, at
-slewis@blaireaccounting.ca. You can ------- call her directly
+your message when I (131) -------. If you need (132) ------- ass's^ance’ please contact Susan Lewis, my administrative
+assistant, at slewis@blaireaccounting.ca. You can (133) ------- call her directly
 1 33a
-at 416-555-0193. -------.
-134.
+at 416-555-0193. (134) -------.
+
 Jean Blaire, President
 
 131. (A) recover
@@ -206,9 +204,9 @@ Questions 135-138 refer to the following notice.
 
 Attention customers of Metro Coffee: We are excited to announce that we (135) ------- a second Metro Coffee store! As
 you know, we recently expanded our offerings to include baked goods as well as coffee. As a result, our (136) -------
-has increased significantly. To keep up with demand, we decided that a second store was necessary. -------. Our new
-space is substantially ------- but offers the same wide selection of items. Make
-137. 138. sure to stop by and check out our new location today!
+has increased significantly. To keep up with demand, we decided that a second store was necessary. (137) -------. Our
+new space is substantially (138) ------- but offers the same wide selection of items. Make
+ 138. sure to stop by and check out our new location today!
 
 135. (A) will open
 (B) can open
@@ -234,13 +232,14 @@ Questions 139-142 refer to the following memo.
 
 To: All Ferrese Hotel Employees From: Sergio Prieto, Hotel Manager Date: Monday, July 4 Subject:
 Global Shipping Partners Conference
-The Ferrese Hotel will be hosting the Global Shipping Partners Conference next week, from Tuesday to Sunday. -------,
+The Ferrese Hotel will be hosting the Global Shipping Partners Conference next week, from Tuesday to Sunday.
+(139) -------,
 management expects to see many more customers in the hotel’s
 139 ■
-restaurants and gift shops. -------. I will be hiring temporary staff to ensure that ------- can meet
+restaurants and gift shops. (140) -------. I will be hiring temporary staff to ensure that (141) ------- can meet
 * 140. 141.
-these increased demands. Please take the time to help them learn our ------- when they are
-142.
+these increased demands. Please take the time to help them learn our (142) ------- when they are
+
 here. Doing so will ensure that all operations run smoothly while the conference is taking place.
 
 139. (A) If not
@@ -248,15 +247,15 @@ here. Doing so will ensure that all operations run smoothly while the conference
 (C) Therefore
 (D) In the meantime
 
-141. (A) it
-(B) we
-(C) both
-(D) something
-
 140. (A) Restaurant renovations are almost completed.
 (B) Conference registration forms have been posted online.
 (C) Applications will be reviewed later this week.
 (D) The business center will also be busier than usual.
+
+141. (A) it
+(B) we
+(C) both
+(D) something
 
 142. (A) lines
 (B) steps
@@ -265,10 +264,11 @@ here. Doing so will ensure that all operations run smoothly while the conference
 
 Questions 143-146 refer to the following article.
 
-DALLAS (July 28)—Zura Technology Solutions (ZTS) announced today that it has completed the ------- of an office building
-located at 425 Van Kirk Street here in Dallas. The building, most 143. recently the headquarters of Brickhall Insurance,
-will serve as ZTS’s ------- base of operations.
-144.
+DALLAS (July 28)—Zura Technology Solutions (ZTS) announced today that it has completed the (143) ------- of an office
+building located at 425 Van Kirk Street here in Dallas. The building, most 143. recently the headquarters of Brickhall
+Insurance,
+will serve as ZTS’s (144) ------- base of operations.
+
 The company’s relocation from Fort Worth is expected to be complete by the end of the calendar year. (145) -------. “Our
 decision to acquire the building reflects ZTS’s ongoing commitment to the Dallas area and will enable us to better serve
 our customers, business partners, and stakeholders,” said Gloria Rubirosa, ZTS’s CEO. “From our new home in Dallas, we
@@ -635,26 +635,26 @@ Cristophe?
 (B) A book editor
 (C) A local business person
 (D) An industry leader
-179. In the book review, the word “sole” in paragraph 2, line 5, is closest in meaning to
-(A) underlying
-(B) entire
-(C) only
-(D) usual
 177. What is indicated about Skymill Publishing?
 (A) It recently won an award.
 (B) It specializes in business books.
 (C) It is currently hiring.
 (D) It is releasing its first book.
-180. On what page does the essay with notably minimal new information begin?
-(A) Page 34
-(B) Page 51
-(C) Page 83
-(D) Page 119
 178. According to the book review, what is the topic of the book introduction?
 (A) The current need for strong business leadership
 (B) Learning from famous business leaders
 (C) Popular training programs in corporations
 (D) Process improvements that work
+179. In the book review, the word “sole” in paragraph 2, line 5, is closest in meaning to
+(A) underlying
+(B) entire
+(C) only
+(D) usual
+180. On what page does the essay with notably minimal new information begin?
+(A) Page 34
+(B) Page 51
+(C) Page 83
+(D) Page 119
 
 Questions 181-185 refer to the following policy and e-mail.
 
@@ -678,11 +678,6 @@ should bring their trays to the conference room on the third floor right beside 
 our meeting from 12:45 P.M. until 4:00 P.M.
 Thank you. We look forward to your input at the meeting.
 Eugene Lasich, Expansion Committee Chair Tanyalog Industries
-183. In the e-mail, the word “complimentary” in paragraph 1, line 4, is closest in meaning to
-(A) free
-(B) healthy
-(C) favorable
-(D) balanced
 181. According to the policy, what is shown on a digital panel?
 (A) The agenda for an upcoming meeting
 (B) Rules for meeting room use
@@ -693,6 +688,11 @@ Eugene Lasich, Expansion Committee Chair Tanyalog Industries
 (B) Close the door
 (C) Turn off the lights
 (D) Clean up the space
+183. In the e-mail, the word “complimentary” in paragraph 1, line 4, is closest in meaning to
+(A) free
+(B) healthy
+(C) favorable
+(D) balanced
 184. What should committee members do at Window 4 ?
 (A) Collect meeting materials
 (B) Show proof of identification

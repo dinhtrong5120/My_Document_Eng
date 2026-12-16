@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The new policy allows employees to set ------- own working hours under certain conditions.
 (A) they
 (B) their
@@ -61,7 +58,8 @@ hotel.
 (B) neutral
 (C) possible
 (D) frequent
-111. To make room for conference attendees, visitors to the office building should use the rear parking area tomorrow.
+111. To make room for conference attendees, ------- visitors to the office building should use the rear parking area
+tomorrow.
 (A) regular
 (B) regularly
 (C) regularize
@@ -171,19 +169,20 @@ Questions 131-134 refer to the following advertisement.
 
 Estella Guitar Lessons: Piay with the Best
 Whether you play acoustic guitar (131) ------- electric, taking lessons with an Estella Guitar teacher is the best way
-to improve your ability. With years of experience crafting playing techniques, -------
-132. qualified instructors can tailor lessons to focus on the skills you want to fine-tune. Receive a customized
-learning plan to set goals and overcome the challenges that cause many players to get discouraged. -------. An Estella
+to improve your ability. With years of experience crafting playing techniques, (132) -------
+ qualified instructors can tailor lessons to focus on the skills you want to fine-tune. Receive a customized
+learning plan to set goals and overcome the challenges that cause many players to get discouraged. (133) -------. An
+Estella
 Guitar teacher will help boost your confidence.
-133.
+
 At Estella Guitar, we believe that playing music is a way of expressing yourself. (134) -------, we will help you go
 beyond the familiar chords and riffs to develop your own identity as a musician. Ready to get started? Visit
 www.estellaguitar.com/lessons to get matched with the right instructor for you!
 
-134. (A) Sofar
-(B) With that in mind
-(C) On a different note
-(D) At that point
+131. (A) is
+(B) or
+(C) likely
+(D) from
 
 132. (A) our
 (B) ourselves
@@ -195,10 +194,10 @@ www.estellaguitar.com/lessons to get matched with the right instructor for you!
 (C) The best resource for you as a learner is an expert to guide your progress.
 (D) It took them several years to master their instruments.
 
-131. (A) is
-(B) or
-(C) likely
-(D) from
+134. (A) Sofar
+(B) With that in mind
+(C) On a different note
+(D) At that point
 
 Questions 135-138 refer to the following policy.
 
@@ -206,8 +205,8 @@ In-home delivery takes approximately one week after an order is shipped from our
 based on the location of your (135) ------- and your availability for accepting the item. Vernico Furniture will work
 with a carrier (136) ------- an appointment that is convenient for you. Typical hours are Monday through Friday between
 8 A.M. and 5 P.M., (137) ------- evening appointments can often be arranged. Upon arrival at your home, the item will be
-placed in the location you desire. . Assembly is included as well.
-138.
+placed in the location you desire. (138) -------. Assembly is included as well.
+
 
 135. (A) garden
 (B) records
@@ -279,10 +278,10 @@ In a commercial kitchen, all refrigerators are required to have a thermometer th
 chef is responsible for checking these thermometers throughout the day to ensure that the kitchen is in compliance at
 all times.
 Also important to consider is (144) -------. Thermometers should always be located in the warmest spot in the
-refrigerator. (145) -------. This location is also appropriate because it allows the thermometer to be easily (146)
-------- as soon as the door is opened.
+refrigerator. (145) -------. This location is also appropriate because it allows the thermometer to be easily
+(146) ------- as soon as the door is opened.
 
-143.
+
 (A) ranges
 (B) ranger
 (C) ranged

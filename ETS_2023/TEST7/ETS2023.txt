@@ -854,8 +854,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The Sandville Community Center received ------- of art supplies.
 (A) donating
 (B) donated
@@ -956,7 +956,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) environments
 (C) environmental
 (D) environmentally
-121. Before starting the motor, make sure the brake is ------- .
+121. Before starting the motor, make sure the brake is -------.
 (A) engage
 (B) engages
 (C) engagement
@@ -976,7 +976,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) each
 (C) there
 (D) which
-125. There may be flaws in the computer code that we are not aware of ------- .
+125. There may be flaws in the computer code that we are not aware of -------.
 (A) yet
 (B) soon
 (C) far
@@ -1157,16 +1157,16 @@ Sincerely,
 Alfredo Moreno
 Community Relations Manager
 Bethany Construction and Engineering
-150. What is indicated about the Parsons Road project?
-(A) It was delayed three times.
-(B) It requires additional funding.
-(C) It is expected to begin on October 12.
-(D) It will make walking near the road safer.
 149. What is the purpose of the e-mail?
 (A) To inform local companies about upcoming construction
 (B) To request feedback on a road-improvement plan
 (C) To advise businesses about a new traffic light
 (D) To ask for help in distributing information
+150. What is indicated about the Parsons Road project?
+(A) It was delayed three times.
+(B) It requires additional funding.
+(C) It is expected to begin on October 12.
+(D) It will make walking near the road safer.
 Questions 151-152 refer to the following text-message chain.
 
 i SST5I
@@ -1186,16 +1186,16 @@ Let’s hope it gets resolved soon. Our clients don’t wait—if we don’t res
 to the nextsupplier.
 Nicolette Kone (11:02 A.M.)
 That’s true.I’ll let you know if I get any updates.
-152. At 11:02 A.M., what does Ms. Kone most likely mean when she writes, “That’s true”?
-(A) She feels that the supplier makes unreasonable requests.
-(B) She understands that customers can be impatient.
-(C) She thinks her company needs a new service provider.
-(D) She expects to receive a status update soon.
 151. What is Mr. Diallo unable to do?
 (A) Access his e-mail account
 (B) Locate his Internet provider
 (C) Update his resume information
 (D) Contact the tech support team
+152. At 11:02 A.M., what does Ms. Kone most likely mean when she writes, “That’s true”?
+(A) She feels that the supplier makes unreasonable requests.
+(B) She understands that customers can be impatient.
+(C) She thinks her company needs a new service provider.
+(D) She expects to receive a status update soon.
 Questions 153-154 refer to the following sign.
 
 Attention!
@@ -1205,16 +1205,16 @@ beauty. New rock piles can also endanger hikers who traditionally rely on stacke
 Park officials are the only ones who should be stacking rocks, and they do so strategically on trails where the path may
 be unclear. If you see rocks that have been stacked, please leave them alone, and do not create confusion by making your
 own stack.
-154. According to the sign, what do park officials do?
-(A) They coordinate group activities.
-(B) They create directional markers.
-(C) They issue resource permits.
-(D) They grant access to a scenic overlook.
 153. What is the purpose of the sign?
 (A) To describe a historic monument
 (B) To warn hikers about dangerous trails
 (C) To change a behavior of visitors
 (D) To ask for help with a building project
+154. According to the sign, what do park officials do?
+(A) They coordinate group activities.
+(B) They create directional markers.
+(C) They issue resource permits.
+(D) They grant access to a scenic overlook.
 Questions 155-157 refer to the following article.
 
 According to Mr. Shaw, the company also utilizes software that tracks the T . . . , , . producer, the processing date,
@@ -1236,16 +1236,16 @@ pesticides. The issue has since attracted national attention.
 (B) The steps in a production process
 (C) The results of some product testing
 (D) The process for evaluating new vendors
-157. What does the article suggest about Orinti, Inc.?
-(A) It is considering some packaging alternatives.
-(B) It is changing its leadership team.
-(C) It wants to keep its recipes confidential.
-(D) It gets information from an electronic tracking system.
 156. Why did Mr. Shaw issue a public statement?
 (A) To announce a policy change
 (B) To apologize for an oversight
 (C) To correct some misinformation
 (D) To reveal a new regional partner
+157. What does the article suggest about Orinti, Inc.?
+(A) It is considering some packaging alternatives.
+(B) It is changing its leadership team.
+(C) It wants to keep its recipes confidential.
+(D) It gets information from an electronic tracking system.
 Questions 158-160 refer to the following notice.
 
 Learn about Woodworking Multonia Hardware, Inc., is offering an online video course about basic ing. — [1] —. The course
@@ -1330,11 +1330,6 @@ award and speak about your recent initiatives.
 Sincerely,
 bJoxyyVctrwC&b Noor Darwish, CEO
 Allegrino Travel Agency
-167. The word “covered” in paragraph 2, line 7, is closest in meaning to
-(A) paid
-(B) hidden
-(C) insured
-(D) guarded
 165. What is indicated about Ms. Delgado’s work?
 (A) It has increased public awareness of her company.
 (B) It involves evaluating contributions made by employees.
@@ -1345,6 +1340,11 @@ Allegrino Travel Agency
 (B) Present an award to a colleague
 (C) Consider becoming a shareholder
 (D) Give a speech at a company meeting 216
+167. The word “covered” in paragraph 2, line 7, is closest in meaning to
+(A) paid
+(B) hidden
+(C) insured
+(D) guarded
 Questions 168-171 refer to the following text-message chain.
 
 _
@@ -1370,11 +1370,6 @@ I understand. Thank you for the information, Are you available to come out and s
 needs to be done?
 Matt Clayton (10:12 A.M.)
 I will have someone from our office get in touch with you by phone to schedule a visit.
-170. At 10:08 A.M., what does Mr. Benedict most likely mean when he writes, "I understand”?
-(A) He will reschedule a visit.
-(B) He will follow up with Ms. Bosworth.
-(C) He knows that the final cost may vary from the estimate.
-(D) He knows what materials need to be purchased.
 168. Why did Mr. Benedict contact Mr. Clayton?
 (A) To apply for a job
 (B) To request a service
@@ -1385,6 +1380,11 @@ I will have someone from our office get in touch with you by phone to schedule a
 (B) Inspector
 (C) Plumber
 (D) Salesperson
+170. At 10:08 A.M., what does Mr. Benedict most likely mean when he writes, "I understand”?
+(A) He will reschedule a visit.
+(B) He will follow up with Ms. Bosworth.
+(C) He knows that the final cost may vary from the estimate.
+(D) He knows what materials need to be purchased.
 171. What should Mr. Benedict expect next?
 (A) Delivery of a television
 (B) Removal of some wires
@@ -1454,11 +1454,6 @@ journalists for the book. It is true that I could have included a greater variet
 people whose views he most wanted to hear were just too busy to speak with me before the publishing deadline. Perhaps
 this is something I can address in an updated edition of the book.
 Qi Chien
-179. What is suggested about Mr. Gottlieb in the e-mail?
-(A) He has worked at the same company as Ms. Chien.
-(B) He met Ms.Chien at a restaurant industry conference.
-(C) He was interviewed by Ms. Chien for one of her books.
-(D) He has reviewed other books written by Ms. Chien.
 176. What is the focus of Ms. Chien’s book?
 (A) How to properly train chefs
 (B) How to develop recipes
@@ -1469,16 +1464,21 @@ Qi Chien
 (B) It is outdated.
 (C) It is imaginative.
 (D) It is well organized. 1 &
-180. What group of people was Ms. Chien unable to speak to before her deadline?
-(A) Chefs
-(B) Diners
-(C) Journalists
-(D) Restaurant owners
 178. In the review, the word “sense" in paragraph 2, line 3, is closest in meaning to
 (A) intelligence
 (B) idea
 (C) chance
 (D) direction & ' f%
+179. What is suggested about Mr. Gottlieb in the e-mail?
+(A) He has worked at the same company as Ms. Chien.
+(B) He met Ms.Chien at a restaurant industry conference.
+(C) He was interviewed by Ms. Chien for one of her books.
+(D) He has reviewed other books written by Ms. Chien.
+180. What group of people was Ms. Chien unable to speak to before her deadline?
+(A) Chefs
+(B) Diners
+(C) Journalists
+(D) Restaurant owners
 Questions 181-185 refer to the following e-mail and text message.
 
 *** E-mail ***
@@ -1510,21 +1510,11 @@ Harriet Trimble [8:07 A.M.]
 Also, there has been a change to the layout drawing. Now f we are to install a mannequin display where the two shelving
 units were and then move the shelving units to the side walls.I will bring an updated copy for you whenI come over this
 afternoon.
-184. What does Ms. Trimble suggest is the date of the new Vint Apparel location’s grand opening?
-(A) May 26
-(B) June 15
-(C) June 20
-(D) July 1
 181. What does Mr. Vinton suggest in the e-mail?
 (A) He has worked with Ms.Trimble before.
 (B) A neon sign has already been delivered to Vint Apparei’s new location.
 (C) He plans to inspect the store on Monday.
 (D) Vint Apparel’s new location is in a shopping center.
-185. What will Ms. Trimble do with the updated layout drawing?
-(A) She will hang it in her office.
-(B) She will review it with Mr. Vinton.
-(C) She will take it to Mr. Ortega.
-(D) She will mail it to Vint Apparel.
 182. According to the e-mail, how many rectangular light fixtures will be delivered?
 (A) One
 (B) Two
@@ -1535,6 +1525,16 @@ afternoon.
 (B) In the center of the store
 (C) To the left of the entrance
 (D) To the right of the cashier station
+184. What does Ms. Trimble suggest is the date of the new Vint Apparel location’s grand opening?
+(A) May 26
+(B) June 15
+(C) June 20
+(D) July 1
+185. What will Ms. Trimble do with the updated layout drawing?
+(A) She will hang it in her office.
+(B) She will review it with Mr. Vinton.
+(C) She will take it to Mr. Ortega.
+(D) She will mail it to Vint Apparel.
 Questions 186-190 refer to the following Web page and e-mails.
 
 Foursquare Housing offers corporate housing with apartment units in the greater Miltonville area. The apartments are
@@ -1577,21 +1577,11 @@ apartment here will also become available in August. This would be very convenie
 Sincerely,
 Sam Flannery
 Leasing Agent
-189. What does Mr. Flannery offer to send Ms. Steuber?
-(A) A map of Miltonville
-(B) A rental contract
-(C) Photos of apartments
-(D) Resident reviews of properties
 186. What is true about ail of the apartments listed on the Web site?
 (A) They are in downtown Miltonville.
 (B) They are near public transportation.
 (C) They have swimming pools.
 (D) They are in high-rise buildings.
-190. What does Mr. Flannery suggest about Warder Technology’s corporate • headquarters?
-(A) It is a twenty-minute drive from Miltonville.
-(B) It is next to the Center Tower building.
-(C) It is on the same road as the Regent Apartments.
-(D) It has a large parking garage.
 187. What apartment would best fit the requirements mentioned by Ms. Steuber?
 (A) Center Tower
 (B) Angora Plaza
@@ -1602,6 +1592,16 @@ Leasing Agent
 (B) Foursquare Housing will purchase a new building.
 (C) Warder Technology will reach the end of its lease.
 (D) An apartment building will be renovated.
+189. What does Mr. Flannery offer to send Ms. Steuber?
+(A) A map of Miltonville
+(B) A rental contract
+(C) Photos of apartments
+(D) Resident reviews of properties
+190. What does Mr. Flannery suggest about Warder Technology’s corporate • headquarters?
+(A) It is a twenty-minute drive from Miltonville.
+(B) It is next to the Center Tower building.
+(C) It is on the same road as the Regent Apartments.
+(D) It has a large parking garage.
 Questions 191-195 refer to the following e-mails and Web page.
 
 *** E-mail ***
@@ -1653,26 +1653,26 @@ Director, Everlast Hospital
 (B) To invite nurses to give feedback
 (C) To announce an employment opportunity
 (D) To request suggestions for naming a robot
-194. What suggestion from Ms. Duy did the robotics company most likely apply?
-(A) The robot will now play games with patients.
-(B) The robot will get quieter wheels.
-(C) The robot will respond to voice commands.
-(D) The robot will now be available for photographs with patients. WHm in II "J i1
 192. What task did Deonardo perform on January 28?
 (A) It analyzed patients’ health data.
 (B) It made copies of patients' records.
 (C) It brought medications to patients.
 (D) It played music to entertain patients.
-195. What does the hospital plan to do in the near future?
-(A) Replace the robot
-(B) Buy more robots
-(C) Advertise its robot
-(D) Repair the robot
 193. In the second e-mail, what does Ms. Robertson indicate about Deonardo?
 (A) It has a display that looks like a face.
 (B) It works closely with doctors.
 (C) It will begin serving patients their meals.
 (D) It has a special charging base.
+194. What suggestion from Ms. Duy did the robotics company most likely apply?
+(A) The robot will now play games with patients.
+(B) The robot will get quieter wheels.
+(C) The robot will respond to voice commands.
+(D) The robot will now be available for photographs with patients. WHm in II "J i1
+195. What does the hospital plan to do in the near future?
+(A) Replace the robot
+(B) Buy more robots
+(C) Advertise its robot
+(D) Repair the robot
 Questions 196-200 refer to the following e-mail, advertisement, and online form.
 *** E-mail ***
 To: management team@pfi.co.uk

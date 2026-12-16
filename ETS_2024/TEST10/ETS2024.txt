@@ -5,11 +5,8 @@ You are encouraged to answer as many questions as possible within the time allow
 separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. According to the department head, ------- are ready to begin work on the Arborney Bridge project.
 (A) us
 (B) we
@@ -25,7 +22,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) for
 (C) first
 (D) nearly
-104. Contact Frank Marilli in the IT department yOU have any problems with the new database software.
+104. Contact Frank Marilli in the IT department ------- you have any problems with the new database software.
 (A) and
 (B) then
 (C) but
@@ -70,7 +67,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) recent
 (C) modern
 (D) scenic
-113. Overall, charitable donations rose last year, specific dollar amounts are not yet available.
+113. Overall, charitable donations rose last year, ------- specific dollar amounts are not yet available.
 (A) although
 (B) neither
 (C) whenever
@@ -237,13 +234,13 @@ Questions 139-142 refer to the following notice.
 
 April 2
 DearTP&G Customer, Takoradi Power & Gas (TP&G) is committed to providing every customer with dependable electricity
-service. To this end, we need to make some improvements to our -------. A maintenance
+service. To this end, we need to make some improvements to our (139) -------. A maintenance
 139 ■ crew will be
-upgrading transformers in your neighbourhood on or about 22 April, beginning at 10 A.M. -------, we will need to shut
-off the electricity to residences in your area from approximately
-140.
-10 A.M. to 1 P.M. on that day. -------. We hope that by ------- this notice, any disruptions caused by
-141. 142. the planned outage will be minimized.
+upgrading transformers in your neighbourhood on or about 22 April, beginning at 10 A.M. (140) -------, we will need to
+shut off the electricity to residences in your area from approximately
+
+10 A.M. to 1 P.M. on that day. (141) -------. We hope that by (142) ------- this notice, any disruptions caused by
+ 142. the planned outage will be minimized.
 
 139. (A) office
 (B) system
@@ -378,16 +375,16 @@ I haven't updated the prices yet though, as 1 haven’t decided whether we will 
 I'm sure you agree with me that the design firm did a great job upgrading the kitchen and making the dining room
 brighter and more inviting.
 Kerensa
-152. What most likely is attached to the e-mail?
-(A) A price list
-(B) A revised menu
-(C) A photograph of food
-(D) A lighting plan for a dining room
 151. Who most likely is Mr. Khemradj?
 (A) An interior decorator
 (B) A restaurant owner
 (C) An architect
 (D) A head chef
+152. What most likely is attached to the e-mail?
+(A) A price list
+(B) A revised menu
+(C) A photograph of food
+(D) A lighting plan for a dining room
 
 Questions 153-154 refer to the following application form.
 

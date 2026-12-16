@@ -1,3 +1,4 @@
+TEST 1
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -5,11 +6,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Departmental restructuring will be discussed at the ------- monthly meeting.
 (A) next
 (B) always
@@ -142,7 +140,8 @@ satisfying.
 (B) Outside
 (C) Every
 (D) While
-127. Complaints about its new line of kitchen appliances led Loxevo, Inc., to adopt higher for assessing quality.
+127. Complaints about its new line of kitchen appliances led Loxevo, Inc., to adopt higher ------- for assessing
+quality.
 (A) standards
 (B) features
 (C) risks
@@ -208,11 +207,13 @@ Youngstown, Ohio 44515
 Dear Valued Customer:
 For the last three years we have charged the same wholesale prices for our baked goods, including cakes, pies, cookies,
 and brownies. We regret that sharply rising prices for our raw ingredients, such as sugar and fruit, have forced us to
-raise our prices by 5 percent (135) ------- August 1. We have made every attempt to avoid this price increase. (136)
--------, we refuse to compromise on the quality of our products. Using the best ingredients available will allow us to
-provide the delicious desserts your restaurant guests have come to expect, ------- yWe appreciate your ------- and look
+raise our prices by 5 percent (135) ------- August 1. We have made every attempt to avoid this price increase.
+(136) -------, we refuse to compromise on the quality of our products. Using the best ingredients available will allow
+us to
+provide the delicious desserts your restaurant guests have come to expect, (137) ------- yWe appreciate your
+(138) ------- and look
 forward to continuing to serve you.
-138.
+
 Sincerely,
 Tony Corelli, Owner
 
@@ -220,11 +221,6 @@ Tony Corelli, Owner
 (B) future
 (C) practical
 (D) effective
-
-138. (A) supportive
-(B) support
-(C) supporter
-(D) supports
 
 136. (A) Similarly
 (B) Therefore
@@ -236,6 +232,11 @@ Tony Corelli, Owner
 (C) We hope our competitors will raise their prices too.
 (D) Our products are healthier than traditional baked goods.
 
+138. (A) supportive
+(B) support
+(C) supporter
+(D) supports
+
 Questions 139-142 refer to the following e-mail.
 
 To: Noora Abadi
@@ -243,13 +244,13 @@ From: Alexis Palmer
 Subject: Informational interview
 Date: 4 February
 Dear Ms. Abadi:
-Thank you for taking the time to meet with me yesterday about careers in the aerospace industry. Your ------- were
+Thank you for taking the time to meet with me yesterday about careers in the aerospace industry. Your (139) ------- were
 helpful and have inspired me to seek additional work experience in the field
 139*
 before I apply to graduate school.
-I will consult the Web sites you recommended for job opportunities. As you also suggested, I will ------- a membership
-in the Eastern Aeronautics Professional Association.
-140.
+I will consult the Web sites you recommended for job opportunities. As you also suggested, I will (140) ------- a
+membership in the Eastern Aeronautics Professional Association.
+
 information you shared about the organization’s conference at the end of the month.
 Sincerely,
 Alexis Palmer
@@ -964,6 +965,8 @@ Bright Now Home
 (B) To thank a customer
 (C) To announce a seasonal sale
 (D) To explain a policy change
+
+TEST 2
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -971,11 +974,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The new interns have been very mindful of ------- parking regulations.
 (A) theirs
 (B) ours
@@ -1047,7 +1047,8 @@ other age-group.
 (B) competes
 (C) inquires
 (D) claims
-115. KCLN Associates will enter into a business with the contractor as soon as some of the terms are renegotiated.
+115. KCLN Associates will enter into a business ------- with the contractor as soon as some of the terms are
+renegotiated.
 (A) agreed
 (B) agreement
 (C) agreeable
@@ -1113,7 +1114,7 @@ most.
 (B) all along
 (C) too much
 (D) downstairs
-128. Please inform Ms. Erwin of any complaints those already discussed in today’s meeting.
+128. Please inform Ms. Erwin of any complaints ------- those already discussed in today’s meeting.
 (A) beyond
 (B) between
 (C) during
@@ -1145,8 +1146,8 @@ Subject: Order 255646
 Dear Ms. Chang:
 Thank you for your purchase on September 27. Your package has shipped and is due to arrive on October 1. (131) -------.
 Simply visit www.sprtech.com/shipping/status, enter your order number, and press “Search.”
-When you receive your package, we ------- you to take a short survey at www.sprtech.com/survey. I It is through customer
-feedback that we are ------- to monitor our level of service. Upon
+When you receive your package, we (132) ------- you to take a short survey at www.sprtech.com/survey. I It is through
+customer feedback that we are (133) ------- to monitor our level of service. Upon
 I 00*
 134 °f SUrVey’ y°U W'" rece've a discour|t toward your next order.
 Sprtech.com Customer Service
@@ -1156,15 +1157,15 @@ Sprtech.com Customer Service
 (C) Tracking your order is easy.
 (D) We will answer your question soon.
 
-133. (A) able
-(B) skillful
-(C) suitable
-(D) equal
-
 132. (A) invited
 (B) invite
 (C) were inviting
 (D) have invited
+
+133. (A) able
+(B) skillful
+(C) suitable
+(D) equal
 
 134. (A) publication
 (B) production
@@ -1225,10 +1226,10 @@ Karel Authier
 Editor-in-Chief
 _________________________________________________________________________________________
 
-142. (A) by
-(B) at
-(C) within
-(D) among
+139. (A) profile
+(B) profiling
+(C) profiles
+(D) profiled
 
 140. (A) publications
 (B) machines
@@ -1240,10 +1241,10 @@ ________________________________________________________________________________
 (C) This is the fifth year we will be publishing this list.
 (D) It should be a high-resolution, full-color image.
 
-139. (A) profile
-(B) profiling
-(C) profiles
-(D) profiled
+142. (A) by
+(B) at
+(C) within
+(D) among
 
 Questions 143-146 refer to the following memo.
 
@@ -1252,10 +1253,11 @@ From: Carmen Phelps, Central City Museum Director
 Re: Special Exhibitions Curator
 Date: November 15
 To All Staff, Please note that an advertisement will be placed in this Wednesday’s newspaper regarding a new position at
-the Central City Museum. After the of Bloom Outside the Box, our recent exhibition showcasing the artwork of local
-sculptor Leanne Bloom, the museum board has decided to allocate a new position dedicated to creating new quarterly
+the Central City Museum. After the (143) ------- of Bloom Outside the Box, our recent exhibition showcasing the artwork
+of local sculptor Leanne Bloom, the museum board has decided to allocate a new position dedicated to creating new
+quarterly
 exhibitions. The position title is Special Exhibitions Curator. The successful applicant -------. Proven knowledge of
-local and regional artists is preferred. ------- museum staff are
+local and regional artists is preferred. (146) ------- museum staff are
 145. 146. encouraged to apply. Please contact Liliana Wells at extension 449 with questions.
 Thank you.
 Carmen
@@ -1835,11 +1837,6 @@ June. 1 will be happy to provide you with details about my duties once I get set
 Best,
 Shreya
 J
-193. Who most likely is Ms. Sethi?
-(A) A cafeteria manager
-(B) A payroll accountant
-(C) A marketing team member
-(D) A budget director
 191. Why was Ms. Kapoor turned down for a position at Neela Advertising?
 (A) She failed to provide adequate referrals.
 (B) She did not meet the criteria for the job.
@@ -1850,6 +1847,11 @@ J
 (B) She used to work with Mr. Nirmal at Delhi Works, Inc.
 (C) She will produce television commercials for Mumbai Canning Ltd.
 (D) She has recently switched careers.
+193. Who most likely is Ms. Sethi?
+(A) A cafeteria manager
+(B) A payroll accountant
+(C) A marketing team member
+(D) A budget director
 194. According to the letter, where will Ms. Mehta be at noon on June 1 ?
 (A) In a design meeting
 (B) On a business trip
@@ -1935,6 +1937,8 @@ Sales Representative
 (D) Training in the use of equipment
 Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
 your work.
+
+TEST 3
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -1942,11 +1946,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The event planner determined that Tuesday’s forum will require ------- chairs.
 (A) addition
 (B) additions
@@ -1997,7 +1998,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) continue
 (C) continual
 (D) continued
-111. Although the parts are made in China, the of Jamy bicycles is done in Canada.
+111. Although the parts are made in China, the ------- of Jamy bicycles is done in Canada.
 (A) vision
 (B) meeting
 (C) approach
@@ -2144,7 +2145,8 @@ http://www.midwestartisanalcheeseguild.org The Midwest Artisanal Cheese Guild (M
 educational seminars (135) ------- — the cheese-crafting trade within the midwestern United States. Cheeses from this
 region are recognized internationally. Many of (136) ------- cheeses are used by chefs at restaurants around the world.
 The MACG puts on the region’s largest cheese-maker exposition, held each year in April. The prestigious Wizard of Cheese
-contest is held at this event. ------- • Dan Travella was last year’s I w I ■ ------- ■ His aged cheddar cheese received
+contest is held at this event. (137) ------- • Dan Travella was last year’s I w I ■ (138) ------- ■ His aged cheddar
+cheese received
 a winning score of 98.7 out of 100.
 
 135. (A) is advancing
@@ -2172,23 +2174,18 @@ Web site.
 Questions 139-142 refer to the following information.
 
 Most of the (139) ------- to Zien Travel Quarterly are professional writers with whom we have an ongoing relationship.
-------- < we always like to encourage and support new talent. We try to include at least one article per issue from a
-new writer, but with just four issues a year, the opportunities for publication are quite limited.
+(140) ------- < we always like to encourage and support new talent. We try to include at least one article per issue
+from a new writer, but with just four issues a year, the opportunities for publication are quite limited.
 Before submitting an idea for publication, please read the guidelines at www.zientravel.com/writers, as they outline our
-specific areas of interest in detail. -------.
-141.
+specific areas of interest in detail. (141) -------.
+
 Note that we aim to respond to all correspondence in a timely manner, but there may be times when we are slow to
-respond. For this reason, we ask that you please be ------- •
+respond. For this reason, we ask that you please be (142) ------- •
 
 139. (A) contributes
 (B) contribution
 (C) contributing
 (D) contributors
-
-142. (A) patient
-(B) secondary
-(C) cautious
-(D) precise
 
 140. (A) With that said
 (B) For instance
@@ -2199,6 +2196,11 @@ respond. For this reason, we ask that you please be ------- •
 (B) That is why an editorial calendar is so important to our publication.
 (C) This will increase the likelihood of your proposal being accepted.
 (D) While this story is excellent, it does not meet our needs at this time.
+
+142. (A) patient
+(B) secondary
+(C) cautious
+(D) precise
 
 Questions 143-146 refer to the following e-mail.
 
@@ -2887,6 +2889,8 @@ look forward to hosting you!
 (B) She will need a code to enter the guesthouse.
 (C) She will be traveling with extra luggage.
 (D) She requested a room that overlooks the courtyard.
+
+TEST 4
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -2894,11 +2898,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. ------- account will be credited after we receive the returned merchandise.
 (A) You
 (B) Yours
@@ -2919,7 +2920,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) for
 (C) on
 (D) by
-105. Prethart Tool Company has created a more drill than its previous models.
+105. Prethart Tool Company has created a more ------- drill than its previous models.
 (A) powerful
 (B) powers
 (C) powerfully
@@ -3131,9 +3132,9 @@ Questions 139-142 refer to the following letter.
 25 February
 Dear Ms. Nguyen,
 We appreciate your feedback regarding Medusa Airways’ flight 859, which was scheduled to depart at 9:35 A.M. on 19
-February. We are sorry that this flight ------- ■ We have decided to I OU. compensate you for the -------. We have
-refunded the unused portion of your ticket, valued at
-140.
+February. We are sorry that this flight (139) -------, We have decided to I OU. compensate you for the (140) -------. We
+have refunded the unused portion of your ticket, valued at
+
 $410. Also, we will reimburse the $200 you paid in hotel charges resulting (141) ------- the disruption. 142 ' P'ease
 a''ow UP t° f've business days for the transactions to process.
 Sincerely,
@@ -3145,11 +3146,6 @@ Customer Relations Manager
 (C) had to cancel
 (D) is canceling
 
-142. (A) We hope you have an enjoyable trip.
-(B) Both amounts have been credited to your account.
-(C) Your complaint will soon be reviewed.
-(D) Thank you for your understanding.
-
 140. (A) work
 (B) time
 (C) drawback
@@ -3159,6 +3155,11 @@ Customer Relations Manager
 (B) near
 (C) from
 (D) beyond
+
+142. (A) We hope you have an enjoyable trip.
+(B) Both amounts have been credited to your account.
+(C) Your complaint will soon be reviewed.
+(D) Thank you for your understanding.
 
 Questions 143-146 refer to the following e-mail.
 
@@ -3463,16 +3464,16 @@ Questions 168-171 refer to the following notice.
 (B) To promote a yearly exhibition
 (C) To publicize the sale of a sculpture
 (D) To announce the opening of a museum
-170. What is mentioned about Mr. Olson?
-(A) He is a recent university graduate.
-(B) He manages a Web site.
-(C) He has a parking permit.
-(D) He traveled to another country.
 169. What is indicated about the works of art?
 (A) They were produced by students.
 (B) They represent a common theme.
 (C) They include some pieces from private collections.
 (D) They are mostly paintings.
+170. What is mentioned about Mr. Olson?
+(A) He is a recent university graduate.
+(B) He manages a Web site.
+(C) He has a parking permit.
+(D) He traveled to another country.
 171. What is NOT suggested about the event?
 (A) Refreshments will be served.
 (B) Artists will speak with attendees.
@@ -3575,7 +3576,6 @@ Received by Benefits Counselor: beah Katzen
 (B) Mr. Herrell
 (C) Ms. Katzen
 (D) Mr. Sanders
-TEST 4
 Questions 181 -185 refer to the following Web page and e-mail. http://www.barrowstreetpost.co.uk/tori-fadulu/ Tori
 Fadulu has been a writer with Barrow Street Post for the past two years. Previously, she worked as a freelance writer
 for the Caldwell Times and the Andover Daily News. She is the author of Stones in Moonlight, for which she received the
@@ -3805,6 +3805,8 @@ back to Parts 5, 6, and 7 and check your work.
 (B) On November 17
 (C) On November 22
 (D) On November 27
+
+TEST 5
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -3812,11 +3814,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The custodial staff ------- that we clean our dishes before leaving the kitchen.
 (A) requests
 (B) behaves
@@ -3862,12 +3861,12 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) multiply
 (C) multiples
 (D) multiplied
-110. There is a mandatory meeting today for everyone involved in managing or recruiting
+110. There is a mandatory meeting today for everyone involved in managing or recruiting -------.
 (A) staplers
 (B) volunteers
 (C) devices
 (D) headquarters
-111. The Smeeville bus system will accept only Rove Fare cards -.......... May 1 onward.
+111. The Smeeville bus system will accept only Rove Fare cards ------- May 1 onward.
 (A) now
 (B) from
 (C) while
@@ -3912,7 +3911,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) producing
 (C) production
 (D) productive
-120. Greg Owens, founder of multi-national Hermes Taxi Service, used to drive a taxi
+120. Greg Owens, founder of multi-national Hermes Taxi Service, used to drive a taxi -------.
 (A) he
 (B) his
 (C) himself
@@ -3932,7 +3931,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) Deciding
 (C) Finding
 (D) Because
-124. A locked suggestion box will allow employees to submit feedback to management .
+124. A locked suggestion box will allow employees to submit feedback to management -------.
 (A) anonymously
 (B) approximately
 (C) expressly
@@ -3953,7 +3952,7 @@ results.
 (B) Unfortunately
 (C) Casually
 (D) Enormously
-128. The CEO’s speech will be recorded in its and made available to employees who could not attend the meeting.
+128. The CEO’s speech will be recorded in its ------- and made available to employees who could not attend the meeting.
 (A) entirety
 (B) system
 (C) perception
@@ -3997,12 +3996,13 @@ Questions 131-134 refer to the following notice.
 
 Power Outage Scheduled at City Hall
 On Friday, April 14, the city hall’s electricity is scheduled to be shut down at 7 A.M. and restored at 6 P.M. The
-building ------- for the day. During the power outage, the emergency lighting system will be upgraded. -------, all
-circuit panels will be replaced to bring them into compliance with current safety codes. ------- exiting city hall
+building (131) ------- for the day. During the power outage, the emergency lighting system will be upgraded.
+(132) -------, all
+circuit panels will be replaced to bring them into compliance with current safety codes. (133) ------- exiting city hall
 offices on Thursday, please disconnect all desktop computers, wireless
 133.
 servers, and other computer-related equipment. Furthermore, employees are asked to remove any personal contents from the
-kitchenette. -------. Please direct questions or concerns to the director of building maintenance.
+kitchenette. (134) -------. Please direct questions or concerns to the director of building maintenance.
 
 Questions 135-138 refer to the following e-mail.
 
@@ -4010,16 +4010,21 @@ To: Annette Schreiber <aschreiber@www.aschreiber.net>
 From: Herbert Peraino, General Manager <hperaino@partyon.com>
 Date: May 5
 Subject: Private Party
-Hello Ms. Schreiber, Thank you for considering Partyon for your upcoming event. We welcome the opportunity to inform you
-about the areas we have available. . Our patio, for instance, can hold up to 15 people. This space is I uu.
-get-togethers. Our lounge area can fit up to 40 people. It is best suited for informal Then there’s our grand dining
-room, intended for more formal parties. It offers accommodations according to your specifications.
+Hello Ms. Schreiber,
+
+Thank you for considering Partyon for your upcoming event. We welcome the opportunity to inform you about the areas we
+have available.
+
+(135) -------. Our patio, for instance, can hold up to 15 people. This space is (136) ------- for small get-togethers.
+Our lounge area can fit up to 40 people. It is best suited for informal (137) -------.
+
+Then there’s our grand dining room, intended for more formal parties. It offers accommodations for up to 60 guests.
+Moreover, we can (138) ------- design either a lunch or dinner menu for you according to your specifications.
+
 If you have any further questions, please do not hesitate to contact us.
+
 Sincerely,
 Herbert Peraino
-_____________ (136) ------- for small
-137.
-for up to 60 guests. Moreover, we can design either a lunch or dinner menu for you
 
 135. (A) We offer different settings depending on the size of your party.
 (B) We are happy to answer any query you have about available dates.
@@ -4748,6 +4753,8 @@ Stop! This is the end of the test. If you finish before time is called, you may 
 your work.
 TES
 T
+
+TEST 6
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -4755,17 +4762,14 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. While the director of communications is away, all e-mails and calls will be forwarded to ------- assistant.
 (A) she
 (B) her
 (C) hers
 (D) herself
-102. Mr. Srour’s flight arrived - ..........- late for him to attend the reception.
+102. Mr. Srour’s flight arrived ------- late for him to attend the reception.
 (A) so
 (B) ever
 (C) too
@@ -4816,7 +4820,8 @@ rooms.
 (B) increasing
 (C) increased
 (D) increasingly
-112. A book of songs written by Pakistani singer Ayesha Saad was sold at auction yesterday an undisclosed amount.
+112. A book of songs written by Pakistani singer Ayesha Saad was sold at auction yesterday ------- an undisclosed
+amount.
 (A) from
 (B) to
 (C) off
@@ -4826,7 +4831,7 @@ rooms.
 (B) neither
 (C) nothing
 (D) whatever
-114. Taste tests suggest that most people...............- Dairysmooth’s red-bean-flavored ice cream very appetizing.
+114. Taste tests suggest that most people ------- Dairysmooth’s red-bean-flavored ice cream very appetizing.
 (A) find
 (B) feel
 (C) take
@@ -4961,8 +4966,9 @@ Director of Human Resources Farsten Products, Ltd.
 549 Castor Boulevard Winnipeg MB R3E 2S2
 Dear Mr. Mangubat,
 I am writing to apply for the mechanical engineer position advertised on your Web site. I think I (136) -------. I am
-currently an engineer at Yount Systems, where I have worked on machine and engine designs for the last six years. (138)
-------- that, I was employed by Zelenka Industries, where I helped ■ Of* develop efficient methods for recycling scrap
+currently an engineer at Yount Systems, where I have worked on machine and engine designs for the last six years.
+(138) ------- that, I was employed by Zelenka Industries, where I helped ■ Of* develop efficient methods for recycling
+scrap
 steel. background. I look forward to meeting with you to discuss how my skills and experience can benefit Farsten
 Products.
 Sincerely,
@@ -4992,17 +4998,17 @@ more details about my work history and my educational
 Questions 139-142 refer to the following e-mail.
 
 To: Lathifah Suryani <lsuryani@cmail.com>
-From: Jabari Evers <eversj@pems.com> Date:
-May 18
+From: Jabari Evers <eversj@pems.com>
+Date: May 18
 Subject: Text Messages
 Dear Ms. Suryani,
 In order to (139) ------- our patients as effectively and reliably as possible, we are now offering them the option of
 receiving appointment reminders and other relevant information via our text-messaging system. You are currently
-registered to receive our materials via e-mail. (141) ------- • If you would like to
-140
-add text messaging to your mode of communication with us or would like to change your from e-mail to text messaging,
-please let us know at your earliest convenience, ------- 9oa' 's to give you relevant and useful information about your
-health and about the products and services we offer in a timely fashion.
+registered to receive our materials via e-mail. (140) -------. If you would like to add text messaging to your mode of
+communication with us or would like to change your (141) ------- from e-mail to text messaging, please let us know at
+your earliest convenience. (142) ------- goal is to give you relevant and useful information about your health and about
+the products and services we offer in a timely fashion.
+
 Jabari Evers
 Customer Care Representative
 Professional Eye Care Management Services
@@ -5684,6 +5690,8 @@ Nassau Telecommunications
 (D) On August 23
 Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
 your work.
+
+TEST 7
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -5691,11 +5699,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Mr. Guo ------- with an electrician yesterday about the rewiring project.
 (A) consults
 (B) is consulting
@@ -5781,7 +5786,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) occasionally
 (C) completely
 (D) enormously
-118. Managers are encouraged to give their staff feedback during the annual performance-review meetings.
+118. Managers are encouraged to give their staff ------- feedback during the annual performance-review meetings.
 (A) construction
 (B) constructively
 (C) constructive
@@ -5797,7 +5802,7 @@ finalized.
 (B) some
 (C) such
 (D) else
-121. The company’s transition from paper paychecks to electronic paychecks was smooth.
+121. The company’s transition from paper paychecks to electronic paychecks was ------- smooth.
 (A) impressive
 (B) impression
 (C) impressively
@@ -5837,7 +5842,7 @@ finalized.
 (B) in order to
 (C) in any case
 (D) additionally
-129. The newest edition of the Biltmire Road Atlas has plastic-coated pages for extra
+129. The newest edition of the Biltmire Road Atlas has plastic-coated pages for extra -------.
 (A) familiarity
 (B) persistence
 (C) durability
@@ -6167,16 +6172,16 @@ everyone to learn more about the courses, we have created a brief video highligh
 covered in each course. Customers are invited to view this introductory presentation free of charge on our Web site to
 help them decide which of our offerings best meet their needs.”
 Registration and more information are available at www.brysonbdn.ca.
-163. What does Ms. Gonzales encourage people to do?
-(A) Make a payment
-(B) Complete a form
-(C) Watch a video
-(D) Contact an expert
 162. What is the purpose of the article?
 (A) To announce a company merger
 (B) To provide marketing tips
 (C) To introduce a new director
 (D) To publicize online courses
+163. What does Ms. Gonzales encourage people to do?
+(A) Make a payment
+(B) Complete a form
+(C) Watch a video
+(D) Contact an expert
 
 Questions 164-167 refer to the following online chat discussion.
 
@@ -6632,6 +6637,8 @@ Mr. Delon.
 (B) The location of its head office
 (C) The slogan for its advertising campaign
 (D) The price of its most popular product
+
+TEST 8
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -6639,11 +6646,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Kanelek Limited and Evensohn LLC have entered a strategic partnership to ------- their market share.
 (A) increased
 (B) increasing
@@ -6664,7 +6668,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) through
 (C) except
 (D) until
-105. Interviewees are asked not to talk among while waiting in the reception area.
+105. Interviewees are asked not to talk among ------- while waiting in the reception area.
 (A) themselves
 (B) theirs
 (C) them
@@ -6740,7 +6744,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) clear
 (C) clearly
 (D) cleared
-120. Sookie Choi’s latest children’s book is being by Chung-He Park.
+120. Sookie Choi’s latest children’s book is being ------- by Chung-He Park.
 (A) illustrating
 (B) illustrated
 (C) illustration
@@ -6824,11 +6828,13 @@ choices for each question are given below the text. Select the best answer to co
 Questions 131-134 refer to the following advertisement.
 
 Italy has so much to offer—museums, gardens, beautiful scenery, and great food. For one low price, the All-ltaly Pass
-provides access to more than a hundred popular attractions across the country. The more you ------- it, the better value
-you will get. 131. -------. Passes must be purchased online before you leave your home country and are activated when
-you visit your first attraction. They will remain ------- for 21 days.
+provides access to more than a hundred popular attractions across the country. The more you (131) ------- it, the better
+value
+you will get. 131. (132) -------. Passes must be purchased online before you leave your home country and are activated
+when
+you visit your first attraction. They will remain (133) ------- for 21 days.
 133.
-Purchase of the pass ------- includes a decorative travel pin and full-color souvenir guidebook. 134.
+Purchase of the pass (134) ------- includes a decorative travel pin and full-color souvenir guidebook. 134.
 
 Questions 135-138 refer to the following e-mail.
 
@@ -6878,12 +6884,13 @@ From: Travis Juno <tjuno@hiraokaarchitecture.com>
 Date: November 18
 Subject: Monthly order
 Dear Mr. Cheung:
-We need to make an adjustment to Hiraoka Architecture’s -TXV- order. Fewer of our presenters are I 0*7 ■ using dry-erase
-whiteboards in their presentations, and as a result, we are using fewer BR1608 dry-erase markers. (140) -------, I would
+We need to make an adjustment to Hiraoka Architecture’s (139) ------- order. Fewer of our presenters are I 0*7 ■ using
+dry-erase whiteboards in their presentations, and as a result, we are using fewer BR1608 dry-erase markers.
+(140) -------, I would
 like to reduce the number in our order to only twelve of those beginning next month. Please raise the number of GN2280
-all-purpose markers to fourteen. We will eventually phase out the BR1608 markers entirely. However, I ------- you plenty
-of notice before then, probably by late next year.
-Can you send a statement with the revised monthly bill? ■ Best,
+all-purpose markers to fourteen. We will eventually phase out the BR1608 markers entirely. However, I (141) ------- you
+plenty of notice before then, probably by late next year.
+Can you send a statement with the revised monthly bill? (142) -------. Best,
 Travis Juno
 Hiraoka Architecture
 
@@ -7191,16 +7198,16 @@ The Eatery Source Team
 Order Number: #19998056
 Order Date: January 16
 H Hill 1*1
-168. According to the e-mail, when will Ms. Hollander receive another e-mail from Eatery Source?
-(A) When she makes a payment
-(B) When she places another order
-(C) When new products become available
-(D) When her order has left the warehouse
 167. For what type of business does Ms. Hollander most likely work?
 (A) A restaurant
 (B) A supermarket
 (C) A food supplier
 (D) A shipping company
+168. According to the e-mail, when will Ms. Hollander receive another e-mail from Eatery Source?
+(A) When she makes a payment
+(B) When she places another order
+(C) When new products become available
+(D) When her order has left the warehouse
 
 Questions 169-171 refer to the following e-mail.
 
@@ -7620,6 +7627,8 @@ Meeting notes will be posted electronically in the usual location for those who 
 3B.
 Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
 your work.
+
+TEST 9
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -7627,11 +7636,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The review board published a list of companies ------- considers to be the most charitable.
 (A) it
 (B) its
@@ -7662,7 +7668,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) for
 (C) of
 (D) to
-107. Liao Uniform Services has been a leading of medical apparel for more than 30 years.
+107. Liao Uniform Services has been a leading ------- of medical apparel for more than 30 years.
 (A) supplies
 (B) supplying
 (C) supplier
@@ -7707,7 +7713,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) perfected
 (C) perfect
 (D) perfecting
-116. Ms. Amari has scanned the grant applications, and they will be submitted the deadline.
+116. Ms. Amari has scanned the grant applications, and they will be submitted ------- the deadline.
 (A) along
 (B) over
 (C) during
@@ -7768,7 +7774,7 @@ time.
 (B) Commission
 (C) Provision
 (D) Delegation
-128. Scientists at Lipkin Pharmaceuticals described findings similar to those reported
+128. Scientists at Lipkin Pharmaceuticals described findings similar to those reported -------.
 (A) elsewhere
 (B) beyond
 (C) furthermore
@@ -7798,17 +7804,18 @@ To: Eriford Hotel Staff
 From: Seth Park
 Subject: Conserving resources
 Date: 15 March
-To all housekeeping staff: Hotel management has decided to implement a new policy ------- the daily laundering of
+To all housekeeping staff: Hotel management has decided to implement a new policy (131) ------- the daily laundering of
 towels.
 IOI.
 Going forward, all towels left on the floor by guests will be collected and washed each day, but any used towels hung up
-on hooks or racks will be left in the room for guests to reuse. This policy will ------- our daily laundry load. , our
+on hooks or racks will be left in the room for guests to reuse. This policy will (132) ------- our daily laundry load. ,
+our
 electricity and power use will be reduced.
-132. ------- 133* Notices will be posted in each room informing our guests of this policy. deeply committed to
+ (133) ------- 133* Notices will be posted in each room informing our guests of this policy. deeply committed to
 conservation.
 Thank you,
--------. The management is
-134. M
+(134) -------. The management is
+ M
 Seth Park
 Hospitality Manager, Eriford Hotel
 
@@ -7837,10 +7844,10 @@ Questions 135-138 refer to the following notice.
 Attention Travelers:
 Was your luggage damaged while in transit? If so, (135) ------- it to the Cloud Express Airlines baggage office as soon
 as possible after arrival. Domestic travelers are asked to report damage within 24 hours of reaching their destination,
-and international travelers must submit a report within five days of an incident. -------. Office personnel will review
-and evaluate all ------- —. Be advised that Cloud
-136. 137. Express Airlines is not responsible for preexisting conditions or broken zippers or buckles related to
-overpacking or ------- wear. 138. 264
+and international travelers must submit a report within five days of an incident. (136) -------. Office personnel will
+review and evaluate all (137) ------- —. Be advised that Cloud
+ 137. Express Airlines is not responsible for preexisting conditions or broken zippers or buckles related to overpacking
+or (138) ------- wear. 138. 264
 
 135. (A) brings
 (B) brought
@@ -8576,6 +8583,8 @@ your work.
 opens.
 (D) It is being sponsored by the Sisra
 Bistro.
+
+TEST 10
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -8583,11 +8592,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Sunwirth Sneakers has several ------- in the greater metropolitan area.
 (A) locations
 (B) locate
@@ -8752,11 +8758,12 @@ choices for each question are given below the text. Select the best answer to co
 Questions 131-134 refer to the following notice.
 
 Pro Unis is now hiring for positions in our production, human resources, and accounting departments. As one of the
-region’s largest employers, Pro Unis -7x7- workforces with uniforms for over 70 years. Since our founding, Pro Unis has
+region’s largest employers, Pro Unis (131) ------- workforces with uniforms for over 70 years. Since our founding, Pro
+Unis has
 been committed to employee retention and ■ I Ofc.
-We offer competitive wages, job training, and regular opportunities for promotion. To learn more about , visit
-prounis.com/careers. Interested job-seekers will be directed to fill out an online
-133.
+We offer competitive wages, job training, and regular opportunities for promotion. To learn more about (133) -------,
+visit prounis.com/careers. Interested job-seekers will be directed to fill out an online
+
 application and upload a resume. ------- ■
 
 131. (A) outfitted
@@ -8911,7 +8918,6 @@ Applications will be accepted through March 30.
 (B) A professional certification
 (C) Experience as a manager
 (D) Good computer skills
-TEST 10
 
 Questions 149-150 refer to the following text-message chain.
 
@@ -9238,11 +9244,6 @@ longest stage of the project, which was slower than expected due to back-ordered
 to open with the musical Backup on
 30 October.’’ The Cricket Theatre will host a
 variety of productions, from traditional plays to special engagements with artists of all kinds.
-180. Who is Ms. McClure?
-(A) A performer
-(B) A manager
-(C) A costume designer
-(D) A set designer
 176. What is indicated about the Watts-Spicer Group?
 (A) It runs multiple theaters.
 (B) It owned the Fletcher shoe factory.
@@ -9263,6 +9264,11 @@ variety of productions, from traditional plays to special engagements with artis
 (B) It disappointed the audience.
 (C) Its story is fictional.
 (D) Its story takes place over several decades.
+180. Who is Ms. McClure?
+(A) A performer
+(B) A manager
+(C) A costume designer
+(D) A set designer
 
 Questions 181-185 refer to the following article and online review.
 

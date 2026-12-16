@@ -1,3 +1,4 @@
+TEST 1
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -5,11 +6,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Work Power magazine is a new trade ------- for human resource professionals.
 (A) publication
 (B) publishers
@@ -45,12 +43,12 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) before
 (C) as
 (D) onto
-108. The staff of the Meng Hotel will do - ......... they can to make your stay as enjoyable as possible.
+108. The staff of the Meng Hotel will do ------- they can to make your stay as enjoyable as possible.
 (A) some
 (B) whatever
 (C) above
 (D) each 18TEST1 19
-109. Hype Tech’s new database software has - .......search capabilities to provide more relevant results.
+109. Hype Tech’s new database software has ------- search capabilities to provide more relevant results.
 (A) expansively
 (B) expanded
 (C) expands
@@ -66,7 +64,7 @@ Internet conferencing.
 (B) reduced
 (C) stated
 (D) qualified
-112. The Micaville Art Gallery features work by artists —— offer an array of paintings, drawings, and sculptures.
+112. The Micaville Art Gallery features work by artists ------- offer an array of paintings, drawings, and sculptures.
 (A) both
 (B) who
 (C) besides
@@ -85,7 +83,7 @@ Internet conferencing.
 (B) immediately
 (C) nearly
 (D) thoroughly
-116. A new musical production is holding auditions for -...... - singers next Saturday at the Grovetown Theater.
+116. A new musical production is holding auditions for ------- singers next Saturday at the Grovetown Theater.
 (A) experience
 (B) to experience
 (C) experiences
@@ -141,7 +139,7 @@ traditional markets.
 (B) alike
 (C) recently
 (D) very
-127. Seeking new sources of income, many regional orchards—catering to tourists in the last few years.
+127. Seeking new sources of income, many regional orchards ------- catering to tourists in the last few years.
 (A) will begin
 (B) have begun
 (C) will have begun
@@ -169,11 +167,13 @@ choices for each question are given below the text. Select the best answer to co
 
 Questions 131-134 refer to the following invitation.
 
-You are invited to Wilson Associates' third annual company picnic. The event -yj- to take place on June 12 from 12:30
-P.M. to 4:30 P.M. at Baker Field. ------- should consider contributing an item to be used during the sports activities.
+You are invited to Wilson Associates' third annual company picnic. The event (131) ------- to take place on June 12 from
+12:30
+P.M. to 4:30 P.M. at Baker Field. (132) ------- should consider contributing an item to be used during the sports
+activities.
 This donation can be for croquet, badminton, lawn bowling, or a similar type of activity. In addition to games, you can
-enjoy delicious food throughout the afternoon, Please notify a manager if you have any special dietary needs we can
-accommodate you. We look forward to seeing you on June 12!
+enjoy delicious food throughout the afternoon. (133) -------. Please notify a manager if you have any special dietary
+needs (134) ------- we can accommodate you. We look forward to seeing you on June 12!
 
 133. (A) Volunteers should report to the venue at noon.
 (B) All the food will be supplied by Tambara Caterers.
@@ -198,10 +198,10 @@ THAI'S ENGLISH CLASS
 
 Questions 135-138 refer to the following hospital discharge card.
 
-Thank you for choosing Greenville Community Hospital for your-™- medical needs. We strive to provide you with the best
-possible H was '137” Pleasure 10 serve you.
+Thank you for choosing Greenville Community Hospital for your (135) ------- medical needs. We strive to provide you with
+the best possible (136) -------. It was (137) ------- pleasure to serve you.
 You may receive a survey in the mail. There are a number of questions to be rated on a 1-5 scale, from very poor to very
-good. This survey is very important to us. -T——-.
+good. This survey is very important to us. (138) -------.
 If you have any questions or comments, please contact the Director of Patient Relations at 555-0152.
 
 138. (A) We use the results to improve our service.
@@ -232,11 +232,14 @@ From: Fiona Norton, President
 Re: Adelaide branch
 Date: 2 May
 To All Staff, I am thrilled to announce that because of increased demand for our services, Farley Norton Insurance will
-be opening a second branch in Adelaide on 1 September, -jjgWe are looking to fill a number of vacancies in Adelaide. The
-jobs section of our Web page, www.farleynorton.com.au, will be updated as positions and are filled. Staff members
-interested in relocating Human Resources Manager Geri Thompson-Howe. Those approved for relocation will begin their
+be opening a second branch in Adelaide on 1 September. (139) -------. We are looking to fill a number of vacancies in
+Adelaide. The
+jobs section of our Web page, www.farleynorton.com.au, will be updated as positions (140) ------- and are filled. Staff
+members interested in relocating (141) ------- Human Resources Manager Geri Thompson-Howe. Those approved for relocation
+will
+begin their
 roles in the new branch on 25 August.
-We look forward to this new in our company's future.
+We look forward to this new (142) ------- in our company's future.
 Thank you,
 Fiona
 
@@ -265,15 +268,11 @@ Questions 143-146 refer to the following announcement.
 
 To Jettizon Printing Clients:
 Last April, Jettizon management determined that it was necessary to migrate to a new e-mail system. The Jettizon team
-completed the transition yesterday. The decision 'jvj” to upgrade this week to avoid disruption during our busy winter
-season. We expect that this change will be barely to our clients. There may, however, be minor delays in response times
-our Jettizon account representative with any questions or concerns. Thank you for your understanding.
-
-
-
-
-employees become familiar with the new system ' 146. Please do not hesitate to contact your
-24
+completed the transition yesterday. The decision (143) ------- to upgrade this week to avoid disruption during our busy
+winter season. We expect that this change will be barely (144) ------- to our clients. There may, however, be minor
+delays in
+response times (145) ------- employees become familiar with the new system. (146) -------. Please do not hesitate to
+contact your Jettizon account representative with any questions or concerns. Thank you for your understanding.
 
 143. (A) makes
 (B) making
@@ -938,6 +937,8 @@ paid for the cost of the upgrade.”
 (B) celebrations
 (C) companies
 (D) subscribers
+
+TEST 2
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -949,7 +950,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (A) ,
 (B) ,
 (C) , or (D}on your answer sheet.
-101. This discounted train ticket is......... -only at certain times of the day.
+101. This discounted train ticket is ------- only at certain times of the day.
 (A) valid
 (B) validate
 (C) validating
@@ -1110,11 +1111,13 @@ choices for each question are given below the text. Select the best answer to co
 Questions 131-134 refer to the following article,
 
 Bakery Gets Technological
-MOMBASA (June 10)—Incredible Cravings, a nationwide bakery and pastry chain with more than 28 store locations, ------- a
+MOMBASA (June 10)—Incredible Cravings, a nationwide bakery and pastry chain with more than 28 store locations,
+(131) ------- a
 new way to use technology to better serve its customers. During the last quarter, the company began using an
 infrared-sensor system that -rrz- monitors products in the I Ofc. store as they are added and removed from shelves.
-Personnel from each bakery can see -- —— in real time as it is analyzed and updated by the computer, For example, when
-many customers purchase a certain type of bread, employees who are monitoring the screen can immediately restock the
+Personnel from each bakery can see -- —— in real time as it is analyzed and updated by the computer, (134) -------. For
+example, when many customers purchase a certain type of bread, employees who are monitoring the screen can immediately
+restock the
 popular item.
 
 131. (A) is to introduce
@@ -1216,7 +1219,8 @@ Dear Mr. Ferris,
 This letter is to advise you that the water main in your area will be -i-rs— between the hours of
 54
 1:00 A.M. and 6:00 A.M. on 29 and 30 October.
-The system is some urgent work to accommodate the increasing demand for water use in Kenilworth, The entire project will
+The system is (144) ------- some urgent work to accommodate the increasing demand for water use in Kenilworth.
+(145) -------. The entire project will
 be completed within the next three months.
 We apologize for the inconvenience that the interruption in your water supply will cause. These upgrades, however, are
 We will make every effort to complete the work as efficiently as 146. possible.
@@ -1230,11 +1234,6 @@ kpillay@ctwsm.za / (021-555-0012)
 (C) let go
 (D) shut off
 
-146. (A) essential
-(B) temporary
-(C) expensive
-(D) unexpected
-
 144. (A) needed
 (B) in need of
 (C) a need for
@@ -1244,6 +1243,11 @@ kpillay@ctwsm.za / (021-555-0012)
 (B) The hours of operation are subject to change.
 (C) Sales are expected to increase steadily.
 (D) The work will be done in several stages.
+
+146. (A) essential
+(B) temporary
+(C) expensive
+(D) unexpected
 PART 7
 Directions: In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and
 instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question
@@ -1878,6 +1882,8 @@ before time is called, you may go back to Parts 5, 6, and 7 and check your work.
 (B) The opportunities for networking were limited.
 (C) The venue for the expo was not ideal.
 (D) The tips from the speakers were not practical.
+
+TEST 3
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -1885,11 +1891,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Gelden Petrochemical exports products to customers ------- the world.
 (A) all
 (B) many
@@ -1925,7 +1928,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) introduce
 (C) introducing
 (D) introductory
-108. Most of the morning .........- will take place on the second floor, near the conference registration desk.
+108. Most of the morning ------- will take place on the second floor, near the conference registration desk.
 (A) sessions
 (B) conditions
 (C) requests
@@ -1960,7 +1963,7 @@ event.
 (B) less
 (C) still
 (D) easily
-115. Renters are most excited about the .......... kitchens in the upgraded units.
+115. Renters are most excited about the ------- kitchens in the upgraded units.
 (A) renovated
 (B) renovation
 (C) renovate
@@ -2025,7 +2028,7 @@ Summerdale Park.
 (B) concerns
 (C) concerned
 (D) concerning
-128. Sakai Trucking hired a software specialist to its delivery scheduling system.
+128. Sakai Trucking hired a software specialist to ------- its delivery scheduling system.
 (A) notify
 (B) pronounce
 (C) recruit
@@ -2035,7 +2038,7 @@ Summerdale Park.
 (B) increases
 (C) increased
 (D) increasingly
-130. ........ the new bylaws, all employees of Lovato Marketing are required to participate in professional development
+130. ------- the new bylaws, all employees of Lovato Marketing are required to participate in professional development
 each year.
 (A) Under <B) Into
 (C) Behind
@@ -2843,6 +2846,8 @@ Power Yoga
 (B) He primarily teaches power lifting.
 (C) He has not trained Mr. Mapleton before.
 (D) He has requested a change to his schedule.
+
+TEST 4
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -2850,11 +2855,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. The Telra Corporation complies with all local and national -------.
 (A) regulate
 (B) regulated
@@ -2875,7 +2877,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) cuisine
 (C) survey
 (D) supply
-103. Ms. Anderson has just received her invitation, so we cannot yet confirm whether will attend the end-of-year
+103. Ms. Anderson has just received her invitation, so we cannot yet confirm whether ------- will attend the end-of-year
 banquet.
 (A) she
 (B) her
@@ -2943,7 +2945,7 @@ class.
 (B) both
 (C) any
 (D) either
-118. If Mr. Itoh is unable to attend the conference in Brasilia, then Ms. Gruber will speak in his
+118. If Mr. Itoh is unable to attend the conference in Brasilia, then Ms. Gruber will speak in his -------.
 (A) place
 (B) purpose
 (C) concern
@@ -2977,7 +2979,7 @@ class.
 (B) order
 (C) application
 (D) opportunity
-125. The city - ....... that all buildings pass an inspection does not apply to historic landmarks.
+125. The city ------- that all buildings pass an inspection does not apply to historic landmarks.
 (A) require
 (B) requires
 (C) required
@@ -2991,7 +2993,8 @@ class.
 (B) approximate
 (C) approximating
 (D) approximation
-128. Through the years, Ontario Housewares has its commitment to sell only the highest-quality kitchen appliances.
+128. Through the years, Ontario Housewares has ------- its commitment to sell only the highest-quality kitchen
+appliances.
 (A) linked (Bj relieved
 (C) honored
 (D) attracted
@@ -3114,11 +3117,13 @@ THAI'S ENGLISH CLASS
 Questions 143-146 refer to the following article,
 
 (April 15)—Starting on May 1, the city of Moreton will adopt a new recycling system. Residents will no longer have to
-sort recyclable materials, they can put everything into the same container. "This process is much more streamlined,”
-says Liam Brown of Moreton Waste Management. “It will be just as easy to recycle as it is to throw things away.
-Skeptics say that while collection costs may be lower with the new system, processing costs will be these recyclables
-have to be taken to a facility to be sorted anyway. Then the city is going to have to pay high processing fees. People
--T-.-Z— that the old system was better.” 146.
+sort recyclable materials. (143) -------, they can put everything into the same container. "This process is much more
+streamlined,” says Liam Brown of Moreton Waste Management. “It will be just as easy to recycle as it is to throw things
+away. (144) -------.” Skeptics say that while collection costs may be lower with the new system, processing costs will
+be these
+recyclables have to be taken to a facility to be sorted anyway. Then the city is going to have to pay high processing
+fees. People
+(146) -------. that the old system was better.” 146.
 
 
 
@@ -3808,6 +3813,8 @@ your work.
 (B) make space for
 (C) give a refund for
 (D) provide lodging to
+
+TEST 5
 READING TEST
 In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
 questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
@@ -3815,11 +3822,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A) ,
-(B) ,
-(C) , or
-(D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. Participants arriving late are asked to enter the training seminar -------.
 (A) quiet
 (B) quieting
@@ -3860,7 +3864,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) submit
 (C) familiarize
 (D) informTEST 5 139
-109. The inspector will ensure that ail newly commercial buildings comply with applicable codes and regulations,
+109. The inspector will ensure that all newly ------- commercial buildings comply with applicable codes and regulations,
 (A) constructing
 (B) construct
 (C) constructed
@@ -3874,7 +3878,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) increases
 (C) increased
 (D) increasingly
-112. Ms. Chang was promoted to section chief only six months on the job.
+112. Ms. Chang was promoted to section chief ------- only six months on the job.
 (A) besides
 (B) after
 (C) until
@@ -3884,7 +3888,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) expand
 (C) be expanded
 (D) have expanded
-114. While the closure of Park Street’s southbound lane is not.......... , it will not reopen this year.
+114. While the closure of Park Street’s southbound lane is not -------, it will not reopen this year.
 (A) developed
 (B) apparent
 (C) established
@@ -3904,7 +3908,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) Afterward
 (C) Once
 (D) Instead
-118. Tsutomu Motohashi holds the company record for the highest sales figures in a year.
+118. Tsutomu Motohashi holds the company record for the highest sales figures in a ------- year.
 (A) single
 (B) singled
 (C) singles
@@ -3966,7 +3970,7 @@ stores.
 (B) fashion
 (C) code
 (D) force
-130. Trees Across the World, a documentary film forest diversity, won a top prize at the arts festival.
+130. Trees Across the World, a documentary film ------- forest diversity, won a top prize at the arts festival.
 (A) depiction
 (B) depicts
 (C) depicting

@@ -829,8 +829,8 @@ You are encouraged to answer as many questions as possible within the time allow
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 PART 5
 Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
-sentence. Select the best answer to complete the sentence. Then mark the letter
-(A), (B), (C), or (D) on your answer sheet.
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
 101. When she held her last meeting, Ms. Toba ------- her sales staff to perform even better next quarter.
 (A) encourage
 (B) is encouraging
@@ -851,7 +851,7 @@ sentence. Select the best answer to complete the sentence. Then mark the letter
 (B) manage
 (C) succeed
 (D) finish
-105. By following established guidelines, construction workers will be able to complete their tasks ------- .
+105. By following established guidelines, construction workers will be able to complete their tasks -------.
 (A) safety
 (B) safe
 (C) safeness
