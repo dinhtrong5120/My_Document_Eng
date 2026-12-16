@@ -1623,36 +1623,49 @@ to shorten the trip as necessary in order to avoid interfering with subsequent t
 
 Questions 176-180 refer to the following Web page and customer review.
 
-Bi . Welcome to Ticket Stack S
+Welcome to Ticket Stack
 REVIEWS HOME EVENTS PLACE ORDER
-Ticket Stack—the online source for all your ticket needs!
-Ticket Stack has printed tickets for millions of events, including concerts, sporting events, conferences, and more. No
-matter what the event, we can help you design the perfect ticket.
-Step 1: Create your ticket Browse our collection of attractive template designs by selecting a category. You can then
-easily modify the text of each template to include your event information. If you want more control over the color
-scheme, font, images, and other design features, simply download our Ticket Stack Design Application. This free software
-gives customers the freedom to go beyond the standard templates and modify the appearance of their tickets.
-Step 2: Choose a quantity With Ticket Stack, you can order as few as 50 tickets or as many more as you need. The more
-you order, the lower the price! __________________ Quantity Price per item 50-500 30 cents 501-1,000 20 cents
-1,001-2,500 10 cents 2,501 or more 8 cents Step 3: Add an invisible verification stamp For an additional 2 cents per
-item, you can choose to have the back of your tickets printed with ultraviolet ink, visible only under a black light.
-This feature ensures the authenticity of your tickets. Step 4: Place your order Orders generally require three business
-days to process, but large orders may take longer. Be sure to place your order well in advance of your event.
-[ I
-Welcome to Ticket Stack ;;
-[
-REVIEWS HOME EVENTS PLACE ORDER
-W ★ ★ ★ ★ I’m so thankful 1 found Ticket Stack! 1 work for an independent local theater, Dewley Theater. We recently
-ordered 2,500 tickets from Ticket Stack. We decided against securing the tickets with the invisible verification stamp
-but did download the free software so that we would have more flexibility with the design and could include the
-theater’s logo. The tickets came out great! A number of patrons complimented us on the new design, and we were
-especially pleased with the prompt delivery! By contrast, last year we ordered tickets from a small company based here
-in Albany and were disappointed with the service. That order took four weeks to arrive. This year, even though Ticket
-Stack is based on the opposite side of the country, we received our tickets within just five business days!
-—■Ned Collier
-▼
-68
 
+Ticket Stack—the online source for all your ticket needs!
+Ticket Stack has printed tickets for millions of events, including concerts, sporting events, conferences, and more.
+No matter what the event, we can help you design the perfect ticket.
+
+Step 1: Create your ticket
+Browse our collection of attractive template designs by selecting a category. You can then easily modify the text of
+each template to include your event information. If you want more control over the color scheme, font, images, and
+other design features, simply download our Ticket Stack Design Application. This free software gives customers the
+freedom to go beyond the standard templates and modify the appearance of their tickets.
+
+Step 2: Choose a quantity
+With Ticket Stack, you can order as few as 50 tickets or as many more as you need. The more you order, the lower the
+price!
+
+Quantity      | Price per item
+50-500        | 30 cents
+501-1,000     | 20 cents
+1,001-2,500   | 10 cents
+2,501 or more | 8 cents
+
+Step 3: Add an invisible verification stamp
+For an additional 2 cents per item, you can choose to have the back of your tickets printed with ultraviolet ink,
+visible only under a black light. This feature ensures the authenticity of your tickets.
+
+Step 4: Place your order
+Orders generally require three business days to process, but large orders may take longer. Be sure to place your order
+well in advance of your event.
+
+Welcome to Ticket Stack
+REVIEWS HOME EVENTS PLACE ORDER
+
+★★★★★ I’m so thankful I found Ticket Stack!
+I work for an independent local theater, Dewley Theater. We recently ordered 2,500 tickets from Ticket Stack. We
+decided against securing the tickets with the invisible verification stamp but did download the free software so that
+we would have more flexibility with the design and could include the theater’s logo. The tickets came out great! A
+number of patrons complimented us on the new design, and we were especially pleased with the prompt delivery! By
+contrast, last year we ordered tickets from a small company based here in Albany and were disappointed with the
+service. That order took four weeks to arrive. This year, even though Ticket Stack is based on the opposite side of
+the country, we received our tickets within just five business days!
+—Ned Collier
 
 176. According to the Web page, what does the free software allow users to do?
 (A) Customize designs
@@ -1683,54 +1696,45 @@ Stack is based on the opposite side of the country, we received our tickets with
 Questions 181-185 refer to the following e-mail and business plan.
 
 To: Anna Browne <abrowne@firstprospect.com>
-VI
 From: Stefania Floros <s.floros@soleassortment.com>
-x Date: December 22
+Date: December 22
 Re: Business plan
-Attachment: (9 Floros revised
+Attachment: Floros revised
+
 Dear Ms. Browne,
+
 Thank you for helping me to secure funding for my new business. I have reviewed your feedback and changed my business
 plan accordingly. As you suggested, I have added a section that identifies our anticipated customer population. The
 revised version is attached. I believe this completes the necessary paperwork for my loan application. If you have
 further questions, please do not hesitate to contact me.
+
 I look forward to receiving your official approval of my application.
+
 Sincerely,
 Stefania Floros
-Revised Business Plan: Sole Assortment
-Section 1. Purpose Raleigh Street has become a vibrant district of eateries, shops, and entertainment venues. My
-business, Sole Assortment, will fill a very significant gap among the existing apparel shops and department stores. Sole
-Assortment will focus on women’s shoes and accessories. We are committed to offering high-quality footwear at affordable
-prices in a relaxing, customer-centered environment. Section 2. Target Market Sole Assortment will serve women who work
-in the surrounding area. Because many office buildings are within walking distance, customers from the target market are
-likely to frequent the store during mid-day breaks and at the end of the business day. Weekend customers are those who
-come to the area for shopping, dining, and entertainment.
-Section 3. Estimated Timeline The grand opening is scheduled for May 10. The anticipated deadlines for each stage of the
-timeline are: February 25 Sign lease and obtain business permit March 31 Renovate space and install displays April 30
-Post job announcements, complete interviews, and hire staff May 7 Load inventory and prepare for opening Section 4.
-Financial Information See attached projection sheet for details about anticipated expenditures and profits.
-70
 
-TESTCentral Craft Office Furnishings
-Welcome to our Web site! Browse our item inventory to imagine workspaces that are stylish and productive. We have been
-serving the Eastern Cape for over 30 years, and ' you can count on our fine quality furnishings to set your offices
-apart.
-We always offer the following deals:
-• Free shipping and handling for first-time buyers
-• Discounts to schools and nonprofit organizations (call for information)
-From: David Louw [dlouw@marketstreetlegal.co.za]
-To: i Mpho Mashigo [mmashigo@marketstreetlegal.co.za]
-Date: 1 12 May
-Subject: I Office furnishing update
-Hello, Mpho, I’ve completed some research and would like to suggest that we go with Central Craft Office Furnishings for
-the desks and other pieces for our office renovation. Though we’ve never purchased from them before, they provided
-references that gave glowing recommendations.
-I think we should choose a larger desk type for our main work area (twelve desks), with matching filing cabinets and
-bookshelves. For the support staff and interns who work upstairs, I suggest a simpler desk style.
-If you approve these suggestions, I’m hoping to place the order quickly so that the items would be delivered while most
-of our staff are away at the conference in Bloemfontein. Unfortunately, our work areas will appear quite messy as we
-clear out the old furniture and await the arrival of the new items. Please let me know what you think of the plan I have
-outlined above.
-David
+Revised Business Plan: Sole Assortment
+
+Section 1. Purpose
+Raleigh Street has become a vibrant district of eateries, shops, and entertainment venues. My business, Sole
+Assortment, will fill a very significant gap among the existing apparel shops and department stores. Sole Assortment
+will focus on women’s shoes and accessories. We are committed to offering high-quality footwear at affordable prices
+in a relaxing, customer-centered environment.
+
+Section 2. Target Market
+Sole Assortment will serve women who work in the surrounding area. Because many office buildings are within walking
+distance, customers from the target market are likely to frequent the store during mid-day breaks and at the end of
+the business day. Weekend customers are those who come to the area for shopping, dining, and entertainment.
+
+Section 3. Estimated Timeline
+The grand opening is scheduled for May 10. The anticipated deadlines for each stage of the timeline are:
+February 25  Sign lease and obtain business permit
+March 31     Renovate space and install displays
+April 30     Post job announcements, complete interviews, and hire staff
+May 7        Load inventory and prepare for opening
+
+Section 4. Financial Information
+See attached projection sheet for details about anticipated expenditures and profits.
 
 181. What is the purpose of the e-mail?
 (A) To acknowledge a recent job promotion
@@ -1757,21 +1761,58 @@ David
 (B) Names of contracted suppliers
 (C) Details about estimated costs
 (D) A list of inventory items
+
 Questions 186-190 refer to the following Web page, e-mail, and form.
 
-https://www.centralcraftofficefumishings.com/
-PHOTO GALLERY HOME BROWSE ORDER FORM CONTACT US72
+https://www.centralcraftofficefurnishings.com/
+PHOTO GALLERY HOME BROWSE ORDER FORM CONTACT US
+
+Central Craft Office Furnishings
+Welcome to our Web site! Browse our item inventory to imagine workspaces that are stylish and productive. We have been
+serving the Eastern Cape for over 30 years, and you can count on our fine quality furnishings to set your offices apart.
+
+We always offer the following deals:
+• Free shipping and handling for first-time buyers
+• Discounts to schools and nonprofit organizations (call for information)
+
+From: David Louw [dlouw@marketstreetlegal.co.za]
+To: Mpho Mashigo [mmashigo@marketstreetlegal.co.za]
+Date: 12 May
+Subject: Office furnishing update
+
+Hello, Mpho,
+
+I’ve completed some research and would like to suggest that we go with Central Craft Office Furnishings for the desks
+and other pieces for our office renovation. Though we’ve never purchased from them before, they provided references
+that gave glowing recommendations.
+
+I think we should choose a larger desk type for our main work area (twelve desks), with matching filing cabinets and
+bookshelves. For the support staff and interns who work upstairs, I suggest a simpler desk style.
+
+If you approve these suggestions, I’m hoping to place the order quickly so that the items would be delivered while most
+of our staff are away at the conference in Bloemfontein. Unfortunately, our work areas will appear quite messy as we
+clear out the old furniture and await the arrival of the new items.
+
+Please let me know what you think of the plan I have outlined above.
+
+David
+
 Order code: Y6183W
-Contact: David Louw, (041) 961 -5072 Delivery to: Market Street Legal, 56 Market Street, Uitenhage 6229
-Delivery window: 02-04 June, 09:00-17:00
-Quantity Product ID Description
-12 HBD3113 Hamilton Business Desk
-12 TAF1275 Tuck Away File Cabinet; matte grey 4 BB2820 Bookworm Bookshelves; matte grey
-6 FD4218 Flexible Desk
+Contact: David Louw, (041) 961–5072
+Delivery to: Market Street Legal, 56 Market Street, Uitenhage 6229
+Delivery window: 02–04 June, 09:00–17:00
+
+Quantity | Product ID | Description
+12       | HBD3113    | Hamilton Business Desk
+12       | TAF1275    | Tuck Away File Cabinet; matte grey
+4        | BB2820     | Bookworm Bookshelves; matte grey
+6        | FD4218     | Flexible Desk
+
 Note: Due to demand, we are out of Product BB2820 at our Port Elizabeth store. Those items will be delivered to your
 office directly from our manufacturing site, so they will be shipped into Uitenhage from Cape Town rather than from Port
 Elizabeth. This may delay the delivery by one or two days. Every effort will be made to have the entire order delivered
 on the same day.
+
 186. What is indicated about Central Craft Office Furnishings?
 (A) It provides complimentary interior design services.
 (B) It offers special deals to educational institutions.
@@ -1804,32 +1845,45 @@ From: Jethro Li <jli@plumroom.com>
 To: Bettina Vargas <bvargas@plumroom.com>
 Date: Monday, September 19
 Subject: Menu tasting
-Hi Bettina, It’s hard to believe Mr. Bonneau will be here in just four weeks! Since his review will be published in the
-city newspaper, let’s be sure that our selections reflect the very best of The Plum Room. To get input on the menu we’ll
-be serving him, I’ve decided we should hold a special menu-tasting event on Saturday of next week.
-I have a few suggestions for what we could serve at the menu tasting. How about preparing a hearty meatless entree that
-can really hold its own? That way we can highlight our vegetarianfriendly offerings. Perhaps our steamed shellfish dish
-would be a good option too. I do insist, however, on offering the new specialty pizzas we’re planning to introduce on
-our regular menu. That is, of course, assuming construction on the brick oven is completed by then. Also, I think we
+
+Hi Bettina,
+
+It’s hard to believe Mr. Bonneau will be here in just four weeks! Since his review will be published in the city
+newspaper, let’s be sure that our selections reflect the very best of The Plum Room. To get input on the menu we’ll be
+serving him, I’ve decided we should hold a special menu-tasting event on Saturday of next week.
+
+I have a few suggestions for what we could serve at the menu tasting. How about preparing a hearty meatless entrée that
+can really hold its own? That way we can highlight our vegetarian-friendly offerings. Perhaps our steamed shellfish
+dish would be a good option too. I do insist, however, on offering the new specialty pizzas we’re planning to introduce
+on our regular menu. That is, of course, assuming construction on the brick oven is completed by then. Also, I think we
 could serve at least one of our fruit desserts—they are always popular. But do know that I have full confidence in you,
 as Head Chef, to finalize the menu selections.
+
 Lastly, I’d like to offer our menu-tasting patrons a chance to tour the kitchen while they are here. Let me know how you
 feel about this and how best to arrange it.
+
 Thanks,
 Jethro Li
-Thjz plum Room Tasting M(znu Saturday, October 1 Smoked salmon canapes Baked halibut in butter sauce Eggplant steak with
-lemon tomato sauce Steamed mussels and shrimp in a coconut broth Roasted Tuscan chicken with white beans and wilted
-greens Peach cake with glazed almonds
-74
-Tasting Comment Card
-Name: Elianne Aude _____
-Please comment on your tasting experience at The Plum Room.
-I was pleasan+ly surprised by +he gen+le swee+ness oP the eggplant dish; +he sauce was a liHle acidic. £or my +as+e
-though. The halibut, on the other hand, exceeded all my expectations. The Tuscan chicken was tender, but overall it
-lacked -flavor. Regarding the cake, it was -fairly tasty, though a bit overcooked. I was guite impressed with the
-ef-ficient design of your kitchen. I look forward to sampling the new brick-oven pizzas when they're introduced. It's a
-shame you weren't able to offer them today.
 
+The Plum Room Tasting Menu
+Saturday, October 1
+
+Smoked salmon canapés
+Baked halibut in butter sauce
+Eggplant steak with lemon tomato sauce
+Steamed mussels and shrimp in a coconut broth
+Roasted Tuscan chicken with white beans and wilted greens
+Peach cake with glazed almonds
+
+Tasting Comment Card
+Name: Elianne Aude
+
+Please comment on your tasting experience at The Plum Room.
+I was pleasantly surprised by the gentle sweetness of the eggplant dish; the sauce was a little acidic for my taste
+though. The halibut, on the other hand, exceeded all my expectations. The Tuscan chicken was tender, but overall it
+lacked flavor. Regarding the cake, it was fairly tasty, though a bit overcooked. I was quite impressed with the
+efficient design of your kitchen. I look forward to sampling the new brick-oven pizzas when they’re introduced. It’s a
+shame you weren’t able to offer them today.
 
 191. What is the purpose of the menu tasting?
 (A) To prepare for a visit from a restaurant critic
@@ -1856,37 +1910,52 @@ shame you weren't able to offer them today.
 (B) It needs to be repaired.
 (C) It failed a safety inspection.
 (D) It is still being built.
+
 Questions 196-200 refer to the following e-mail, flyer, and text message.
 
-To: | Interns
-From: Hassan Asif _____________________ ___________________________ [
-Subject: ; Speaker series ■
-Date: February 11______ ______________________________________________ 1
+To: Interns
+From: Hassan Asif
+Subject: Speaker series
+Date: February 11
+
 Dear students,
+
 Good news! Mr. Tatsuo Nomura has agreed to participate in our Speaker Series this spring. As part of your student
-internship responsibilities you will need to arrange his lodging here at the university for March 25-27 and have the
+internship responsibilities you will need to arrange his lodging here at the university for March 25–27 and have the
 necessary paperwork completed and approved so that Mr. Nomura can receive his honorarium. Please reserve a room for his
 presentation as well. I recommend McAneny Auditorium since it can accommodate the most people, but any of the
 presentation rooms in the business building would be fine.
-Also, once Mr. Nomura provides his abstract, you will need to design a flyer and post it in
-the usual locations throughout the building. I trust you will be able to divide the work among the four of you without
-any issues.
-Thanks!
-Dr. Asif Professor, Dunn School of Business
+
+Also, once Mr. Nomura provides his abstract, you will need to design a flyer and post it in the usual locations
+throughout the building. I trust you will be able to divide the work among the four of you without any issues. Thanks!
+
+Dr. Asif
+Professor, Dunn School of Business
+
+Dunn School of Business
 Speaker Series Presents:
-Mr. Tatsuo Nomura Executive Vice President, Kyoto Financial Group, Japan
+
+Mr. Tatsuo Nomura
+Executive Vice President, Kyoto Financial Group, Japan
+
 Developing Alternative Finance Partnerships
 March 26, 5:30 P.M.
 Trosdal Room
+
 In the past few years, many financial institutions have restricted lending to reduce their risk. This practice, however,
-contributes to unfavorable market conditions.
-How can banks minimize risk while still providing suitable funding opportunities to entrepreneurs? One possible solution
-that is gaining in popularity is alternative finance. I will provide an overview of alternative finance, share some
-compelling data collected jointly by researchers at Kyoto Financial Group and Dunn School of Business, and discuss how
-this global banking innovation can revive our industry. Ii . — . . — . r?
-76
-Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
-your work.
+contributes to unfavorable market conditions. How can banks minimize risk while still providing suitable funding
+opportunities to entrepreneurs? One possible solution that is gaining in popularity is alternative finance. I will
+provide an overview of alternative finance, share some compelling data collected jointly by researchers at Kyoto
+Financial Group and Dunn School of Business, and discuss how this global banking innovation can revive our industry.
+
+From: Dennis Carter
+To: Mia Reyes
+Received: March 12, 6:00 P.M.
+
+Mia, I’m in the media room about to print the flyer you designed, and I’ve noticed an error. Mr. Nomura’s bio was
+somehow deleted from the flyer! Can you revise the flyer immediately and resend it to me? The media room is closing in
+30 minutes, and Dr. Asif stressed that the flyers must be posted this evening at the latest.
+
 196. What is suggested about the Trosdal Room?
 (A) It is not located in the business building.
 (B) It is the site for all of the events in the Speaker Series.
@@ -1912,6 +1981,9 @@ your work.
 (B) An executive assistant to Mr. Nomura
 (C) A presenter from the Speaker Series
 (D) A student at Dunn School of Business
+
+Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
+your work.
 
 TEST 3
 READING TEST
@@ -2078,6 +2150,7 @@ challenge.
 (B) considerable
 (C) enjoyable
 (D) availableK .
+
 PART 6
 Directions: Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer
 choices for each question are given below the text. Select the best answer to complete the text. Then mark the letter
@@ -2089,14 +2162,18 @@ To: jaredkho@pharmacon.com.au
 From: angelazucker@umedvic.edu.au
 Date: 22 June
 Subject: Thanks!
+
 Dear Dr. Kho,
+
 Thanks for (131) ------- our laboratory yesterday. As always, your expertise (132) -------. Our technicians especially
 benefited from your demonstration of the updated imaging systems, as well as from the general discussion of principles
-behind the
-technological advances in the lab setting. Over the next few months, I will be hiring several more technicians. Would
-(133) ------- be available to lead another session in October? Please let me know so we can discuss the details.
-(134) -------.
+behind the technological advances in the lab setting.
+
+Over the next few months, I will be hiring several more technicians. Would (133) ------- be available to lead another
+session in October? (134) -------. Please let me know so we can discuss the details.
+
 Sincerely,
+
 Angela Zucker
 
 131. (A) calling
@@ -2123,13 +2200,11 @@ Questions 135-138 refer to the following article.
 
 BRENTON (March 22)—Yesterday, Brenton Railway won a $37 million grant from the Federal Transit Agency. Thanks to the
 (135) -------, construction of the proposed train terminal in Kirk Valley can now begin.
+
 The expansion of the rail system is certainly good news for many in the community. (136) -------. Drivers, too, are
 pleased about the grant. Edgar Simental, (137) ------- lives near the planned Kirk Valley Station, says, “What a relief
-for commuters
-like me.
-We have had to endure steadily worsening road traffic (138) ------- some time now. I anticipate taking the train instead
-of my car to
-work every day as soon as the station opens.”
+for commuters like me. We have had to endure steadily worsening road traffic (138) ------- some time now. I anticipate
+taking the train instead of my car to work every day as soon as the station opens.”
 
 135. (A) funding
 (B) policy
@@ -2157,15 +2232,18 @@ To: Josephine Blum [jblum@serenelakerestaurant.net]
 From: Charlie Timmer [ctimmer@serenelakerestaurant.net]
 Re: Outstanding reviews
 Date: April 2
+
 Dear Josephine,
+
 The other managers and I were pleased to read the recent glowing reviews in both the Gazette Daily Press and the
 Downtowner. We agree that your contributions to Serene Lake Restaurant have been (139) -------. Therefore, we are happy
 (140) ------- you a bonus that will be paid with your next weekly paycheck on April 8.
+
 (141) -------, we are raising your salary by 10 percent, effective May 1. Since you began as Executive Chef in December,
 our sales have more than doubled. (142) -------. These positive trends are directly linked to your stellar performance.
-Many thanks
-from the
-management team of Serene Lake Restaurant.
+
+Many thanks from the management team of Serene Lake Restaurant.
+
 Charlie
 
 139. (A) withdrawn
@@ -2191,12 +2269,13 @@ Charlie
 Questions 143-146 refer to the following article.
 
 Education Fair
+
 (9 July)—The annual International Higher Education Fair came to Jakarta for the third consecutive year on Saturday, 7
 July. (143) -------. As usual, American and Australian universities were (144) ------- represented. (145) -------,
 observers noted that participation from European and Asian universities has been increasing year by year. Also
 noticeable was the fact that many more graduate students attended the (146) ------- this year than in the past.
 
-143. (A) A teachers’conference was also held at the same hotel.
+143. (A) A teachers’ conference was also held at the same hotel.
 (B) The fair featured hundreds of institutions from all over the world.
 (C) Local student organizations arranged the evening entertainment.
 (D) Registration fees were waived for those who volunteered to work at the fair.
