@@ -1,0 +1,1104 @@
+ETS 2027 - TEST 2
+
+READING TEST
+In the Reading test, you will read a variety of texts and answer several different types of reading comprehension
+questions. The entire Reading test will last 75 minutes. There are three parts, and directions are given for each part.
+You are encouraged to answer as many questions as possible within the time allowed.
+You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
+PART 5
+Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below each
+sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on your answer
+sheet.
+101. To ensure client privacy, Lucentia Technologies ------- account data in an encrypted database.
+(A) stores
+(B) storing
+(C) storage
+(D) storable
+102. After Mr. Ito completed the market analysis, the CEO asked ------- to present the findings.
+(A) he
+(B) his
+(C) him
+(D) himself
+103. Ms. Ueno will ------- each of the shortlisted candidates for 30 minutes on Friday afternoon.
+(A) appoint
+(B) promote
+(C) interview
+(D) recommend
+104. Ms. Lopez submitted both the original hotel receipt ------- the reimbursement form.
+(A) or
+(B) but
+(C) nor
+(D) and
+105. Tansora Foods programmed its tracking system ------- inventory levels every hour.
+(A) updated
+(B) updates
+(C) to update
+(D) is updating
+106. All patient records at Dr. Cho’s office ------- successfully last week.
+(A) is digitized
+(B) will be digitized
+(C) to be digitized
+(D) were digitized
+107. To meet increasing demand, Mr. Verma decided to ------- additional stock of flavored teas for the café.
+(A) purchase
+(B) conduct
+(C) explain
+(D) obey
+108. The departures screen was ------- revised to reflect the delayed flight time.
+(A) quick
+(B) quickly
+(C) quicker
+(D) quickness
+109. Ms. Fujimoto selected a ------- color scheme for the company’s annual event decorations.
+(A) vacant
+(B) bright
+(C) major
+(D) durable
+110. Mr. Qureshi organized the employee records ------- in the personnel folder.
+(A) alphabet
+(B) alphabetical
+(C) alphabetically
+(D) alphabetize
+111. The maintenance crewmembers repaired the automatic doors and tested ------- before reopening the entrance.
+(A) they
+(B) them
+(C) their
+(D) theirs
+112. Customer orders cannot be processed ------- payment in full.
+(A) into
+(B) along
+(C) beyond
+(D) without
+113. Nuvexa Manufacturing has switched to labels that can withstand ------- temperatures.
+(A) extreme
+(B) extremity
+(C) extremes
+(D) extremely
+114. The hotel’s airport shuttle runs ------- during morning and evening hours, seven days a week.
+(A) warmly
+(B) carefully
+(C) previously
+(D) regularly
+115. Unsure of how to proceed, Ms. Moreno asked for ------- of the new training requirement.
+(A) clarification
+(B) clarified
+(C) clarifies
+(D) clarify
+116. Each standard tube produced by Vivaria Glassworks is ------- 25 centimeters long.
+(A) precise
+(B) precision
+(C) precisely
+(D) preciseness
+117. Employees are asked to contact Ms. Wilson for a resolution ------- scheduling conflicts arise.
+(A) then
+(B) how
+(C) therefore
+(D) whenever
+118. Mr. Orvanta asked ------- the vendor could deliver the new computer monitors by Friday.
+(A) will
+(B) with
+(C) what
+(D) whether
+119. Morentis Tours reached its ------- customers through advertisements in travel magazines.
+(A) light
+(B) target
+(C) readable
+(D) formatted
+120. Pelora Clinic expects the renovation of its laboratory to take ------- two and three weeks.
+(A) beside
+(B) between
+(C) except
+(D) despite
+121. The finance office needs written ------- before releasing the final payment.
+(A) authorize
+(B) authorized
+(C) to authorize
+(D) authorization
+122. Framelith offered a free ------- of its new animation software before the official launch.
+(A) service
+(B) trial
+(C) return
+(D) quote
+123. Ms. Im requested a more ------- layout for the shared workspace in the new building.
+(A) flexing
+(B) flexibly
+(C) flexible
+(D) flexibility
+124. At the trade exhibition, Dalmont Appliances distributed a ------- featuring its latest kitchen products.
+(A) contract
+(B) booth
+(C) power
+(D) brochure
+125. Front desk clerks at Hotel Cambria are expected to respond to guest inquiries ------- during check-in.
+(A) famously
+(B) possibly
+(C) heavily
+(D) patiently
+126. Crystal Shopping Center attracts many customers, ------- its parking area is rather small.
+(A) even though
+(B) about
+(C) unless
+(D) going to
+127. Engineers at Krythos Automotive built a ------- of the new electric vehicle before mass production began.
+(A) prototype
+(B) partnership
+(C) principle
+(D) penalty
+128. Seldon Transit’s mobile app automatically ------- fare receipts after each completed ride.
+(A) generating
+(B) generation
+(C) generate
+(D) generates
+129. Elaro Property Group scheduled the ------- of several office partitions for Tuesday.
+(A) remove
+(B) removal
+(C) removed
+(D) removably
+130. Ms. Mehta provided a ------- response because the application form had limited space.
+(A) concise
+(B) duplicate
+(C) confidential
+(D) collaborative
+
+PART 6
+Directions: Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four answer
+choices for each question are given below the text. Select the best answer to complete the text. Then mark the letter
+(A), (B), (C), or (D) on your answer sheet.
+
+Questions 131-134 refer to the following press release.
+
+Reimagine Supply Introduces Its Recycled-Fabric Backpacks
+
+BRISBANE (30 May)—Reimagine Supply, a manufacturer of sustainable goods, is introducing a line of backpacks whose fabric
+is produced from recycled plastic bottles. The collection has two models: a compact version and a full-sized one.
+(131) ------- will be available in three colours.
+
+CEO Keith Madler noted that the new line would provide a foundation for future (132) ------- within the company. Madler
+said, “The recycled fabric is durable, lightweight, and suitable for daily use. (133) -------. So there is no need to
+compromise on look or performance.”
+
+The backpacks will be sold online beginning 1 June. Customers are encouraged to (134) ------- them as soon as possible.
+The initial collection is expected to sell out quickly.
+
+131. (A) Both
+(B) Mine
+(C) Many
+(D) Another
+
+132. (A) innovate
+(B) innovative
+(C) innovation
+(D) innovatively
+
+133. (A) We will ship these to stores next week.
+(B) It can also be adapted for all popular backpack styles.
+(C) Our office supplies are made of eco-friendly materials.
+(D) It is rarely used in the manufacture of clothing.
+
+134. (A) order
+(B) arrive
+(C) respond
+(D) advertise
+
+Questions 135-138 refer to the following excerpt from a newsletter.
+
+Next month, Dyndiva Publishing will launch an internal mentorship program designed (135) ------- employee engagement and
+encourage cross-departmental collaboration. Experienced editors, production staff, and marketing specialists have
+volunteered as mentors and will share their expertise. In the upcoming weeks, these (136) ------- will be matched with
+employees who enroll in the program. Over four months, mentors will help participants develop professional skills and
+gain insights into different areas of the company. Participants will be asked to provide feedback for the mentorship
+program steering committee. The committee will review participant feedback. Then (137) ------- will recommend
+improvements to the program. (138) -------.
+
+135. (A) increase
+(B) will increase
+(C) to increase
+(D) has increased
+
+136. (A) requests
+(B) tasks
+(C) locations
+(D) individuals
+
+137. (A) she
+(B) it
+(C) us
+(D) you
+
+138. (A) The annual employee survey is now available.
+(B) Applications for internships closed on Friday.
+(C) Payments can be made in four installments.
+(D) An e-mail with more details will be sent next week.
+
+Questions 139-142 refer to the following information.
+
+Electronics require a special disposal process and should not be mixed with regular household garbage. Residents of
+Bridgefield can (139) ------- dispose of their old electronics for free at designated collection sites located
+throughout the city. Some sites only take small items such as mobile phones and tablets. (140) -------. Details about
+each site can be found at www.bridgefieldcity.com/e-waste. Before dropping (141) ------- off, please ensure that what
+you are disposing of is truly waste. If your device is still functional, consider donating it to a local charity
+instead. It is better to extend the (142) ------- of electronics and reduce waste whenever possible.
+
+139. (A) responsibly
+(B) responsible
+(C) responsibilities
+(D) responsibility
+
+140. (A) These items are typically in good working condition.
+(B) Others can handle larger items such as televisions and computers.
+(C) This type of arrangement is available by appointment only.
+(D) Always check the model number to ensure device compatibility.
+
+141. (A) every
+(B) around
+(C) nearby
+(D) anything
+
+142. (A) lifespan
+(B) warranty
+(C) marketing
+(D) development
+
+Questions 143-146 refer to the following e-mail.
+
+To: All staff
+From: Frank Carrilho
+Date: October 5
+Subject: New menu
+
+Carrilho’s Bistro has seen a decline in sales over the last quarter. (143) -------, we decided to revise our lunch menu.
+Significant changes you need to know about include the addition (144) ------- a vegan burger, a grilled salmon sandwich,
+and a daily dessert special. (145) -------.
+
+We hope these changes will help improve our sales. Please take some time to familiarize yourself with the new menu items
+before your next shift. We would like you to be prepared to answer any questions (146) ------- may have.
+
+Thank you for your cooperation and dedication as we implement these changes.
+
+143. (A) Meanwhile
+(B) As a result
+(C) Nevertheless
+(D) By contrast
+
+144. (A) of
+(B) so
+(C) where
+(D) having
+
+145. (A) Wait times are shorter if you make a reservation online.
+(B) Coffee and tea are now available at the self-serve station by the buffet.
+(C) Seating is available outside if the dining room fills up.
+(D) We have also removed the chicken sandwich and the shrimp salad.
+
+146. (A) students
+(B) customers
+(C) employees
+(D) management
+
+PART 7
+Directions: In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails, and
+instant messages. Each text or set of texts is followed by several questions. Select the best answer for each question
+and mark the letter (A), (B), (C), or (D) on your answer sheet.
+
+Questions 147-148 refer to the following e-mail.
+
+To: Ingrid Meyer <imeyer@tanfield.de>
+From: Paolo Ferraro <paolo.ferraro@ansaldotextiles.it>
+Date: 6 May
+Subject: Sample products
+
+Dear Ms. Meyer,
+
+Thank you for requesting updated fabric samples for the furniture upholstery project you are doing for Richter
+Automotive Manufacturing’s corporate headquarters in Munich. We have shipped swatches of the three colours you selected
+during last week’s call: slate blue, pale sand, and moss green. Each swatch includes a sticker with the fabric name,
+cleaning instructions, and available fabric width on the back side.
+
+A printed price sheet is included in the box for your reference. Please note that the list reflects wholesale prices for
+bulk orders of at least 120 metres. If you need samples of any other colours or have any questions, please let me know.
+
+Sincerely,
+
+Paolo Ferraro
+Client Accounts Executive
+Ansaldo Textiles
+
+147. Who most likely is Ms. Meyer?
+(A) A delivery driver
+(B) An interior designer
+(C) An automotive mechanic
+(D) A dry-cleaning business owner
+
+148. What is stated about prices?
+(A) They are negotiable.
+(B) They are valid for one week.
+(C) They are for large orders only.
+(D) They are printed on each sample.
+
+Questions 149-150 refer to the following invoice.
+
+Valemont Enterprises
+1010 Atlantic Road
+Lakeland, FL 33805
+
+Invoice Number: 55326
+Date: June 21
+
+Bill To:
+Ms. Tala Morgan
+Property Management Office
+Brookfield Apartments
+2118 Sylvester Court
+Lakeland, FL 33816
+
+Description              | Quantity     | Unit Price | Amount
+Flowering Plants         | 18 units     | $25.00     | $450.00
+Garden Borders           | 25 pieces    | $5.00      | $125.00
+Decorative Stones        | 4 large bags | $70.00     | $280.00
+Subtotal                 |              |            | $855.00
+On-Site Consultation     |              | $40/hour   | $80.00
+Repeat Customer Discount |              |            | -$35.00
+Total Due                |              |            | $900.00
+
+Note:
+• This invoice includes charges for an on-site consultation conducted on June 18.
+• Delivery is scheduled for June 24 at no additional charge.
+• Payment is due within 15 days of the invoice date.
+
+149. What is suggested about Ms. Morgan?
+(A) She is a first-time customer of Valemont Enterprises.
+(B) She received consultation services on June 21.
+(C) She placed an order for Brookfield Apartments.
+(D) She is replacing flooring in an apartment building.
+
+150. What is indicated about the delivery?
+(A) It costs $35.
+(B) It has been delayed for fifteen days.
+(C) It includes free sample products.
+(D) It will take place on June 24.
+
+Questions 151-152 refer to the following online chat discussion.
+
+Emma Kim (11:15 A.M.) Hi, Neha. Have the customized T-shirts we’re giving out at our booth at the city fair come in yet?
+Neha Fernando (11:17 A.M.) I just spoke with the vendor. They are still being printed.
+Emma Kim (11:18 A.M.) The event is happening this Saturday.
+Neha Fernando (11:20 A.M.) Right. And we’ll need to organize them by size at least one day in advance.
+Emma Kim (11:22 A.M.) Please keep me updated. We really need them by tomorrow.
+Neha Fernando (11:23 A.M.) Will do.
+
+151. What will visitors to the booth most likely be able to do?
+(A) Play a game
+(B) Receive a free item
+(C) Sign up for a mailing list
+(D) Watch a product demonstration
+
+152. At 11:18 A.M., what does Ms. Kim imply when she writes, “The event is happening this Saturday”?
+(A) She is leaving on a business trip.
+(B) She does not have time to meet with Ms. Fernando.
+(C) She has not finalized a list of activities.
+(D) She is concerned about a delay.
+
+Questions 153-154 refer to the following receipt.
+
+Mainland Creek Supply
+275 Ember Avenue
+Denver, CO 80202
+(303) 555-0128
+
+Store Number: 215
+Register Number: 02
+Cashier: Lindsey Halls
+Transaction Number: 423056
+Date: May 5
+
+Product Number     | Description                       | Quantity | Amount
+47381-A7           | Water filter                      | 40       | $120.00
+88264-C3           | Pipe clamp                        | 50       | $85.00
+15608-B8           | Brass fitting                     | 15       | $195.00
+74022-F1           | Premium shower head, back-ordered | 20       | $800.00
+                   | Back-order shipping fee           |          | $50.00
+Subtotal           |                                   |          | $1,250.00
+Tax                |                                   |          | $112.50
+Total Due          |                                   |          | $1,362.50
+Credit Card Number |                                   |          | ****5527
+Amount charged     |                                   |          | $1,362.50
+
+Returns permitted within 90 days of purchase with a receipt.
+
+How did we do? Take a customer-satisfaction survey at www.mainlandcreeksupply.com/survey and receive a 10% off coupon
+sent to your e-mail address.
+
+153. What is indicated on the receipt?
+(A) The items were purchased by Ms. Halls.
+(B) The pipe clamp was sold at a discounted price.
+(C) One item is not currently in stock.
+(D) Some items are ineligible for return.
+
+154. What are customers asked to do?
+(A) Provide feedback
+(B) Speak with a manager
+(C) Try a new product
+(D) Send an e-mail
+
+Questions 155-157 refer to the following review.
+
+Community Restaurant Reviews
+Kohu Corner
+★★★★★ (5 out of 5 stars)
+
+This was my first visit to Kohu Corner, and I highly recommend it. From the moment I entered, the décor made the café
+feel like another world. The interior was a realistic model of an early-twentieth-century Japanese coffeehouse. The
+thoughtful details made it easy to forget that I was sitting in a shopping mall in California.
+
+While the menu focused on Japanese-style café dishes, the offerings were much more extensive than I had expected from a
+small café. I visited for lunch with three friends, and each of us ordered a different meal. Everyone was pleased with
+their selection. The drinks included familiar coffeehouse choices, but each one was prepared especially well.
+
+One of my friends also ordered a dessert and enjoyed it just as much as the main dishes. The quality was consistent
+across everything our group tried. I cannot recommend Kohu Corner highly enough, and I look forward to returning to
+sample some of the other dishes on the menu.
+
+—Andrea Tran, September 26
+
+155. The word “model” in paragraph 1, line 3, is closest in meaning to
+(A) copy
+(B) figure
+(C) method
+(D) standard
+
+156. What is suggested about Kohu Corner?
+(A) It is headquartered in Japan.
+(B) It is part of a restaurant chain.
+(C) It is located in a shopping mall.
+(D) It only serves breakfast and lunch.
+
+157. What is suggested about the menu?
+(A) It changes every week.
+(B) It can be accessed online.
+(C) It includes a large selection of items.
+(D) It features dishes from multiple countries.
+
+Questions 158-160 refer to the following press release.
+
+FOR IMMEDIATE RELEASE
+
+Contact: Andrew Scudd, andrewscudd@detmeyer.com
+
+ATLANTA (May 9)—Detmeyer Media, a publisher of digital magazines for the food-service industry, has launched its first
+online publication devoted to food-truck businesses. The new monthly magazine, Truck Scenes, joins the company’s range
+of digital publications for owners and operators in the food-service industry. — [1] —.
+
+Truck Scenes will offer practical advice on improving service and attracting customers. — [2] —. Each issue will also
+feature an in-depth profile of a food-truck operation that has set itself apart from its competitors. — [3] —. The
+profile will explain the ideas and practices behind the operator’s success.
+
+Subscribers will also have access to an easy-to-use online forum where food-truck owners and customers can communicate
+in real time. — [4] —. For more information, visit our Web page at www.detmeyer.com/truckscenes.
+
+158. What does Detmeyer Media specialize in?
+(A) Creating promotional videos
+(B) Designing training programs
+(C) Producing online publications
+(D) Developing software applications
+
+159. What is mentioned in the press release as a feature of Truck Scenes?
+(A) Listings of used trucks available for sale
+(B) Profiles of successful food businesses
+(C) Recipes for popular street foods
+(D) Interviews with famous authors
+
+160. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?
+“It is an ideal place for exchanging information about dining trends and food-truck culture.”
+(A) [1]
+(B) [2]
+(C) [3]
+(D) [4]
+
+Questions 161-163 refer to the following Web page.
+
+https://www.takehomesmiles.com/products
+Home | About | Products | Order
+
+Giveaway Bags from Take Home Smiles
+
+Help every office visit end on a positive note with one of our three giveaway bag options that are sure to enhance your
+patients’ experience and support oral wellness.
+
+Premium Bags: Each bag includes two ergonomic toothbrushes designed for a comfortable grip, a travel-size tube of
+toothpaste, and a small tube of lip balm. Features an inside pouch for a business card and may be personalized with up
+to two lines of black text. Minimum order: 250 bags.
+
+Pediatric Bags: Designed for children ages 8 and under. Each bag includes two toothbrushes with oversized handles and a
+tube of toothpaste. Provides space for up to 72 characters of custom text. Minimum order: 250 bags.
+
+Simple Bags: Clear zipper bags available in a variety of sizes. Sold unfilled so you can add your own items. Features an
+outside business card pocket and space for five lines of personalized text. Minimum order: 500 bags.
+
+Not sure which bag option best meets your needs? Call our customer service agents at 708-555-0173.
+
+161. What type of business would most likely purchase the advertised products?
+(A) A hotel
+(B) A pharmacy
+(C) A dental office
+(D) A grocery store
+
+162. What do the bag options have in common?
+(A) They include lip balm.
+(B) They can be customized with text.
+(C) They are designed for children.
+(D) They have a minimum order of 500 bags.
+
+163. Why should readers call a customer support agent?
+(A) To initiate a return
+(B) To place an order
+(C) To discuss product choices
+(D) To schedule a consultation
+
+Questions 164-167 refer to the following Web page.
+
+https://www.thrillix.com/who_we_are
+Who We Are | Bookings | Wall of Fame | FAQs
+
+Experience the City’s Best Escape Rooms at Thrillix
+
+Thrillix offers unique escape rooms where you can gather clues, explore themed rooms, and race against time to solve the
+mystery.
+
+Choose from a variety of themes, including treasure hunts, chemistry lab experiments, and space exploration missions.
+— [1] —. When booking your date and time, you can either select a theme or allow us to choose one for you. Themed
+costume rentals are also available for an additional $5 per person.
+
+With beginner, intermediate, and expert-level rooms, there is a challenge for everyone. — [2] —. You can participate as
+an individual, a small group of five or fewer, or a large group of six or more. Before entering the room, your friendly
+host will introduce the story, explain the rules, and start the timer. — [3] —.
+
+Will you be one of the fastest to escape this month? If so, you will be featured on our online Wall of Fame and win a
+Thrillix T-shirt. — [4] —.
+
+Visit the Bookings tab to reserve your spot today!
+
+164. What is indicated about Thrillix?
+(A) It gives free merchandise to every visitor.
+(B) It is open seven days a week.
+(C) It charges an extra fee for costumes.
+(D) It offers discounts for large groups.
+
+165. What is NOT mentioned as part of a host’s job?
+(A) Presenting instructions
+(B) Signaling a start time
+(C) Telling a story
+(D) Providing hints
+
+166. What is suggested about the Wall of Fame?
+(A) It is reserved for those who complete expert-level challenges.
+(B) It includes categories for individuals, small groups, and large groups.
+(C) It is updated monthly.
+(D) It was recently added.
+
+167. In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?
+“Additional specialty themes are available on a rotating basis.”
+(A) [1]
+(B) [2]
+(C) [3]
+(D) [4]
+
+Questions 168-171 refer to the following Web page.
+
+https://www.oakmerepress.com/publishwithus
+
+Publish Your Work with Oakmere Press
+
+Oakmere Press is the self-publishing division of Oakmere Bookstore, created specifically for independent authors. The
+platform allows both experienced and first-time writers to publish and distribute books through a simple, transparent
+process. Authors can choose from a range of print and digital book formats, as well as several distribution options,
+allowing them to reach readers through online retailers, bookstores, and other sales channels.
+
+Oakmere Press offers nonexclusive publishing agreements, allowing authors to work with other publishers if they choose.
+Authors retain full control over their content and pricing while earning a share of revenue from book sales, including a
+70 percent royalty on online sales. The platform also provides detailed information about sales and earnings, helping
+authors refine their strategies for promoting and selling their books.
+
+To help prospective authors better understand the publishing process, Oakmere Press offers access to its Oakmere Press
+Community, where writers who have published through the platform share their firsthand experiences and insights. To
+join, complete the inquiry form at www.oakmerepress.com/community. A community coordinator will reach out with
+additional information and help connect prospective authors with participating community members.
+
+168. What is indicated about Oakmere Press?
+(A) It was established by well-known authors.
+(B) It offers distribution through multiple channels.
+(C) It is intended for experienced writers.
+(D) It offers only print-based publishing.
+
+169. The word “range” in paragraph 1, line 4, is closest in meaning to
+(A) distance
+(B) variety
+(C) stove
+(D) habitat
+
+170. What benefit is NOT offered by Oakmere Press to authors?
+(A) Flexibility to collaborate with other publishers
+(B) Receiving a portion of sales earnings
+(C) Sales and earnings data
+(D) Free book launch events
+
+171. How can writers join the Oakmere Press Community?
+(A) By creating an online account
+(B) By e-mailing a coordinator
+(C) By filling out an online form
+(D) By calling the support team
+
+Questions 172-175 refer to the following online chat discussion.
+
+June Rogerly (10:03 A.M.) Hi, Jacques and Tom! How is the pitch for the Homeline Equipment representatives coming along?
+We really want them to stock our line of lawn-care equipment.
+Jacques D’Albignon (10:07 A.M.) Hi, June. We’re almost finished. Sorry for the delay—we needed some time to get used to
+the presentation software.
+June Rogerly (10:09 A.M.) No problem. Let’s run through the presentation in the conference room at 10 tomorrow morning.
+That will give us time to make any necessary adjustments.
+Tom Gromek (10:11 A.M.) Practicing would certainly be helpful, but I have a dentist appointment first thing tomorrow.
+Would meeting at noon leave us enough time?
+June Rogerly (10:14 A.M.) Yes, noon will be fine. We will still have two hours before the presentation. To keep the
+pitch focused, we should demonstrate a product. Jacques, could you bring a sample from the warehouse?
+Jacques D’Albignon (10:15 A.M.) The Blitz Mower attracted the most interest at last month’s trade show.
+June Rogerly (10:16 A.M.) Good point. Let’s go with that one. See you tomorrow!
+
+172. What type of organization do the discussion participants most likely work for?
+(A) An advertising agency
+(B) A construction business
+(C) A manufacturing company
+(D) A software development firm
+
+173. What is suggested about software needed for a presentation?
+(A) It is unfamiliar to team members.
+(B) It will be purchased by Homeline.
+(C) It will be unavailable until further notice.
+(D) It was developed for lawn-care retailers.
+
+174. Why is Mr. Gromek unable to meet at the time suggested by Ms. Rogerly?
+(A) He will be on vacation.
+(B) He must finish a presentation.
+(C) He needs to visit a warehouse.
+(D) He has a scheduled appointment.
+
+175. At 10:15 A.M., what does Mr. D’Albignon imply when he writes, “The Blitz Mower attracted the most interest at last
+month’s trade show”?
+(A) Last month’s trade show was well attended.
+(B) The Blitz Mower is the company’s best-selling product.
+(C) The company should reserve a larger booth next year.
+(D) The Blitz Mower would be appropriate for a product demonstration.
+
+Questions 176-180 refer to the following e-mail and tag.
+
+To: Eun-Mi Jung <e.jung@saffronmail.com>
+From: David Claude <david.claude@saybrookcommunitycenter.org>
+Date: May 13
+Subject: Tasks for tomorrow
+
+Dear Eun-Mi,
+
+Thank you for offering to assist with the community center’s garden. Unfortunately, I will be unable to join you and the
+group tomorrow for the planting. You will need to plant flowers around the flagpole, under the windows, and along the
+walkway. As you are our most seasoned gardener, I hope you can take the lead. All the gardening tools are in the shed.
+Please collect the key from the front desk before you begin.
+
+I have ordered a few types of flowers. One variety works especially well in decorative outdoor pots. Look for the
+information tag identifying that variety and plant it along the walkway, where we have placed large pots. Please use
+your discretion in deciding which ones to plant in the other spots. There are raised beds around the flagpole and under
+the windows.
+
+Also, you should know that the center plans to share photos of the finished garden on social media. We hope the posts
+will encourage local residents to donate to our future gardening efforts.
+
+Kind regards,
+
+David
+
+Impatiens | Produce colorful flowers throughout the summer. Grow best in partial shade.
+Marigolds | Flower from summer into autumn. Grow best in direct sunlight for the whole day.
+Violets   | Small flowers with five petals. Bloom in early spring. Prefer moist, well-drained soil.
+Astilbes  | Produce plume-like flower clusters. Flower in summer. Grow best in rich, moist soil.
+Begonias  | Provide color throughout the summer. Best used in outdoor containers and hanging baskets.
+
+176. Why does Mr. Claude thank Ms. Jung?
+(A) For volunteering to help with a project
+(B) For offering a space to hold an event
+(C) For sharing images on social media
+(D) For donating money to a program
+
+177. What is indicated about Ms. Jung?
+(A) She is a nature photographer.
+(B) She gives tours of a community center.
+(C) She has experience working with plants.
+(D) She runs a business that sells flowers.
+
+178. What is Ms. Jung asked to do?
+(A) Set up for a celebration
+(B) Buy gardening tools
+(C) Make a delivery
+(D) Pick up a key
+
+179. What is mentioned on the tag about marigolds?
+(A) They are yellow.
+(B) They bloom in late spring.
+(C) They need full sun.
+(D) They grow well in moist soil.
+
+180. What flowers will most likely be planted along the walkway?
+(A) Impatiens
+(B) Violets
+(C) Astilbes
+(D) Begonias
+
+Questions 181-185 refer to the following Web page and review.
+
+https://www.theknottyloom.com/ourworkshops
+About Us | Our Workshops | Registration | Contact Us
+
+The Knotty Loom: Rug-Making Workshops
+
+Learn essential rug-making techniques and complete a personalized design under the guidance of experienced instructors.
+No prior experience is required. Small class sizes ensure individualized instruction and support throughout the
+workshop.
+
+Form and Pattern: Learn fundamental rug-making techniques while creating a contemporary rug featuring geometric and
+abstract designs. Sessions are held on two consecutive Thursdays from 10:00 A.M. to 2:00 P.M. Fee: $150
+
+The Nature Motif: Create a rug inspired by flowers, leaves, and natural landscapes while exploring methods for adding
+texture, depth, and dimension. Sessions are held on two consecutive Fridays from 6:00 P.M. to 9:00 P.M. Fee: $165
+
+Graphic Revival: Design a vibrant rug featuring vintage-inspired patterns and bold color combinations. Sessions are held
+on two consecutive Saturdays from 5:30 P.M. to 9:30 P.M. Fee: $175
+
+Portraits in Fiber: Bring a cherished photo to life as a custom rug. Learn color blending, shading, and portrait design
+techniques. Photo submission required one week in advance. Sessions are held on two consecutive Sundays from 11:00 A.M.
+to 4:00 P.M. Fee: $220
+
+Make it a creative outing with friends, and enjoy a 15 percent discount when registering as a group of five. The fee
+includes all materials, equipment, and a finished rug to take home.
+
+Elmwood Area Business Reviews
+The Knotty Loom
+★★★★★ (5 out of 5 stars)
+
+I had been looking for a hobby class to explore something creative in my spare time. While browsing for ideas online, I
+came across a rug-making workshop offered by The Knotty Loom. The workshop transformed two ordinary Fridays into
+memorable experiences, leaving me with new skills, a beautiful handmade rug, and lasting memories. The workshop was well
+organized and provided valuable hands-on experience. I learned how colors, textures, and patterns work together in
+design, and the activities encouraged me to think more creatively. Overall, it was a rewarding experience that helped me
+develop a new skill.
+
+—Abhik Sen, June 23
+
+181. What is indicated about the workshops?
+(A) They are held in the evening.
+(B) They require prior rug-making experience.
+(C) They take place over two weeks.
+(D) They require an additional fee for materials.
+
+182. How can participants receive a discount on workshops?
+(A) By signing up with a group
+(B) By enrolling for the first time
+(C) By attending all four workshops
+(D) By registering one month in advance
+
+183. In the review, the word “spare” in paragraph 1, line 1, is closest in meaning to
+(A) thin
+(B) light
+(C) extra
+(D) backup
+
+184. Where did Mr. Sen learn about the workshop?
+(A) On a bulletin board
+(B) In a brochure
+(C) From a friend
+(D) On a Web page
+
+185. What workshop did Mr. Sen most likely attend?
+(A) Form and Pattern
+(B) The Nature Motif
+(C) Graphic Revival
+(D) Portraits in Fiber
+
+Questions 186-190 refer to the following flyer, blog post, and e-mail.
+
+Now available in your area!
+Trusty Burro Transport
+LTL Shipping Specialists
+
+Our company, Trusty Burro Transport, specializes in LTL shipping services, also known as less-than-truckload shipping.
+LTL is a cost-effective way to transport shipments that are too large for parcel delivery but do not require an entire
+truck. Trusty Burro has been an LTL provider for over eighteen years.
+
+What kinds of loads should I use LTL for? LTL shipping is ideal when sending relatively small shipments of goods that do
+not require the use of a full trailer. To be eligible, a shipment must be packed on pallets weighing between 150 and
+3,000 pounds.
+
+How does Trusty Burro save me money? Trusty Burro consolidates your shipment with others heading to your destination.
+Because your goods share a truck with other customers’ goods, you pay just a portion of the transportation cost.
+
+How can I learn if Trusty Burro is right for me? Contact Mike Warren at mwarren@trustyburro.com or call 303-555-0112.
+
+Taylor’s Take
+
+As freight costs rise, many manufacturers are seeking alternatives to full-truckload (FTL) shipping. After all, why pay
+for unused space when your shipment does not fill an entire truck? LTL shipping can be an excellent solution when
+sending small loads. However, it is not without its drawbacks.
+
+Longer delivery times: An LTL truck makes several pickups and deliveries, so your freight may take longer to reach its
+destination.
+
+Changing arrival estimates: Your estimated delivery dates and times may be off if other customers sharing your truck
+cause delays.
+
+Risk of loss or mix-ups: Due to the higher number of stops, your freight is more likely to become lost while on the way,
+left at the wrong stop, or confused with another shipment.
+
+Risk of damage: Your items may be removed from the truck several times to load or retrieve other freight, so the odds of
+them being damaged increase.
+
+My advice? Open accounts with multiple carriers, and choose the best option each time you ship. Avoid relying on a
+single company for every load. Also, use tracking technology to follow your goods on their journey. More on that in my
+next post.
+
+—Posted by Taylor Gibb on June 23
+
+To: Mike Warren <mwarren@trustyburro.com>
+From: Samuel Ortega <sortega@bellanzybooks.com>
+Date: July 2
+Subject: Regular book shipments
+
+Dear Mr. Warren,
+
+Bellanzy Books is looking for a carrier to handle our regular shipments. Beginning in August, we expect to send four or
+five palletized loads of books each month. The loads meet the minimum weight requirement for LTL service and will go
+mainly to three cities.
+
+Before opening an account, I would like to know whether you have an electronic tracking system that allows customers to
+follow individual loads throughout a trip. I am concerned that one of our cartons could be left at the wrong stop or
+confused with another shipment. What procedures do you use to prevent that?
+
+I would also like information regarding weekly pickups from our warehouse. Tuesday afternoons would be most convenient
+for our staff.
+
+Sincerely,
+
+Samuel Ortega
+Distribution Manager
+Bellanzy Books
+
+186. According to the flyer, how does Trusty Burro reduce shipping costs?
+(A) By combining customer loads
+(B) By limiting delivery destinations
+(C) By carrying freight with standard shapes
+(D) By using multiple truck drivers
+
+187. What does Mr. Gibb recommend that businesses do when arranging shipments?
+(A) Seek out FTL shipping
+(B) Compare multiple carriers
+(C) Use a discount code from his blog
+(D) Choose the least expensive shipper
+
+188. What can be concluded about the loads shipped by Bellanzy Books?
+(A) They weigh at least 150 pounds.
+(B) They each require a full truck.
+(C) They can be tracked electronically.
+(D) They consist of dozens of pallets.
+
+189. What concern about LTL shipping do Mr. Gibb and Mr. Ortega both mention?
+(A) Delivery delays
+(B) Schedule changes
+(C) Shipment mix-ups
+(D) Damaged goods
+
+190. What does Mr. Ortega request for future shipments?
+(A) A supply of shipping boxes
+(B) Delivery to one city each month
+(C) Storage space at a local warehouse
+(D) Pickup service on Tuesday afternoons
+
+Questions 191-195 refer to the following brochure and e-mails.
+
+Turn Your Passion for Stories into Impact
+
+Dorian News Collective’s three-month journalism fellowship provides aspiring journalists with the opportunity to develop
+their skills by working with experienced journalists to cowrite and copyedit articles that will appear in Dorian News
+Collective’s newspapers and magazines.
+
+Each fellow will receive a total stipend of $4,500, distributed in three equal monthly installments. Applications are
+due by March 25, and the fellowship begins on May 1.
+
+Application Process
+1. Candidates submit an application.
+2. Applications are reviewed.
+3. Twenty candidates are invited to Dorian News Collective’s headquarters for an interview.
+4. Candidates are notified whether they have been selected.
+
+To: Diego Kleinam
+From: Hasna Sharif
+Date: March 28
+Subject: Re: Interviews
+
+Hi Diego,
+
+I received the list of the candidates that you selected to be interviewed for the fellowship. However, I used to work
+with one of them at a previous job. For that reason, I am unsure whether I should be on the interview panel. I want the
+process to remain as unbiased as possible.
+
+If you agree, I would be happy to take over e-mail communication from Lucas Ryan once the fellows have been selected.
+
+Thanks,
+
+Hasna Sharif
+Senior Editor, Dorian News Collective
+
+To: Michele Easly <michele.easly@sunmail.com>
+From: Hasna Sharif <hsharif@doriannewscollective.org>
+Date: April 11
+Subject: Congratulations and welcome!
+
+Dear Michele,
+
+Welcome to the Dorian News Collective Fellowship! The interview panelists shared their feedback with me, and they were
+impressed by your qualifications and professional experience. We are excited to have you join the program.
+
+I will be your point of contact before the program begins. In a few days, you will receive an e-mail addressed to the
+entire group. I will ask each of you to reply all and introduce yourself. You may want to prepare a 100-word biography
+in advance.
+
+I would also like to meet with you one-on-one before the fellowship begins. Please visit
+www.doriannewscollective.org/fellows, open the spreadsheet labeled “One-on-One Meetings,” and write your name next to
+the meeting time of your choice.
+
+Thank you, and welcome!
+
+Hasna Sharif
+Senior Editor, Dorian News Collective
+
+191. What is mentioned in the brochure as a duty for the fellows?
+(A) Responding to e-mails from readers
+(B) Attending journalism trade events
+(C) Fixing spelling and grammar errors
+(D) Conducting interviews with area residents
+
+192. In the first e-mail, what is implied about Mr. Kleinam?
+(A) He reviewed fellowship applications.
+(B) He determined the pay rate for fellows.
+(C) He sent an e-mail to all applicants.
+(D) He conducted fellowship interviews last year.
+
+193. What can be concluded about Ms. Easly?
+(A) She visited the Dorian News Collective’s headquarters.
+(B) She will receive a single payment at the end of the fellowship.
+(C) Her work was previously featured in a Dorian News Collective magazine.
+(D) Her application was submitted after the March 25 deadline.
+
+194. What is most likely true about Ms. Sharif?
+(A) She was recently promoted to senior editor.
+(B) She recommended that Ms. Easly apply for the fellowship.
+(C) She will send Mr. Ryan’s biography to the fellows.
+(D) She was excused from conducting interviews.
+
+195. According to the second e-mail, what are fellows expected to do?
+(A) Complete a form
+(B) Create an online account
+(C) Sign up for an appointment
+(D) Submit a list of questions
+
+Questions 196-200 refer to the following advertisement, table, and e-mail.
+
+Ready to take the next step toward a healthier lifestyle?
+
+Orva Fitness is here to help. Every individual has unique needs, and our personal trainers will assess your situation
+and support you in reaching your specific objectives. As part of our personal training program, our experts will not
+only guide you through effective workouts but also provide recommendations on healthy meal planning.
+
+In addition, Orva Fitness members can participate in a variety of group fitness classes, including yoga, cycling, and
+strength-conditioning workouts. To make staying active more convenient, Orva Fitness is open seven days a week, with the
+fitness class studio remaining open in the evening for those whose membership plan includes classes. Members can also
+take advantage of spacious locker rooms, free parking, and a comfortable lounge.
+
+To sign up, just bring your photo ID and your first month’s payment to the front desk!
+
+Orva Fitness Membership Plans
+
+Plan    | Monthly Price | Includes
+Blast   | $59           | Gym membership and one personal training session per month
+Summit  | $99           | Gym membership and two personal training sessions per month
+Horizon | $149          | Gym membership, four fitness classes, and four personal training sessions per month
+Elevate | $199          | Gym membership, unlimited group fitness classes, and four personal training sessions per month
+Apex    | $269          | Gym membership, unlimited group fitness classes, eight personal training sessions per month,
+        |               | priority scheduling for training appointments, and one guest pass per month. Note that no
+        |               | training sessions or fitness classes are included with a guest pass.
+
+To: Membership <membership@orvafitness.com>
+From: Carlos Enders <carlosenders@mymail.com>
+Date: January 18
+Subject: Inquiry
+
+Dear Orva Fitness Membership Team,
+
+I have been training at Orva Fitness for four months, and it has made a significant improvement in my overall
+well-being. My current plan allows for two personal training sessions a month, but I would like to increase that to four
+sessions per month. I would also like to attend group fitness classes daily. I have already paid my fees for the next
+six months to receive a 10 percent discount, but I would like to upgrade now and pay the cost difference. Is this
+possible?
+
+Thank you,
+
+Carlos Enders
+
+196. According to the advertisement, how can prospective members sign up?
+(A) By sending a text message
+(B) By mailing an application
+(C) By visiting the fitness center
+(D) By completing an online form
+
+197. What can members with a Blast plan do?
+(A) Receive nutrition advice
+(B) Attend a cycling class
+(C) Visit during evening hours
+(D) Join online workout sessions
+
+198. What is indicated in the table about guest passes?
+(A) They are available for an extra fee.
+(B) They are available with only one plan.
+(C) They include two group fitness classes.
+(D) They include a personal training session.
+
+199. What does the e-mail suggest about Mr. Enders?
+(A) He would like to extend his membership for six additional months.
+(B) He would like to work with a different personal trainer.
+(C) He has written an online review of the fitness center.
+(D) He has taken advantage of a promotional offer.
+
+200. What membership plan does Mr. Enders most likely want to upgrade to?
+(A) Summit
+(B) Horizon
+(C) Elevate
+(D) Apex
+
+Stop! This is the end of the test. If you finish before time is called, you may go back to Parts 5, 6, and 7 and check
+your work.
+
+ANSWER KEY
+
+101 (A)  102 (C)  103 (C)  104 (D)  105 (C)
+106 (D)  107 (A)  108 (B)  109 (B)  110 (C)
+111 (B)  112 (D)  113 (A)  114 (D)  115 (A)
+116 (C)  117 (D)  118 (D)  119 (B)  120 (B)
+121 (D)  122 (B)  123 (C)  124 (D)  125 (D)
+126 (A)  127 (A)  128 (D)  129 (B)  130 (A)
+131 (A)  132 (C)  133 (B)  134 (A)  135 (C)
+136 (D)  137 (B)  138 (D)  139 (A)  140 (B)
+141 (D)  142 (A)  143 (B)  144 (A)  145 (D)
+146 (B)  147 (B)  148 (C)  149 (C)  150 (D)
+151 (B)  152 (D)  153 (C)  154 (A)  155 (A)
+156 (C)  157 (C)  158 (C)  159 (B)  160 (D)
+161 (C)  162 (B)  163 (C)  164 (C)  165 (D)
+166 (C)  167 (A)  168 (B)  169 (B)  170 (D)
+171 (C)  172 (C)  173 (A)  174 (D)  175 (D)
+176 (A)  177 (C)  178 (D)  179 (C)  180 (D)
+181 (C)  182 (A)  183 (C)  184 (D)  185 (B)
+186 (A)  187 (B)  188 (A)  189 (C)  190 (D)
+191 (C)  192 (A)  193 (A)  194 (D)  195 (C)
+196 (C)  197 (A)  198 (B)  199 (D)  200 (C)

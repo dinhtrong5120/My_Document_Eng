@@ -1,0 +1,964 @@
+ETS 2022 - TEST 9 - LISTENING SCRIPT
+
+PART 1
+
+1. M-Au
+(A) He’s untying a cloth apron.
+(B) He’s setting a plastic bin on a shelf.
+(C) He’s using a knife to slice some food.
+(D) He’s putting some groceries in a drawer.
+
+2. W-Am
+(A) She’s fixing her sunglasses.
+(B) She’s resting her hand on a bench.
+(C) She’s reaching into a handbag.
+(D) She’s talking on the phone.
+
+3. M-Cn
+(A) One of the women is leaning over a trash can.
+(B) One of the women is looking at a post on a bulletin board.
+(C) One of the women is standing next to an entrance.
+(D) One of the women is counting money from a machine.
+
+4. W-Am
+(A) A car has been parked beside a building.
+(B) A door has been propped open.
+(C) There’s a sign posted on a fence.
+(D) Some plants have been arranged in a row.
+
+5. W-Br
+(A) Some light fixtures are being installed.
+(B) A display case is being wiped.
+(C) A server is distributing menus.
+(D) A server is taking an order.
+
+6. M-Au
+(A) A vehicle is covered in snow.
+(B) Some equipment is leaning against a truck.
+(C) He’s driving a vehicle through some snow.
+(D) He’s closing the back of a truck.
+
+PART 2
+
+7.
+W-Am: Why is this restaurant so popular?
+M-Au:
+(A) A table for five, please.
+(B) On the corner of Fourth and Main.
+(C) Because they hired a new chef.
+
+8.
+M-Cn: When does the park close?
+W-Br:
+(A) I parked over there.
+(B) The bank’s already closed.
+(C) Every night at eight.
+
+9.
+M-Au: Which house did Ms. Lopez move into?
+W-Br:
+(A) A real estate agent.
+(B) Leave the box at the door, please.
+(C) The yellow one down the street.
+
+10.
+W-Am: Excuse me, how do I get to platform six?
+M-Cn:
+(A) There’s a map over there on the wall.
+(B) Because it’s only 50 cents.
+(C) An office downtown.
+
+11.
+M-Cn: Who’s responsible for ordering equipment?
+W-Br:
+(A) A long time ago.
+(B) In the storage closet.
+(C) That’s Robert’s job.
+
+12.
+W-Am: What was wrong with the refrigerator?
+M-Au:
+(A) On the right side of the road.
+(B) The technician left a report.
+(C) Yeah, it’s a good recipe!
+
+13.
+M-Au: This document needs a signature before it’s sent out.
+W-Br:
+(A) A total of fifteen pages.
+(B) OK, I’ll do that now.
+(C) A book of stamps.
+
+14.
+W-Br: Why do you have so much luggage?
+M-Cn:
+(A) Here are your tickets.
+(B) Because I’ll be traveling for six months.
+(C) When the taxi gets here.
+
+15.
+W-Am: You must be the new sales director, right?
+W-Br:
+(A) Yes, it’s nice to meet you.
+(B) Sorry, I don’t have the directions.
+(C) It’s our year-end sale.
+
+16.
+W-Br: Are you running the workshop in the morning or in the afternoon?
+M-Au:
+(A) That was a long race.
+(B) Attendees are arriving after lunch.
+(C) Yes, I actually enjoy shopping.
+
+17.
+M-Cn: When should I return your book?
+W-Br:
+(A) Actually, I have another copy.
+(B) On page 25.
+(C) This is a beautiful library.
+
+18.
+M-Cn: Where can I find the event schedule?
+M-Au:
+(A) Yeah, that’s right.
+(B) Yesterday afternoon.
+(C) On the conference Web site.
+
+19.
+W-Am: I’ll be late to the luncheon if I take the eleven o’clock bus.
+M-Cn:
+(A) I have room in my car.
+(B) Sure, Heidi can make some now.
+(C) That’ll be five dollars, please.
+
+20.
+M-Au: How many shipments are we sending out every day?
+W-Am:
+(A) No, I’ll make it on time.
+(B) It should arrive tomorrow.
+(C) We’re up to 50.
+
+21.
+W-Br: Should we replace the insulation in the building?
+M-Cn:
+(A) My office is 34C, near the lobby.
+(B) Well, I have considered retiring soon.
+(C) No, it’s too expensive.
+
+22.
+M-Au: Do we have to stop at the post office?
+W-Am:
+(A) No, the mail carrier picked up the letter.
+(B) Can you call me a taxi, please?
+(C) Our office is close by.
+
+23.
+W-Am: Hasn’t Alan seen the doctor yet?
+M-Cn:
+(A) It’s in the medical building.
+(B) He hasn’t had any time.
+(C) No, we didn’t see it.
+
+24.
+M-Cn: Did you correct the error in the spreadsheet?
+W-Br:
+(A) The bank on Fourteenth Street.
+(B) Actually, I fixed a few things.
+(C) Everyone should get a copy.
+
+25.
+W-Am: Don’t you want to come with us to the art gallery opening tonight?
+M-Cn:
+(A) I have a presentation tomorrow morning.
+(B) The prices are marked on the frames.
+(C) Leave it closed, please.
+
+26.
+W-Br: Does your restaurant buy vegetables from wholesalers or local farmers?
+M-Au:
+(A) The carrots were overcooked.
+(B) This table seats five people comfortably.
+(C) Only from local farmers.
+
+27.
+M-Cn: Who supplies your copy paper?
+W-Br:
+(A) Under the printer.
+(B) Check with the office manager.
+(C) No, I don’t have an extra copy.
+
+28.
+M-Au: Could you take a look at my article before I submit it?
+W-Am:
+(A) A magazine subscription.
+(B) He submitted a payment online.
+(C) I do have some editing experience.
+
+29.
+W-Am: Let me look into renting a storage unit for this furniture.
+M-Au:
+(A) Put the leftover soup in the refrigerator.
+(B) Thanks, that would be helpful.
+(C) A sofa and two chairs.
+
+30.
+M-Cn: Will the Henderson invoice be ready for review this afternoon?
+W-Am:
+(A) At the main post office.
+(B) Carol checked it this morning.
+(C) Either cash or credit card.
+
+31.
+M-Au: Would you like a beverage while you wait for our loan specialist?
+W-Br:
+(A) Do you think I’ll be waiting very long?
+(B) No, we haven’t seen her.
+(C) Yes, we have a special on shoes.
+
+PART 3
+
+Questions 32-34 refer to the following conversation.
+
+M-Cn: Oakview Apartments. Chan-Ho speaking.
+
+W-Am: Good morning. I’m a resident here, and I lost my key. It must have fallen off my key chain. I’ll need a new one.
+
+M-Cn: I’m sorry to hear that. I have an extra key here in the management office. I’ll send one of the maintenance
+workers over with it.
+
+W-Am: Thank you so much. I really appreciate it.
+
+M-Cn: No problem. Can you tell me which unit is yours?
+
+32. Where does the man work?
+(A) At a department store
+(B) At a bank
+(C) At an electronics store
+(D) At an apartment complex
+
+33. Why is the woman calling?
+(A) To confirm a payment amount
+(B) To schedule an appointment
+(C) To ask for a replacement item
+(D) To check on a delayed shipment
+
+34. What does the man ask for?
+(A) A confirmation number
+(B) A location
+(C) An event date
+(D) A completed form
+
+Questions 35-37 refer to the following conversation.
+
+W-Am: Here’s your admission ticket. It includes access to our seventeenth-century pottery exhibit—it just opened this
+weekend.
+
+M-Au: Thanks, I came here specifically to see that. I’m writing a book about European pottery, and there’s a vase I want
+to take a closer look at.
+
+W-Am: Then you might also be interested in today’s special lecture. We have an archaeologist here to talk about how
+pottery is dated. You’ll have to hurry though. It starts in just a few minutes.
+
+35. Where does the conversation most likely take place?
+(A) At a museum
+(B) At a library
+(C) At a theater
+(D) At an art school
+
+36. Why is the man visiting?
+(A) To meet a friend
+(B) To take some photographs
+(C) To do research for a book
+(D) To deliver a shipment
+
+37. Why does the woman suggest that the man hurry?
+(A) An event will begin shortly.
+(B) Closing time is approaching.
+(C) A wait time is long.
+(D) Seating is limited.
+
+Questions 38-40 refer to the following conversation with three speakers.
+
+W-Br: Hey, Pierre. This is Chris Suzuki. He’s our new apprentice.
+
+M-Cn: Nice to meet you, Chris. So you’re training to become a welder?
+
+M-Au: Actually, a machinist. I’ll spend part of my apprenticeship studying welding, and I’ll also learn to read
+blueprints and operate machinery.
+
+M-Cn: Well, you came to the right place. There’re plenty of experienced workers and opportunities for hands-on practice
+in this factory.
+
+M-Au: I’m excited to get started.
+
+W-Br: Well, we’ll let you get back to work. I want Chris to meet a few more people before the shift ends.
+
+38. Who is Chris Suzuki?
+(A) A shift manager
+(B) An inspector
+(C) An apprentice
+(D) A new client
+
+39. Where is the conversation most likely taking place?
+(A) In a hardware store
+(B) In a factory
+(C) In a storage facility
+(D) In a product showroom
+
+40. What will the woman probably do next?
+(A) Negotiate a contract with Chris
+(B) Review scheduling procedures with Chris
+(C) Introduce Chris to some colleagues
+(D) Show Chris the cafeteria
+
+Questions 41-43 refer to the following conversation.
+
+M-Cn: Hi, Marisol. I got the invitation from Sunita about your party on Friday. I can’t believe this is your last week
+here. You’ve had quite a career.
+
+W-Am: Thank you. It’s been great.
+
+M-Cn: I’ll definitely be at the party. What’s your favorite dessert?
+
+W-Am: Oh, I love cheesecake.
+
+M-Cn: OK, I have the perfect recipe. Well, this is exciting. So, what’s next for you?
+
+W-Am: I’m going overseas to Europe for a couple of weeks. I can’t wait.
+
+M-Cn: Sounds amazing.
+
+41. What will most likely be celebrated on Friday?
+(A) A promotion
+(B) A retirement
+(C) A graduation
+(D) A business deal
+
+42. What does the man offer to do?
+(A) Look for a receipt
+(B) Send invitations
+(C) Reserve a room
+(D) Prepare a dessert
+
+43. What does the woman say she is looking forward to?
+(A) Visiting her family
+(B) Moving to a different city
+(C) Traveling internationally
+(D) Organizing a team
+
+Questions 44-46 refer to the following conversation.
+
+M-Au: Excuse me. I’m looking at these floor mats. My office chair scratches my hardwood floor, so I need something to
+protect it. I bought a mat somewhere else, but it had a strong plastic smell.
+
+W-Am: That shouldn’t be a problem with our floor mats. You’re welcome to take one out of the box to see for yourself.
+
+M-Au: Thanks. Is there a chair I can try it with? I want to make sure the wheels won’t sink into it.
+
+W-Am: Sure. These mats have a patented easy-glide surface, meaning they’re firm enough to let you freely maneuver around
+your work space in a rolling chair. It’s something the manufacturer’s particularly proud of.
+
+44. What was the problem with the man’s previous floor mat?
+(A) It was not durable.
+(B) It had a strong odor.
+(C) It damaged the floor.
+(D) It was too small.
+
+45. What does the woman invite the man to do?
+(A) View images in a catalog
+(B) Read about special features
+(C) Watch a demonstration
+(D) Open a package
+
+46. According to the woman, why is a manufacturer proud of its floor mats?
+(A) They are easy to clean.
+(B) They can be used on a variety of surfaces.
+(C) They allow for free movement.
+(D) They can be rolled or folded.
+
+Questions 47-49 refer to the following conversation.
+
+W-Am: Abdullah, have you edited the film footage for that frozen food commercial yet?
+
+M-Cn: The video and music are done, but I’m still working on the dubbing to add the actors’ voices in.
+
+W-Am: Can you have it finished by the end of the week? The client hoped to have it air on television next Monday.
+
+M-Cn: Well, we just switched to a new software program.
+
+W-Am: Hmm... OK. I’ll ask the client if they’d be willing to move the deadline for us. By the way, congratulations. I
+heard that you recently won a best effects award in an industry competition.
+
+M-Cn: Oh, thanks. Yes, I worked hard on the entry I submitted, so I was happy to be selected.
+
+47. What industry do the speakers most likely work in?
+(A) Music
+(B) Restaurant
+(C) Film production
+(D) Book publishing
+
+48. What does the man mean when he says, “we just switched to a new software program”?
+(A) He needs to consult a user’s manual.
+(B) The quality of his work will improve.
+(C) A task may take longer than expected.
+(D) A training session should be organized.
+
+49. Why does the woman congratulate the man?
+(A) He won an award.
+(B) He received a promotion.
+(C) He will be leading a team.
+(D) He developed some new software.
+
+Questions 50-52 refer to the following conversation with three speakers.
+
+M-Au: Hello. Welcome to New York Ferry Service. How can I help you two?
+
+W-Br: Hi. We’re trying to catch the next ferry to the city.
+
+W-Am: Yeah, how much are one-way commuter tickets?
+
+M-Au: OK. It’s ten dollars per person. Have you heard of our new payment option?
+
+W-Br: No. What is it?
+
+M-Au: Well, we just introduced a payment system that allows you to pay for your tickets right from your smartphone. No
+cash is needed.
+
+W-Am: That sounds great.
+
+M-Au: It definitely is! I suggest you both download our app so you can use this method in the future.
+
+50. What do the women want to do?
+(A) Rent a car
+(B) Buy ferry tickets
+(C) Take a city tour
+(D) Book a hotel
+
+51. What does the man say was recently introduced?
+(A) A customer loyalty program
+(B) An online feedback form
+(C) A cashless payment system
+(D) A renovated waiting area
+
+52. What does the man suggest the women do?
+(A) Purchase some postcards
+(B) Visit a historic site
+(C) Call a taxi service
+(D) Download a mobile application
+
+Questions 53-55 refer to the following conversation.
+
+W-Br: Hans Jones Jewelry? Hmm, I don’t remember seeing your booth at this trade show before. Can you tell me about your
+company?
+
+M-Cn: Sure. We’re a relatively new company, and we’re just starting to visit trade shows. We specialize in creating
+affordable jewelry made with high-quality materials.
+
+W-Br: Your necklaces are beautiful. I’d love to sell them at my fashion boutiques. Do you make any earrings or
+bracelets?
+
+M-Cn: Yes, I just didn’t have room to display them here. But take one of our catalogs. It has pictures of our entire
+collection.
+
+53. Where are the speakers?
+(A) At a fund-raiser
+(B) At a trade show
+(C) At a job fair
+(D) At a store opening
+
+54. What kind of products does the man’s company make?
+(A) Jewelry
+(B) Handbags
+(C) Floor rugs
+(D) Picture frames
+
+55. What does the man suggest doing?
+(A) Leaving a business card
+(B) Registering online
+(C) Placing an order
+(D) Taking a catalog
+
+Questions 56-58 refer to the following conversation.
+
+W-Br: Hi, Carlos. I have a question about the news story you’re working on—the one about the local bus system. Did you
+get a quote from someone at the transit agency?
+
+M-Au: No, I haven’t been able to contact anyone there yet. And our deadline to get this story on tonight’s news is five
+P.M. I’m concerned we’ll miss it if they don’t respond soon.
+
+W-Br: Well, I just heard they’re hosting a big press conference at noon.
+
+M-Au: What a great idea—I’ll leave now.
+
+56. Who most likely are the speakers?
+(A) News reporters
+(B) Travel agents
+(C) Bus drivers
+(D) City officials
+
+57. Why is the man concerned?
+(A) He forgot to make a phone call.
+(B) He might miss a deadline.
+(C) A contract requires a signature.
+(D) A colleague is late for work.
+
+58. Why does the woman say, “they’re hosting a big press conference at noon”?
+(A) To suggest attending an event
+(B) To inform the man about a schedule change
+(C) To complain about a decision
+(D) To ask the man for a ride
+
+Questions 59-61 refer to the following conversation.
+
+M-Au: Tomoko, our sales of fresh flowers have always been strong, but to increase business, I think we should try to
+sell more indoor potted plants. I’m sure we could find customers in local office buildings.
+
+W-Br: Not just offices. People working from home would be interested, too. Why don’t we start promoting the idea by
+featuring some plants on our Web site?
+
+M-Au: OK, let’s do that. I know a photographer who specializes in product pictures. I’ll get in touch and see when she’s
+available.
+
+59. Where do the speakers most likely work?
+(A) At a real estate agency
+(B) At a florist shop
+(C) At a construction company
+(D) At an interior design firm
+
+60. What do the speakers agree to do?
+(A) Promote some products on a Web site
+(B) Send e-mails to previous customers
+(C) Leave brochures in a building lobby
+(D) Put up signs near a highway
+
+61. Who does the man say he will contact?
+(A) An administrative assistant
+(B) An Internet provider
+(C) A photographer
+(D) An accountant
+
+Questions 62-64 refer to the following conversation and graphic.
+
+M-Cn: Hello, this is the Vega Event Center. How can I help you?
+
+W-Br: Hi. I work for Thomson Manufacturing Company, and we’re planning a charity auction.
+
+M-Cn: Great, we’ve definitely hosted those before. How many guests do you anticipate?
+
+W-Br: Well, we want to invite 250 guests. Do you have an event space that would accommodate us?
+
+M-Cn: Oh, yes. One of our banquet rooms fits between 200 and 300 people.
+
+W-Br: Excellent. We’d also like to have a musical act perform during the auction. Can you recommend some bands?
+
+M-Cn: Absolutely. I’ll send you a list of groups that we regularly hire.
+
+[Graphic]
+Vega Event Center
+Arroyo Room  | 100–200 people
+Salinas Room | 200–300 people
+Reyes Room   | 300–400 people
+Miramar Room | 400–500 people
+
+62. What is the woman planning?
+(A) A product launch
+(B) A charity event
+(C) A retirement party
+(D) A factory inspection
+
+63. Look at the graphic. Which room will the woman most likely reserve?
+(A) The Arroyo Room
+(B) The Salinas Room
+(C) The Reyes Room
+(D) The Miramar Room
+
+64. What does the man say he will provide?
+(A) Some measurements
+(B) Some menu options
+(C) Proof of insurance
+(D) A list of musicians
+
+Questions 65-67 refer to the following conversation and graphic.
+
+W-Br: Joining me for tonight’s news broadcast is aviation expert Dmitry Petrov.
+
+M-Au: Thanks for having me.
+
+W-Br: Airports around the country are seeing more and more flight delays. What might be causing this trend?
+
+M-Au: Air travel has been steadily increasing. More travelers and flights cause airport congestion—and delays.
+
+W-Br: Is this trend consistent across airports?
+
+M-Au: Actually, no. Look at this graph. Some see average delays of around twenty minutes, but some like this airport
+here, can be over forty.
+
+W-Br: What would you tell travelers to do?
+
+M-Au: If possible, try changing your plans to avoid cities known for delays, and if you can, shift your travel to
+off-peak times.
+
+[Graphic]
+Flight Delays by Airport, in Minutes
+[Bar graph]
+Smithville Airport | 25
+Greenview Airport  | 17
+Leonard Airport    | 32
+Allenville Airport | 41
+
+65. Who most likely is the woman?
+(A) A commercial pilot
+(B) A regional manager
+(C) A travel agent
+(D) A news reporter
+
+66. Look at the graphic. Which airport does the man point out?
+(A) Smithville Airport
+(B) Greenview Airport
+(C) Leonard Airport
+(D) Allenville Airport
+
+67. What does the man recommend?
+(A) Adjusting travel plans
+(B) Changing a delivery time
+(C) Finding discounted tickets
+(D) Hiring additional agents
+
+Questions 68-70 refer to the following conversation and graphic.
+
+M-Cn: Helen, remember we discussed doing something special for our bakery’s anniversary next month?
+
+W-Am: Yes, we talked about having a souvenir item with our logo on it.
+
+M-Cn: Right. Here are four options I came up with.
+
+W-Am: Let’s see... I think the short-sleeved shirt with our business logo on the front will have the widest appeal,
+since it’ll be hot in the summer. It will really help advertise our store too.
+
+M-Cn: OK. I’ll go ahead and order those now.
+
+[Graphic]
+[Pictures of four items, each with a cookie logo and a price]
+[Short-sleeved shirt] | $5.00
+[Long-sleeved shirt]  | $6.00
+[Tote bag]            | $7.00
+[Cap]                 | $8.00
+
+68. What event is taking place next month?
+(A) A concert
+(B) A fund-raiser
+(C) An anniversary celebration
+(D) A community festival
+
+69. Look at the graphic. How much will the selected item cost?
+(A) $5.00
+(B) $6.00
+(C) $7.00
+(D) $8.00
+
+70. What will the man do next?
+(A) Revise a design
+(B) Search a Web site
+(C) Book a venue
+(D) Place an order
+
+PART 4
+
+Questions 71-73 refer to the following advertisement.
+
+W-Br: Are you looking to buy a new car, but you’re also concerned about the environment? Then there’s no better place to
+shop than at Henry’s Car Dealership! Unlike other dealerships, we only sell electric cars. That means our vehicles
+produce zero direct emissions, which specifically helps improve air quality. And we have a limited-time offer for you.
+If you buy a car by Sunday, you will get a year of free car washes!
+
+71. What does the company sell?
+(A) Racing bicycles
+(B) Motorcycle parts
+(C) Camping equipment
+(D) Electric cars
+
+72. What does the speaker emphasize about the products?
+(A) They are safe for the environment.
+(B) They come with an extended warranty.
+(C) They can be used with a mobile application.
+(D) They are designed for all weather conditions.
+
+73. What ends on Sunday?
+(A) A contest
+(B) A festival
+(C) A factory tour
+(D) A special offer
+
+Questions 74-76 refer to the following tour information.
+
+M-Cn: Welcome to Soo-Min’s Factory. I’m delighted to give you a tour of our facility. Today, you’ll see how we
+manufacture some of the world’s favorite candies. Unlike many candy factories, we still make our products by hand, just
+like we’ve been doing since the factory opened over 50 years ago. It’s what we’re known for. Now before we go in, you’ll
+need to leave your belongings in the lockers behind me. We need to maintain a clean environment inside the factory, so
+it’s very important that you don’t take anything in with you.
+
+74. What does the business make?
+(A) Ice cream
+(B) Beverages
+(C) Candy
+(D) Pretzels
+
+75. What does the speaker say the business is known for?
+(A) Its high-quality ingredients
+(B) Its clever packaging
+(C) Its unique flavors
+(D) Its handmade products
+
+76. What does the speaker ask the listeners to do?
+(A) Leave their personal items in a locker
+(B) Turn in their tickets
+(C) Divide into smaller groups
+(D) Put on some protective clothing
+
+Questions 77-79 refer to the following excerpt from a meeting.
+
+W-Br: First on the staff meeting agenda is the new time-tracking software we’re implementing. All employees will start
+using it to record their hours beginning next month. Because it’s very different from our previous software, everyone
+will receive access to an online training session. Note that you’ll use the same log-on name and password as you used on
+the old system. OK, next. Remember that a photographer will be here tomorrow to take pictures for the company Web site.
+Please wear professional attire.
+
+77. What is the speaker mainly discussing?
+(A) An upcoming conference
+(B) A vacation policy
+(C) Some new software
+(D) Some new equipment
+
+78. What does the speaker tell the listeners to take note of?
+(A) Some travel arrangements will be made online.
+(B) Some log-on information will remain the same.
+(C) A training session will be rescheduled.
+(D) A security policy will be enforced.
+
+79. What should the listeners do tomorrow?
+(A) Confirm their work schedules
+(B) Prepare a presentation
+(C) Park in a different location
+(D) Dress professionally
+
+Questions 80-82 refer to the following broadcast.
+
+M-Au: Welcome back to Artist Hour on Freetown Public Radio. With me here in the studio is Carol Thompson, the longtime
+director of the Freetown Art Museum. Ms. Thompson has just announced that she’ll be retiring at the end of the year, so
+she joins us today to talk about her career and future plans. As we’ll discuss later, she has always had a particular
+talent for fund-raising. Over her 30-year career, she has raised a total of five million dollars for art restoration
+projects across the country. Ms. Thompson plans to write children’s books about well-known artists when she retires. The
+first will be based on the life of French painter Claude Monet.
+
+80. Where does Ms. Thompson work?
+(A) At an art supply store
+(B) At a museum
+(C) At a photography studio
+(D) At a library
+
+81. According to the speaker, what special talent does Ms. Thompson have?
+(A) Raising money
+(B) Painting landscapes
+(C) Negotiating contracts
+(D) Taking photographs
+
+82. What does Ms. Thompson plan to do after she retires?
+(A) Restore paintings
+(B) Volunteer as a consultant
+(C) Relocate to France
+(D) Become an author
+
+Questions 83-85 refer to the following excerpt from a meeting.
+
+W-Am: OK, everyone. I want to talk about your new writing assignments. As you know, the special restaurant issue of our
+magazine is coming out in May. But we still have quite a few restaurants we haven’t reviewed yet. So, I’ve assigned a
+different restaurant to each reporter—you can check your e-mail to find out which one you’ll be reviewing. This might
+seem like a fun assignment, but remember, thousands of people will buy this issue.
+
+83. Who most likely are the listeners?
+(A) Journalists
+(B) Editors
+(C) Photographers
+(D) Salespeople
+
+84. According to the speaker, what will the listeners receive in an e-mail?
+(A) A book title
+(B) A concert ticket
+(C) A restaurant name
+(D) An account number
+
+85. Why does the speaker say, “thousands of people will buy this issue”?
+(A) To reassure the listeners
+(B) To correct a misunderstanding
+(C) To express surprise about a decision
+(D) To emphasize the importance of a task
+
+Questions 86-88 refer to the following announcement.
+
+W-Br: Welcome, everyone, to the Pine City Community Center. I’m Dr. Garcia, and I’m here at the community center today
+for the annual wellness fair. We’ll be doing free vision exams all day. If you don’t have time today, we’ll be offering
+the exams at our clinic for the rest of the month. Just remember, many eye problems are easily treated. OK, so first on
+our agenda at nine o’clock A.M., eye specialist Dr. Yan Zhou will give a presentation in the auditorium about
+maintaining good eye health. Let’s head over there now.
+
+86. Where are the listeners?
+(A) In a community center
+(B) In a medical clinic
+(C) In a university classroom
+(D) In a government office
+
+87. Why does the speaker say, “many eye problems are easily treated”?
+(A) To indicate that a health fair is unnecessary
+(B) To suggest hiring additional staff
+(C) To encourage the listeners to get tested
+(D) To correct a statistical error
+
+88. What will the listeners do next?
+(A) Pick up some nutritional information
+(B) Sign up for an appointment
+(C) Listen to a presentation
+(D) Watch a product demonstration
+
+Questions 89-91 refer to the following talk.
+
+M-Cn: Hi, I’m Takumi from Logan’s Flooring. Thanks for watching this video. Carpets come in various designs and
+materials, and selecting one can be overwhelming. Today, I’ll be sharing a few tips that’ll make that process easier.
+First, consider where you’re going to put the carpet. For example, if you’re carpeting a children’s playroom, you
+probably don’t want to select a wool carpet, since they’re difficult to clean. Second, we recommend making sure your
+carpet is protected under our warranty in case of damage. At Logan’s Flooring, we provide one-year warranties on all our
+carpets! Be sure to subscribe to this video channel for free weekly tips and ideas.
+
+89. What is the talk mainly about?
+(A) Cleaning a carpet
+(B) Installing a carpet
+(C) Designing a carpet
+(D) Choosing a carpet
+
+90. What does the speaker say about wool carpets?
+(A) They are difficult to find.
+(B) They are expensive.
+(C) They are hard to clean.
+(D) They are durable.
+
+91. What does the speaker say his company provides?
+(A) A free in-store consultation
+(B) A children’s play area
+(C) Flooring design samples
+(D) One-year warranties
+
+Questions 92-94 refer to the following telephone message.
+
+W-Br: Hi. This is Barbara Chen, head of public relations at Springfield Solutions. I’m calling to thank you for your
+magazine article about our company. In it, you praised our newest software, Ubex, writing that it helps factories run
+more efficiently. But you also emphasized how expensive the software is. While Ubex is costly, let me point out that
+this is just one of our many products. I’d appreciate the chance to discuss the full range of our software choices, to
+give you a balanced view of the company. Please call me back and let me know if you’d be available to meet.
+
+92. Why does the speaker thank the listener?
+(A) For renewing a magazine subscription
+(B) For inspecting a medical facility
+(C) For writing an article
+(D) For giving a demonstration
+
+93. What does the speaker imply when she says, “this is just one of our many products”?
+(A) A company is prepared for more competition.
+(B) A company also sells less expensive products.
+(C) A team will need to work more quickly.
+(D) A supervisor will be impressed by some work.
+
+94. Why does the speaker ask the listener to call back?
+(A) To provide an address
+(B) To confirm a deadline
+(C) To place an order
+(D) To arrange a meeting
+
+Questions 95-97 refer to the following talk and graphic.
+
+W-Am: Welcome to the grand opening of Oakfield Public Park! My fellow city council members and I are glad that everyone
+could join us. There are many fun activities for residents to enjoy here. See the beautiful Elm Fountain, which has a
+special fountain show every hour. There are also several picnic areas throughout the park. But I suggest the one between
+Dogwood Pond and the children’s playground. It offers fantastic views of our city’s skyline. Finally, for any gardeners
+among us, the Oakfield Parks Department needs volunteers to help care for the community garden. If you’re interested,
+please visit the city government Web site.
+
+[Graphic]
+Oakfield Public Park
+[Map of the park, shown as printed from top to bottom and left to right]
+Top:    Elm Fountain  | Picnic Area 1 | Community Garden
+Middle: Picnic Area 4 |               | Picnic Area 2
+Bottom: Dogwood Pond  | Picnic Area 3 | Children’s Playground
+
+95. Who most likely is the speaker?
+(A) A tour guide
+(B) A city official
+(C) A photographer
+(D) A landscape artist
+
+96. Look at the graphic. Which picnic area does the speaker recommend?
+(A) Picnic Area 1
+(B) Picnic Area 2
+(C) Picnic Area 3
+(D) Picnic Area 4
+
+97. Why are some volunteers needed?
+(A) To maintain a garden
+(B) To hand out water bottles
+(C) To organize park events
+(D) To provide free tours
+
+Questions 98-100 refer to the following excerpt from a meeting and graphic.
+
+M-Cn: Since the hospital hired me, I’ve been working on making the meals we serve our patients more nutritious. But I
+want to promote healthy eating habits among our staff as well, because health-care professionals with healthy diets are
+more likely to teach their patients to make similar choices. With that goal, I’d like to schedule our first nutrition
+class at a time that’s available to as many people as possible, so I’m asking that you complete this short survey. I do
+have some flexibility in the afternoons so I could move the afternoon session during the week to a later time if
+necessary. The weekend session cannot be moved.
+
+[Graphic]
+Please check the box to indicate your availability:
+[ ] Mondays @ 2:30 P.M.
+[ ] Wednesdays @ 8:30 A.M.
+[ ] Thursdays @ 11:00 A.M.
+[ ] Saturdays @ 12:00 P.M.
+
+98. Where do the listeners most likely work?
+(A) At a supermarket
+(B) At a hospital
+(C) At a community center
+(D) At a fitness club
+
+99. What does the speaker say is his goal?
+(A) To attract qualified job candidates
+(B) To reduce costs
+(C) To boost membership sales
+(D) To encourage healthy eating habits
+
+100. Look at the graphic. On which days can the speaker change his schedule?
+(A) Mondays
+(B) Wednesdays
+(C) Thursdays
+(D) Saturdays
+
+ANSWER KEY
+
+  1 (C)    2 (D)    3 (B)    4 (A)    5 (D)
+  6 (B)    7 (C)    8 (C)    9 (C)   10 (A)
+ 11 (C)   12 (B)   13 (B)   14 (B)   15 (A)
+ 16 (B)   17 (A)   18 (C)   19 (A)   20 (C)
+ 21 (C)   22 (A)   23 (B)   24 (B)   25 (A)
+ 26 (C)   27 (B)   28 (C)   29 (B)   30 (B)
+ 31 (A)   32 (D)   33 (C)   34 (B)   35 (A)
+ 36 (C)   37 (A)   38 (C)   39 (B)   40 (C)
+ 41 (B)   42 (D)   43 (C)   44 (B)   45 (D)
+ 46 (C)   47 (C)   48 (C)   49 (A)   50 (B)
+ 51 (C)   52 (D)   53 (B)   54 (A)   55 (D)
+ 56 (A)   57 (B)   58 (A)   59 (B)   60 (A)
+ 61 (C)   62 (B)   63 (B)   64 (D)   65 (D)
+ 66 (D)   67 (A)   68 (C)   69 (A)   70 (D)
+ 71 (D)   72 (A)   73 (D)   74 (C)   75 (D)
+ 76 (A)   77 (C)   78 (B)   79 (D)   80 (B)
+ 81 (A)   82 (D)   83 (A)   84 (C)   85 (D)
+ 86 (A)   87 (C)   88 (C)   89 (D)   90 (C)
+ 91 (D)   92 (C)   93 (B)   94 (D)   95 (B)
+ 96 (C)   97 (A)   98 (B)   99 (D)  100 (A)
