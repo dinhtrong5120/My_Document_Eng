@@ -1,0 +1,3818 @@
+TOEIC PART 1 - TẤT CẢ CÂU HỎI TRONG CÁC ĐỀ
+Nguồn: 77 đề (40 đề ETS, 37 đề sách khác). Trích nguyên văn từ các file script trong repo.
+
+======================================================================
+ETS 2022 - TEST1   [ETS_2022/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1. M-Au
+(A) He’s parking a truck.
+(B) He’s lifting some furniture.
+(C) He’s starting an engine.
+(D) He’s driving a car.
+
+2. W-Br
+(A) Some curtains have been closed.
+(B) Some jackets have been laid on a chair.
+(C) Some people are gathered around a desk.
+(D) Someone is turning on a lamp.
+
+3. M-Cn
+(A) One of the women is reaching into her bag.
+(B) The women are waiting in a line.
+(C) The man is leading a tour group.
+(D) The man is opening a cash register.
+
+4. W-Am
+(A) The man is bending over a bicycle.
+(B) A wheel has been propped against a stack of bricks.
+(C) The man is collecting some pieces of wood.
+(D) A handrail is being installed.
+
+5. M-Au
+(A) An armchair has been placed under a window.
+(B) Some reading materials have fallen on the floor.
+(C) Some flowers are being watered.
+(D) Some picture frames are hanging on a wall.
+
+6. W-Br
+(A) She’s adjusting the height of an umbrella.
+(B) She’s inspecting the tires on a vending cart.
+(C) There’s a mobile food stand on a walkway.
+(D) There are some cooking utensils on the ground.
+
+======================================================================
+ETS 2022 - TEST2   [ETS_2022/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1. W-Am
+(A) He’s folding some clothes.
+(B) He’s looking into a laundry cart.
+(C) He’s removing some clothes from hangers.
+(D) He’s standing in front of a washing machine.
+
+2. M-Cn
+(A) The man is leaning against a doorway.
+(B) The man is opening up a package.
+(C) One of the women is plugging in a printer.
+(D) One of the women is wearing glasses.
+
+3. W-Br
+(A) She is attaching price tags to some merchandise.
+(B) She is piling up some boxes.
+(C) She is holding up some fruit.
+(D) She is throwing away a plastic bag.
+
+4. M-Au
+(A) A jacket has been placed on the ground.
+(B) A man is watering some flowers.
+(C) A garden has been planted outside of a building.
+(D) A man is putting some tools in a toolbox.
+
+5. W-Am
+(A) Some chairs are stacked in the corner.
+(B) Some light fixtures are mounted on the walls.
+(C) Some tables are covered with tablecloths.
+(D) Some furniture is on display in a window.
+
+6. M-Au
+(A) One of the employees is walking with an empty tray.
+(B) One of the employees is taping signs to a board.
+(C) One of the employees is carrying a pair of scissors.
+(D) One of the employees is hanging an apron on a hook.
+
+======================================================================
+ETS 2022 - TEST3   [ETS_2022/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1. W-Am
+(A) He’s leaning over a container.
+(B) He’s digging in a garden.
+(C) He’s replacing some floor tiles.
+(D) He’s trimming some trees.
+
+2. M-Cn
+(A) A customer is picking up some clothing at a dry cleaner’s.
+(B) A customer is trying on a jacket.
+(C) A customer is handing a worker some cash.
+(D) A worker is typing on a computer.
+
+3. M-Au
+(A) She’s paying for her meal.
+(B) She’s pouring a beverage.
+(C) She’s facing a refrigerated display case.
+(D) She’s ordering her lunch from a server.
+
+4. W-Am
+(A) He’s putting vegetables into a bag.
+(B) He’s setting up a tent.
+(C) The rear doors of a van are closed.
+(D) Some boxes have been stored inside a vehicle.
+
+5. M-Au
+(A) The speaker is positioned next to a podium.
+(B) The man is drawing a graph on a presentation board.
+(C) One of the women is watching a video.
+(D) One of the women is adjusting her glasses.
+
+6. W-Br
+(A) Some chairs have been arranged on a balcony.
+(B) A clock has been propped up on a shelf.
+(C) Some place mats are laid out on a bench.
+(D) A light fixture is hanging above a dining area.
+
+======================================================================
+ETS 2022 - TEST4   [ETS_2022/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1. W-Br
+(A) She’s kneeling in front of a chalkboard.
+(B) She’s sweeping a tile floor.
+(C) She’s signing a receipt.
+(D) She’s clearing off a countertop.
+
+2. M-Cn
+(A) A man is polishing the floor.
+(B) A man is unzipping a suitcase.
+(C) A man is picking up a cushion.
+(D) A man is drinking from a bottle.
+
+3. W-Br
+(A) An announcer is setting down a microphone.
+(B) Some workers are constructing a platform.
+(C) There are some performers on a stage.
+(D) Some musicians are unpacking their equipment.
+
+4. M-Au
+(A) The woman is hanging up some posters.
+(B) The woman is writing on a document.
+(C) A laptop is being put away.
+(D) A flowerpot is being stored on a shelf.
+
+5. W-Br
+(A) The presenter is closing a window.
+(B) The presenter is standing behind a podium.
+(C) The audience is facing a screen.
+(D) The audience is seated in a circle.
+
+6. W-Am
+(A) Some passengers are waiting on the walkway.
+(B) Some bicycles are mounted on a bus.
+(C) A bus is being driven down a road.
+(D) A garage door has been opened.
+
+======================================================================
+ETS 2022 - TEST5   [ETS_2022/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1. M-Au
+(A) The people are watching a presentation.
+(B) Some books are being placed on a cart.
+(C) The people are kneeling in front of a shelf.
+(D) The people are visiting a library.
+
+2. W-Am
+(A) The women are facing each other.
+(B) The women are walking together.
+(C) One of the women is removing an item from her purse.
+(D) One of the women is drinking from a coffee cup.
+
+3. W-Br
+(A) One of the men is emptying out a plastic bag.
+(B) They’re waiting in line at a checkout counter.
+(C) One of the men is pointing at some flowers.
+(D) They’re selecting some fruits and vegetables.
+
+4. W-Am
+(A) Some plants have been arranged in a row.
+(B) The woman is leaning against a windowsill.
+(C) Some cabinets have been opened at a workstation.
+(D) The woman is reading a billboard.
+
+5. M-Au
+(A) A house overlooks a fishing pier.
+(B) Ducks are swimming in a lake.
+(C) A bridge crosses over a river.
+(D) Some trees border a pond.
+
+6. M-Cn
+(A) One of the women is picking up a suitcase.
+(B) One of the women is holding a notebook under her arm.
+(C) One of the women is standing in the doorway.
+(D) One of the women is posting a sign on the wall.
+
+======================================================================
+ETS 2022 - TEST6   [ETS_2022/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+1. M-Cn
+(A) She’s looking out a window.
+(B) She’s taking an item out of a refrigerator.
+(C) She’s grabbing a handful of carrots.
+(D) She’s putting some items in a bag.
+
+2. W-Am
+(A) One of the women is tying her shoe.
+(B) One of the women is wearing a hat.
+(C) One of the women is standing near a park bench.
+(D) One of the women is carrying a computer up some stairs.
+
+3. M-Au
+(A) The man is setting a clock.
+(B) The man is reaching for a box.
+(C) The man is posting some information.
+(D) The woman is handing some food to the man.
+
+4. W-Br
+(A) He’s twisting some wires.
+(B) He’s pruning a bush next to a building.
+(C) He’s lifting a block.
+(D) He’s spreading cement with a shovel.
+
+5. W-Am
+(A) The women are facing a desk.
+(B) One of the women is holding a jacket.
+(C) A drawer has been left open.
+(D) Some folders have been placed on top of a file cabinet.
+
+6. M-Au
+(A) Some cups have been lined up on shelves.
+(B) A fruit basket has been emptied.
+(C) Some pots are being filled with water.
+(D) Some coffee has been spilled on the counter.
+
+======================================================================
+ETS 2022 - TEST7   [ETS_2022/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+1. W-Am
+(A) She’s plugging in a fan.
+(B) She’s packing up some equipment.
+(C) She’s bending down to tie her shoe.
+(D) She’s entering a storeroom.
+
+2. W-Br
+(A) They’re carrying trays of food.
+(B) They’re walking into a building.
+(C) They’re approaching a sign in a parking area.
+(D) They’re opening the doors of a vehicle.
+
+3. M-Au
+(A) They’re carrying a ladder.
+(B) They’re putting away some rope.
+(C) They’re installing a roof on a house.
+(D) They’re organizing boxes of materials.
+
+4. W-Br
+(A) A step stool has been set in a corner.
+(B) A woman is reaching for a light switch.
+(C) Some binders have been lined up on a shelf.
+(D) A woman is connecting a monitor to a keyboard.
+
+5. W-Am
+(A) Some pillows have been placed on a bed.
+(B) Some lamps are hanging from the ceiling.
+(C) Some bed linens are piled on the floor.
+(D) Some chairs are next to a nightstand.
+
+6. W-Br
+(A) There are some passengers boarding a boat.
+(B) There’s a deck overlooking a lake.
+(C) A motorboat is passing under a bridge.
+(D) Some people are diving off a pier.
+
+======================================================================
+ETS 2022 - TEST8   [ETS_2022/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+1. M-Au
+(A) The people are decorating a wall.
+(B) The man is using a napkin.
+(C) One of the women is serving food.
+(D) The people are looking at some menus.
+
+2. W-Br
+(A) The woman is standing on a stool.
+(B) The woman is replacing a lightbulb.
+(C) The woman is installing a bookshelf.
+(D) The woman is climbing a staircase.
+
+3. W-Am
+(A) Some people are planting some trees.
+(B) Some people are strolling on a path.
+(C) Some people are getting on a train.
+(D) Some people are jogging on a beach.
+
+4. M-Cn
+(A) The men are facing each other.
+(B) The men are crossing a street.
+(C) The men have stopped on a walkway.
+(D) The men have left their suitcases open.
+
+5. W-Br
+(A) Some leaves have been swept into a pile.
+(B) Some furniture has been stacked near a fence.
+(C) An umbrella has fallen on the ground.
+(D) A bicycle has been chained to a pole.
+
+6. M-Au
+(A) A man is walking into a garden area.
+(B) The entrance to a building has been blocked by boxes.
+(C) One of the women is refilling a copy machine with paper.
+(D) Some notices have been posted to a bulletin board.
+
+======================================================================
+ETS 2022 - TEST9   [ETS_2022/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+1. M-Au
+(A) He’s untying a cloth apron.
+(B) He’s setting a plastic bin on a shelf.
+(C) He’s using a knife to slice some food.
+(D) He’s putting some groceries in a drawer.
+
+2. W-Am
+(A) She’s fixing her sunglasses.
+(B) She’s resting her hand on a bench.
+(C) She’s reaching into a handbag.
+(D) She’s talking on the phone.
+
+3. M-Cn
+(A) One of the women is leaning over a trash can.
+(B) One of the women is looking at a post on a bulletin board.
+(C) One of the women is standing next to an entrance.
+(D) One of the women is counting money from a machine.
+
+4. W-Am
+(A) A car has been parked beside a building.
+(B) A door has been propped open.
+(C) There’s a sign posted on a fence.
+(D) Some plants have been arranged in a row.
+
+5. W-Br
+(A) Some light fixtures are being installed.
+(B) A display case is being wiped.
+(C) A server is distributing menus.
+(D) A server is taking an order.
+
+6. M-Au
+(A) A vehicle is covered in snow.
+(B) Some equipment is leaning against a truck.
+(C) He’s driving a vehicle through some snow.
+(D) He’s closing the back of a truck.
+
+======================================================================
+ETS 2022 - TEST10   [ETS_2022/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+1. M-Au
+(A) A man is organizing a display of fruit.
+(B) A man is getting some food from a cafeteria.
+(C) A man is cooking a meal in a kitchen.
+(D) A man is standing behind a cash register.
+
+2. W-Am
+(A) The man is pointing at a location on a map.
+(B) The man is talking on a mobile phone.
+(C) The woman is taping a sign to the wall.
+(D) The woman is taking a pen from a drawer.
+
+3. M-Cn
+(A) She’s walking toward a trash bin.
+(B) She has set a basket on a lawn.
+(C) She has a rolled mat under her arm.
+(D) She’s unpacking a picnic lunch near a tree.
+
+4. M-Au
+(A) A man is staring out a window.
+(B) A woman is reaching into her bag.
+(C) Some people are holding coffee cups.
+(D) Some people are waiting in line.
+
+5. W-Am
+(A) Sets of utensils have been arranged on napkins.
+(B) Containers have been placed on chairs.
+(C) A tablecloth is being removed.
+(D) There is a stack of books next to some plates.
+
+6. W-Br
+(A) A box is being loaded onto a truck.
+(B) Some people are inspecting the contents of a box.
+(C) Some boxes have been piled on a desk.
+(D) One of the people is lifting a box.
+
+======================================================================
+ETS 2023 - TEST1   [ETS_2023/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1. M-Cn
+(A) A woman is standing near a desk.
+(B) A woman is climbing some stairs.
+(C) A woman is entering a building.
+(D) A woman is looking at a map.
+
+2. W-Am
+(A) She’s swimming in the water.
+(B) She’s jogging near the ocean.
+(C) Chairs are set up on the beach.
+(D) A hat is lying on the sand.
+
+3. W-Br
+(A) She’s reaching for an item from a display case.
+(B) She’s holding on to a shopping cart.
+(C) Some goods are being arranged on shelves.
+(D) Some merchandise has fallen on the floor.
+
+4. W-Am
+(A) A fence is being painted in a park.
+(B) One of the women is putting on a jacket.
+(C) Some people are working in a garden.
+(D) Some people are looking up at the trees.
+
+5. M-Au
+(A) A carpet is being rolled up.
+(B) Some curtains have been closed.
+(C) Some cushions are piled on the floor.
+(D) Some reading materials have been placed in front of a sofa.
+
+6. W-Br
+(A) Some musicians are performing on a porch.
+(B) Some steps are being repaired.
+(C) Some music stands are being folded up.
+(D) Some instruments have been placed in their cases.
+
+======================================================================
+ETS 2023 - TEST2   [ETS_2023/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1. W-Br
+(A) A woman is holding a power tool.
+(B) A woman is opening a drawer.
+(C) A printer is being unplugged.
+(D) Office supplies are being put into a box.
+
+2. M-Au
+(A) Plants are on top of a cart.
+(B) A watering can is next to some trees.
+(C) A man is digging in a garden.
+(D) A man is near a display of potted plants.
+
+3. W-Am
+(A) The man is fixing a machine.
+(B) The man is buying some equipment.
+(C) The man is lifting a weight.
+(D) The man is looking at the ceiling.
+
+4. M-Au
+(A) A wall is decorated with various items.
+(B) Two chairs are blocking a doorway.
+(C) A door has been propped open with a statue.
+(D) A painting is hanging next to a window.
+
+5. W-Br
+(A) Some people are browsing in a shop.
+(B) Some people are exchanging gifts.
+(C) A customer is paying for some goods.
+(D) Some salespeople are preparing a display.
+
+6. M-Cn
+(A) Cones are blocking access to a road.
+(B) Some soil is in a pile on the ground.
+(C) Some bushes have been planted in front of a building.
+(D) A tree is lying in the roadway.
+
+======================================================================
+ETS 2023 - TEST3   [ETS_2023/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1. W-Br
+(A) A man is standing in a road.
+(B) A man is wearing a coat.
+(C) A man with tools is bending over.
+(D) A man is putting on a hat.
+
+2. M-Cn
+(A) There’s long grass behind a fence.
+(B) There’s a door open beneath a light.
+(C) There’s a pot with flowers by the door.
+(D) There’s a window overlooking a garden.
+
+3. W-Br
+(A) A man is looking in a mirror.
+(B) A man is using an exercise machine.
+(C) A stairway is being cleaned.
+(D) A basket is hanging from the ceiling.
+
+4. W-Am
+(A) A woman is cleaning the floor.
+(B) Bottles are being placed on shelves.
+(C) A woman is holding a bowl.
+(D) A customer is reading a menu.
+
+5. M-Au
+(A) A tablecloth is folded on a chair.
+(B) A dining area is prepared for a meal.
+(C) Some chairs are being moved to a different room.
+(D) Cups and plates are being filled.
+
+6. M-Cn
+(A) Some people have gathered in an outdoor seating area.
+(B) Umbrellas are covering a buffet counter.
+(C) Some chairs are stacked on the lawn.
+(D) Some people are laughing at a performance.
+
+======================================================================
+ETS 2023 - TEST4   [ETS_2023/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1. M-Au
+(A) A man is looking out a window.
+(B) A man is fixing a ceiling tile.
+(C) A man is reaching for a coat.
+(D) A man is installing a wooden floor.
+
+2. W-Br
+(A) A wall is covered with vines.
+(B) A tree is near a sign.
+(C) There are puddles on the road.
+(D) A tree has fallen onto the pavement.
+
+3. W-Am
+(A) A construction worker is repairing a fence.
+(B) A set of cones is blocking an entrance.
+(C) Some lines are being painted on a roadway.
+(D) A man is working outdoors.
+
+4. M-Cn
+(A) A cupboard is filled with kitchen utensils.
+(B) A woman is looking at an electrical outlet.
+(C) Some papers have been placed on a counter.
+(D) Some shelves are being adjusted.
+
+5. W-Br
+(A) Magazines are on a rack on the wall.
+(B) A bookcase is next to a sofa.
+(C) A plant has been placed next to a chair.
+(D) A ceiling lamp hangs over a carpet.
+
+6. M-Cn
+(A) A man is crouching down next to a wall.
+(B) A man is taking measurements of a room.
+(C) A man is attaching a door to a frame.
+(D) A man is standing on a ladder.
+
+======================================================================
+ETS 2023 - TEST5   [ETS_2023/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1. W-Br
+(A) He’s working on a puzzle.
+(B) He’s lying on a sofa.
+(C) He’s reaching for a book.
+(D) He’s putting on a sweater.
+
+2. M-Au
+(A) She’s organizing some books.
+(B) She’s buying a toothbrush.
+(C) She’s holding some products.
+(D) She’s talking to a store employee.
+
+3. M-Cn
+(A) He’s wearing safety glasses.
+(B) He’s cleaning some equipment.
+(C) He’s picking up a hammer.
+(D) He’s laying stones on a driveway.
+
+4. W-Br
+(A) Some flowerpots have been placed along a walkway.
+(B) The gate of a fence was left open.
+(C) Some stairway railings are being installed.
+(D) The building entrance has columns.
+
+5. M-Au
+(A) Two people are standing around a buffet counter.
+(B) Two people are having a meal together.
+(C) A server is bringing dishes to a customer.
+(D) A server is pouring water into glasses.
+
+6. W-Am
+(A) Electrical cables have been stacked on the floor.
+(B) Stools have been placed around the room.
+(C) Cabinets are being emptied.
+(D) The floor of the workshop is being swept.
+
+======================================================================
+ETS 2023 - TEST6   [ETS_2023/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+1. W-Br
+(A) A man is carrying a backpack.
+(B) A man is tying his shoelace.
+(C) A woman is purchasing a snack.
+(D) A woman is picking up a ticket from the ground.
+
+2. W-Am
+(A) She’s wiping off a counter.
+(B) She’s putting dishes in a sink.
+(C) She’s using a microwave oven.
+(D) She’s rinsing a cloth under a faucet.
+
+3. W-Br
+(A) A man is walking behind some parked cars.
+(B) A woman is cleaning snow off a walkway.
+(C) A man is maintaining a fence.
+(D) A woman is taking off a snow jacket.
+
+4. M-Au
+(A) He’s placing a pan in an oven.
+(B) He’s hanging up an apron.
+(C) Some pots are stacked on the floor.
+(D) Some jars are arranged on shelves.
+
+5. M-Cn
+(A) A building is under construction.
+(B) A metal bench is unoccupied.
+(C) A bicycle is propped against a tree.
+(D) A tree has fallen down.
+
+6. M-Au
+(A) A customer is standing near a shopping cart.
+(B) Some bags have been left on the floor.
+(C) A shopping cart has been left in a parking area.
+(D) A customer is leaning into a freezer.
+
+======================================================================
+ETS 2023 - TEST7   [ETS_2023/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+1. W-Am
+(A) The woman is tying her shoe.
+(B) The woman is putting on some sunglasses.
+(C) The woman is polishing her vehicle.
+(D) The woman is unloading some bags.
+
+2. M-Cn
+(A) Some artwork is mounted on a wall.
+(B) A dresser drawer has been left open.
+(C) Some chairs are stacked in a corner.
+(D) Magazines are scattered on the floor.
+
+3. M-Au
+(A) She’s getting on a bus.
+(B) She’s grasping a door handle.
+(C) She’s pulling some wheeled luggage.
+(D) She’s walking through an outdoor park entrance.
+
+4. M-Cn
+(A) One of the men is seated underneath a window.
+(B) One of the men is reading in front of a shelf.
+(C) Some women are writing on a whiteboard.
+(D) One of the women is using a laptop computer.
+
+5. W-Br
+(A) Some people are picking items up off the ground.
+(B) Some umbrellas have been opened.
+(C) There’s some furniture in a hotel lobby.
+(D) There are some people hanging up lights.
+
+6. W-Am
+(A) Some safety cones are being removed from a work site.
+(B) Some helmets have been placed on the ground.
+(C) Some workers are directing traffic.
+(D) A road is being dug up by some workers.
+
+======================================================================
+ETS 2023 - TEST8   [ETS_2023/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+1. W-Br
+(A) She’s writing on a document.
+(B) She’s looking at some framed artwork.
+(C) She’s opening a folder.
+(D) She’s organizing a desk drawer.
+
+2. M-Cn
+(A) He’s driving a van.
+(B) He’s cutting some shrubs.
+(C) He’s moving some garden stones.
+(D) He’s operating a machine.
+
+3. W-Am
+(A) They’re swimming in the water.
+(B) They’re catching fish from a lake.
+(C) They’re waiting at a boat dock.
+(D) They’re paddling a canoe.
+
+4. M-Cn
+(A) A walkway is being swept clean.
+(B) Some people are walking through an intersection.
+(C) One of the people is leaning against a wall.
+(D) One of the people is fixing a bicycle tire.
+
+5. M-Au
+(A) A customer is loading items into a shopping bag.
+(B) Some products have been set out under tents.
+(C) A bowl has been filled with water.
+(D) Some baskets are hanging from a post.
+
+6. W-Br
+(A) There’s a campfire underneath some shade trees.
+(B) Some trees are providing shade for a picnic area.
+(C) A flower bed has been planted near a park bench.
+(D) Fallen branches are stacked next to a brick pathway.
+
+======================================================================
+ETS 2023 - TEST9   [ETS_2023/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+1. M-Cn
+(A) She’s stepping off a curb.
+(B) She’s walking down a hallway.
+(C) She’s waiting in line for a bus.
+(D) She’s wearing a backpack.
+
+2. W-Br
+(A) Some clothing has fallen off a counter.
+(B) Clothes are on display on a rack.
+(C) The man is putting an item into a cart.
+(D) The man is folding jackets in a store.
+
+3. M-Cn
+(A) One of the people is putting on sunglasses.
+(B) One of the people is climbing some stairs.
+(C) One of the people is posing for a photograph.
+(D) One of the people is opening a gate.
+
+4. M-Au
+(A) A floor is covered with boxes.
+(B) A sign is leaning against a wall.
+(C) Some pillows are organized on shelves.
+(D) Some lamps have been placed on the floor.
+
+5. W-Am
+(A) She’s lifting a bag of groceries.
+(B) She’s talking on a mobile phone.
+(C) She’s standing on a stepladder.
+(D) She’s reaching for a light switch.
+
+6. M-Cn
+(A) He’s planting some bushes.
+(B) He’s weeding a flower bed.
+(C) He’s installing a door.
+(D) He’s holding a hammer.
+
+======================================================================
+ETS 2023 - TEST10   [ETS_2023/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+1. M-Au
+(A) The man is climbing a ladder.
+(B) The man is wearing a backpack.
+(C) The man is lounging in a shaded area.
+(D) The man is picking up a rock.
+
+2. M-Cn
+(A) The man is cutting down a tree.
+(B) The man is fixing a machine.
+(C) The man is measuring a board.
+(D) The man is raking some leaves.
+
+3. W-Am
+(A) One of the women is writing on some paper.
+(B) One of the women is closing a binder.
+(C) They’re looking at some photographs.
+(D) They’re seated across from one another.
+
+4. W-Br
+(A) Workers are exiting from the back of a van.
+(B) Some trees have fallen across a road.
+(C) A man is watering some potted plants.
+(D) Some people are seated outdoors.
+
+5. M-Cn
+(A) The woman is adjusting her watch strap.
+(B) The woman is setting up a display of paintings.
+(C) A brick wall is being measured.
+(D) Some chairs are facing a television screen.
+
+6. W-Am
+(A) Some vehicles are lined up at an intersection.
+(B) Some vehicles are parked in front of a fence.
+(C) Some large stones are blocking access to a park.
+(D) Some branches are piled beside a truck.
+
+======================================================================
+ETS 2024 - TEST1   [ETS_2024/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1. M-Au
+(A) She’s eating in a picnic area.
+(B) She’s waiting in line at a food truck.
+(C) She’s wiping off a bench.
+(D) She’s throwing away a plate.
+
+2. W-Br
+(A) The man is brushing snow off the roof of a car.
+(B) The man is standing in the snow beside a car.
+(C) The man is shoveling snow from a walkway.
+(D) The man is running through the snow.
+
+3. M-Cn
+(A) Some workers are hanging art in a gallery.
+(B) Two of the people are having a conversation.
+(C) One of the men is rearranging cushions on a sofa.
+(D) One of the men is painting a picture.
+
+4. W-Am
+(A) Vehicles are entering a parking garage.
+(B) Clothes hangers are scattered on the ground.
+(C) Empty racks are lined up next to a building.
+(D) Clothing is being displayed under a tent.
+
+5. W-Br
+(A) Potted plants have been suspended from a ceiling.
+(B) Chairs have been stacked in front of an entryway.
+(C) A computer station has been set up on a desk.
+(D) A rug has been rolled up against a wall.
+
+6. M-Cn
+(A) One of the men is sweeping a patio.
+(B) One of the men is replacing some flooring.
+(C) A door has been taken off its frame.
+(D) A light fixture has been left on the ground.
+
+======================================================================
+ETS 2024 - TEST2   [ETS_2024/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1. M-Cn
+(A) She’s inserting a cord into an outlet.
+(B) She’s pressing a button on a machine.
+(C) She’s gripping the handle of a drawer.
+(D) She’s tacking a notice onto the wall.
+
+2. W-Am
+(A) Some window shutters are being replaced.
+(B) A pillow is being arranged on a seat.
+(C) An outdoor table is being cleared off.
+(D) Some wooden boards are being painted.
+
+3. M-Cn
+(A) Some utensils have been discarded in a bin.
+(B) Some bottles are being emptied into a sink.
+(C) A rolling chair has been placed next to a counter.
+(D) Some drawers have been left open.
+
+4. W-Am
+(A) A man is chopping some wood into pieces.
+(B) Leaves are scattered across the grass.
+(C) A man is closing a window.
+(D) Wood is piled near a fence.
+
+5. W-Br
+(A) People are standing in line in a lobby.
+(B) Items are being loaded into shopping bags.
+(C) Tents have been set up in a parking area.
+(D) A worker is putting up a canopy.
+
+6. W-Am
+(A) Some luggage is stacked next to an escalator.
+(B) A suitcase is being lifted onto a shuttle bus.
+(C) Some suitcases are displayed in a shop window.
+(D) A luggage rack has two levels.
+
+======================================================================
+ETS 2024 - TEST3   [ETS_2024/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1. M-Au
+(A) She’s cleaning an oven.
+(B) She’s moving a pot.
+(C) She’s opening a cabinet.
+(D) She’s holding a towel.
+
+2. M-Cn
+(A) They’re putting trash in a bag.
+(B) They’re taking off their jackets.
+(C) They’re facing a shelving unit.
+(D) They’re painting a room.
+
+3. M-Cn
+(A) One of the men is removing his hat.
+(B) A line of customers extends out a door.
+(C) Some workers are installing a sign.
+(D) Musicians have gathered in a circle.
+
+4. W-Br
+(A) Some tools have been left on a chair.
+(B) Some tool sets have been laid out.
+(C) A cup of coffee has spilled.
+(D) A table leg is being repaired.
+
+5. W-Am
+(A) A railing is being removed.
+(B) A roof is under construction.
+(C) Some workers are carrying a ladder.
+(D) Some workers are holding sheets of metal.
+
+6. M-Cn
+(A) A ladder has been leaned against a tree.
+(B) There are piles of tree branches discarded in a field.
+(C) Wooden benches have been arranged in a circle.
+(D) A wooden structure has been built near some trees.
+
+======================================================================
+ETS 2024 - TEST4   [ETS_2024/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1. M-Au
+(A) He’s cleaning the floor.
+(B) He’s setting a plant on a shelf.
+(C) He’s pouring some liquid into a cup.
+(D) He’s ironing a shirt.
+
+2. W-Br
+(A) They’re glancing at a monitor.
+(B) They’re putting pens in a jar.
+(C) They’re wiping off a desk.
+(D) They’re examining a document.
+
+3. M-Cn
+(A) Some people are taking a ride on a boat.
+(B) A boat is floating under a bridge.
+(C) A boat is being loaded with cargo.
+(D) Some people are rowing a boat past a lighthouse.
+
+4. W-Am
+(A) There’s a fire burning in a fireplace.
+(B) There’s a guitar beside a fireplace.
+(C) Some cables have been left on the ground in a pile.
+(D) A television is being packed into a box.
+
+5. W-Au
+(A) Some people are riding bicycles through a field.
+(B) Some people are moving a picnic table.
+(C) There are some mountains in the distance.
+(D) A bicycle has fallen over on the ground.
+
+6. M-Cn
+(A) Some couches have been pushed against a wall.
+(B) Some lights have been hung from the ceiling.
+(C) Some cushions have been stacked on the floor.
+(D) Some flowers have been arranged in a vase.
+
+======================================================================
+ETS 2024 - TEST5   [ETS_2024/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1. W-Am
+(A) The worker is carrying some plants.
+(B) The worker is reading a sign.
+(C) The worker is pushing a cart.
+(D) The worker is writing some notes.
+
+2. M-Cn
+(A) Some of the people are pulling suitcases.
+(B) Some of the people are relaxing on benches.
+(C) Some of the people are putting luggage onto a rack.
+(D) Some of the people are waiting in line to purchase a ticket.
+
+3. W-Br
+(A) She’s looking into her backpack.
+(B) She’s tying the laces of her boots.
+(C) She’s hiking on an outdoor path.
+(D) She’s walking out of a tunnel.
+
+4. M-Au
+(A) He’s holding the handle of a shopping cart.
+(B) He’s plugging a cord into a wall outlet.
+(C) He’s looking into a kitchen cupboard.
+(D) He’s kneeling down on a tile floor.
+
+5. W-Am
+(A) Seats have been arranged under some umbrellas.
+(B) Some street signs are being taken down.
+(C) Some bushes are being trimmed.
+(D) Some chairs are being folded and stacked.
+
+6. M-Cn
+(A) Some cushions have been laid on the floor.
+(B) Books have been piled up by a glass door.
+(C) A light fixture is suspended from the ceiling.
+(D) A rug has been rolled up against a wall.
+
+======================================================================
+ETS 2024 - TEST6   [ETS_2024/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+1. W-Am
+(A) She’s shoveling snow from a walkway.
+(B) She’s using walking sticks.
+(C) She’s removing her cap.
+(D) She’s drinking from a water bottle.
+
+2. M-Cn
+(A) A woman is carrying a tray.
+(B) A woman is pushing a food trolley.
+(C) Some people are leaving a restaurant.
+(D) Some diners are looking out a window.
+
+3. W-Br
+(A) The man is holding a bucket of water.
+(B) The man is replacing a tire.
+(C) The man is watering a tree.
+(D) The man is scrubbing the front of a car.
+
+4. M-Au
+(A) Some tiles are being installed on a roof.
+(B) An outdoor dining area is unoccupied.
+(C) Flowers have been placed on tables.
+(D) Some chairs have been arranged around a fountain.
+
+5. W-Br
+(A) Some people are gathered on top of a building.
+(B) Some trees are blocking the entrance to a stairway.
+(C) A woman is taking some stairs to a lower level.
+(D) A woman is walking across a pedestrian bridge.
+
+6. M-Cn
+(A) Some wooden planter boxes have been set next to each other.
+(B) Some wood logs have been piled in a corner.
+(C) The outside walls of a house are made of bricks.
+(D) Some windows are being installed.
+
+======================================================================
+ETS 2024 - TEST7   [ETS_2024/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+1. M-Cn
+(A) He’s digging in a garden.
+(B) He’s stacking wooden pallets.
+(C) He’s emptying soil from a pot.
+(D) He’s examining some plants.
+
+2. W-Br
+(A) One of the women is pushing a cart towards an exit.
+(B) One of the women is hanging a coat on a hook.
+(C) The women are restocking some store shelves.
+(D) The women are purchasing some groceries.
+
+3. M-Au
+(A) The man is resting his arm on a counter.
+(B) The man is folding his coat.
+(C) A cabinet door has been left open.
+(D) Some stools are being wiped down.
+
+4. M-Cn
+(A) Some balconies are decorated with banners.
+(B) Some signs have been posted in front of a building.
+(C) A café has been set up on a street corner.
+(D) A tour group is standing outside a building.
+
+5. W-Br
+(A) Some people are waiting at a bus stop.
+(B) Bike racks have been placed near a lawn.
+(C) Some cars are parked along a sidewalk.
+(D) Some people are gathered in a city square.
+
+6. W-Am
+(A) The sun is being blocked by some curtains.
+(B) There’s a large carpet underneath a piano.
+(C) There are some windows by a seating area.
+(D) Some furniture is being stored in a closet.
+
+======================================================================
+ETS 2024 - TEST8   [ETS_2024/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+1. W-Am
+(A) She’s taking off her badge.
+(B) She’s leaning over a desk.
+(C) She’s locking a door.
+(D) She’s lifting a bin.
+
+2. M-Au
+(A) A man is repairing a railing.
+(B) A man is climbing some stairs.
+(C) A man is carrying a ladder.
+(D) A man is looking up at a roof.
+
+3. W-Br
+(A) A person is swimming in a lake.
+(B) A sign is posted on a building.
+(C) A bird is resting on a pole.
+(D) A person is rowing a boat.
+
+4. M-Au
+(A) One of the workers is opening a display case.
+(B) One of the workers is tying a necktie.
+(C) The workers are behind a counter.
+(D) The workers are greeting some customers.
+
+5. M-Cn
+(A) Some rocks are piled in a wheelbarrow.
+(B) Some telephone wires are suspended over a road.
+(C) Some benches are occupied.
+(D) Some trees are shading a picnic table.
+
+6. W-Am
+(A) Some papers have been pinned to a bulletin board.
+(B) A clock has been set on a bedside table.
+(C) A painting has been propped against a chair.
+(D) Some medical equipment has been placed on a shelf.
+
+======================================================================
+ETS 2024 - TEST9   [ETS_2024/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+1. W-Am
+(A) He’s standing on a rug.
+(B) He’s turning a doorknob.
+(C) He’s climbing a ladder.
+(D) He’s painting a wall.
+
+2. M-Au
+(A) Some shirts have been hung on a clothing rack.
+(B) A light fixture is attached to a column.
+(C) Some boxes of clothing have been set on the floor.
+(D) Some merchandise is on display in a store.
+
+3. W-Br
+(A) The woman is putting some papers into a file folder.
+(B) The woman is typing on a keyboard.
+(C) The woman is seated in front of a computer.
+(D) The woman is holding a cup.
+
+4. M-Cn
+(A) Some employees are washing some windows.
+(B) A shopper is carrying a package.
+(C) Some shopping carts have been lined up in a row.
+(D) Some products have fallen on the ground.
+
+5. W-Am
+(A) Snow is being cleared away.
+(B) Bricks are being arranged on a walkway.
+(C) Tree branches are being trimmed.
+(D) A shovel is leaning against a flowerpot.
+
+6. W-Br
+(A) A potted plant is hanging above a window.
+(B) There is a lamppost in front of a building.
+(C) Some chairs have been arranged in a line.
+(D) Some bricks have been piled on a patio.
+
+======================================================================
+ETS 2024 - TEST10   [ETS_2024/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+1. W-Am
+(A) The man is reaching above a shelf.
+(B) The man is adjusting his glasses.
+(C) The man is paying for an item.
+(D) The man is trying on gloves.
+
+2. W-Br
+(A) She’s opening an umbrella over a dining area.
+(B) She’s standing on a patio near a house.
+(C) She’s taking a tool out of a storage cupboard.
+(D) She’s picking up some cushions off the ground.
+
+3. M-Au
+(A) They’re raking some leaves.
+(B) They’re shoveling soil into a bag.
+(C) They’re working in a garden.
+(D) They’re watering some flowers.
+
+4. M-Cn
+(A) Some food has been laid out on platters.
+(B) Some chairs are lined up against the wall.
+(C) Some floor tiles are being installed.
+(D) Some dinner plates have been placed in a sink.
+
+5. W-Br
+(A) A worker is changing a lightbulb.
+(B) A worker is handing a box to a customer.
+(C) A worker is crouching down behind a counter.
+(D) A worker is cleaning a window.
+
+6. M-Au
+(A) Some potted plants are on both sides of an entrance.
+(B) An awning is shading a parking area.
+(C) Some signs are posted on a brick building.
+(D) Some furniture is propping open a door.
+
+======================================================================
+ETS 2027 - TEST1   [ETS_2027/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1. M-Au
+(A) One of the men is sweeping the floor.
+(B) One of the men is holding a clipboard.
+(C) One of the men is putting on a hard hat.
+(D) One of the men is talking on the phone.
+
+2. W-Am
+(A) She’s lifting her handbag.
+(B) She’s taking off her scarf.
+(C) She’s examining a piece of jewelry.
+(D) She’s reaching for a plastic bottle.
+
+3. W-Br
+(A) They’re setting up a canopy.
+(B) They’re lounging on chairs.
+(C) They’re painting the exterior of a truck.
+(D) They’re removing furniture from a vehicle.
+
+4. W-Am
+(A) One of the people is organizing tools in a shed.
+(B) One of the people is fixing a fence.
+(C) Some people are paving a walkway.
+(D) Some people are working in a garden.
+
+5. M-Au
+(A) The people are waiting in a lobby.
+(B) The people are stepping into an elevator.
+(C) One of the people is pulling some luggage.
+(D) One of the people is washing a window.
+
+6. M-Cn
+(A) Barriers have been set up on a street.
+(B) A street sign is being installed.
+(C) There is a stairway outside a building.
+(D) A car is parked in front of an outdoor café.
+
+======================================================================
+ETS 2027 - TEST2   [ETS_2027/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1. M-Au
+(A) One of the men is leading a team meeting.
+(B) The men are fixing a printer.
+(C) The men are looking in a drawer.
+(D) One of the men is adjusting a clock.
+
+2. W-Am
+(A) The woman is taking off a jacket.
+(B) The woman is pushing a shopping cart.
+(C) They’re browsing a supermarket aisle.
+(D) They’re waiting in line to check out.
+
+3. M-Cn
+(A) Some tents are being set up at a campsite.
+(B) A performance is being held in a public park.
+(C) A picnic blanket is draped over a bag.
+(D) Some chairs are being set up in a courtyard.
+
+4. W-Br
+(A) The doors of a delivery van are open.
+(B) Traffic cones have been placed on the street.
+(C) Some boxes are stacked on top of a vehicle.
+(D) Several bicycles are lined up near a building’s entrance.
+
+5. M-Cn
+(A) Some employees are wearing caps.
+(B) Some folded towels are on a counter.
+(C) Some equipment is being removed from a shelf.
+(D) Some ingredients are being washed.
+
+6. W-Am
+(A) A sewing machine is being repaired.
+(B) Clothing is being displayed in a window.
+(C) Fabric samples are being organized.
+(D) A dress is being measured in a workroom.
+
+======================================================================
+ETS 2027 - TEST3   [ETS_2027/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1. M-Cn
+(A) She’s inspecting a box.
+(B) She’s putting items into a cart.
+(C) Some shelves are being moved.
+(D) Some lights are being repaired.
+
+2. W-Br
+(A) Some cups have fallen onto the floor.
+(B) A tablecloth is draped over a countertop.
+(C) Framed photographs have been set on an office desk.
+(D) Some pillows have been placed on a bench.
+
+3. W-Am
+(A) She’s typing on a keyboard.
+(B) She’s answering a telephone.
+(C) She’s posting an item on a wall.
+(D) She’s taking her glasses out of a case.
+
+4. M-Cn
+(A) One of the women is purchasing some groceries.
+(B) One of the women has her hand in her pocket.
+(C) Some people are having a picnic under a tree.
+(D) One of the women is signing a document.
+
+5. W-Am
+(A) They’re resting next to a hiking trail.
+(B) They’re raking some leaves.
+(C) They’re clearing branches from a trail.
+(D) They’re walking through a forest.
+
+6. W-Br
+(A) They’re replacing a tire on a truck.
+(B) They’re putting straps around a load of materials.
+(C) They’re lifting some construction machinery.
+(D) They’re taking off their safety helmets.
+
+======================================================================
+ETS 2027 - TEST4   [ETS_2027/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1. M-Cn
+(A) He’s serving a plate of food.
+(B) He’s distributing restaurant menus.
+(C) He’s reaching for an empty glass.
+(D) He’s setting down a pitcher of water.
+
+2. W-Br
+(A) The man is photographing a painting.
+(B) The people are measuring a picture frame.
+(C) The people are exiting from an art gallery.
+(D) The woman is drawing on a sketch pad.
+
+3. M-Au
+(A) Some people are crossing at an intersection.
+(B) Some cars have been parked in a row.
+(C) Some trees have been planted in a park.
+(D) Some people are walking through a doorway.
+
+4. W-Am
+(A) Several customers are in line to make a purchase.
+(B) Some merchandise is on display under a canopy.
+(C) One of the women is packing up a shopping bag.
+(D) One of the women is loading groceries into a vehicle.
+
+5. M-Au
+(A) A shop window is being cleaned.
+(B) A traffic light is hanging above a road.
+(C) Some bicycles are leaning against a building.
+(D) Some potted plants have been arranged next to a shop.
+
+6. W-Br
+(A) Cables have been piled on a workbench.
+(B) An air duct has been pulled down from the ceiling.
+(C) One of the men is locking an overhead cabinet.
+(D) One of the men is resting his hand on a stepladder.
+
+======================================================================
+ETS 2027 - TEST5   [ETS_2027/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1. W-Am
+(A) She’s putting on her coat.
+(B) She’s trying on a bracelet.
+(C) She’s unfolding a tablecloth.
+(D) She’s reaching into a handbag.
+
+2. W-Br
+(A) He’s fixing a truck’s engine.
+(B) He’s changing a flat tire.
+(C) He’s shoveling snow from a road.
+(D) He’s loading wood onto a truck.
+
+3. M-Cn
+(A) Some people are walking in a shopping mall.
+(B) Some people are strolling alongside a railing.
+(C) Some people are eating in a picnic area.
+(D) Some people are moving a park bench.
+
+4. W-Br
+(A) They’re greeting each other.
+(B) They’re in line at a public office.
+(C) The man is bending down to pick up a cup.
+(D) The man is writing on a document.
+
+5. M-Cn
+(A) Some people are cycling across a bridge.
+(B) Some bicycles have been left in a field.
+(C) A woman is holding on to her bicycle.
+(D) A woman is taking off her backpack.
+
+6. M-Au
+(A) A car has stopped at a crosswalk.
+(B) A roof is being repaired.
+(C) A tree is blocking a roadway.
+(D) A poster has been attached to a utility pole.
+
+======================================================================
+ETS 2027 - TEST6   [ETS_2027/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+1. W-Br
+(A) The man is pulling a wheeled container.
+(B) The man is moving a traffic cone.
+(C) The man is replacing some bricks on a path.
+(D) The man is leaning against a tree.
+
+2. M-Au
+(A) One of the women is closing a car door.
+(B) One of the women is holding a handbag.
+(C) A suitcase is being lifted into the back of a vehicle.
+(D) A backpack is sitting next to a suitcase.
+
+3. W-Am
+(A) Some people are waiting to cross a street.
+(B) Some people are walking into a bank.
+(C) Some items are on display in a store window.
+(D) A shopper is exiting a store.
+
+4. M-Cn
+(A) A cart is being pushed up a ramp.
+(B) A worker is opening an overhead cabinet.
+(C) Some boxes have been loaded onto a cart.
+(D) Some mats have been placed in a doorway.
+
+5. W-Am
+(A) She’s taking a stack of plates out of a cupboard.
+(B) She’s spreading butter onto a slice of bread.
+(C) She’s arranging sandwiches on a platter.
+(D) She’s helping herself to food from a buffet.
+
+6. M-Cn
+(A) There is a wooden fence lining a road.
+(B) There are some cars parked in a driveway.
+(C) A street sign has fallen down on a walkway.
+(D) A car is driving out of a parking garage.
+
+======================================================================
+ETS 2027 - TEST7   [ETS_2027/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+1. M-Cn
+(A) The women are standing outside.
+(B) The women are walking in a park.
+(C) The women are eating a meal.
+(D) The women are working in a restaurant.
+
+2. W-Br
+(A) A man is lifting a mirror.
+(B) A man is stacking large baskets.
+(C) A man is carrying a potted plant.
+(D) A man is folding a stepladder.
+
+3. M-Cn
+(A) They’re strolling down a walkway.
+(B) They’re waiting to cross the street.
+(C) One of the people is putting on a jacket.
+(D) One of the people is getting into a car.
+
+4. M-Au
+(A) An appliance is on a countertop.
+(B) Some cabinet doors have been left open.
+(C) A sink is full of dishes.
+(D) Some supplies have fallen onto the floor.
+
+5. W-Am
+(A) A house is being painted.
+(B) Some tree branches have fallen on a street.
+(C) A person is walking past a house.
+(D) A person is entering a building.
+
+6. W-Br
+(A) A concrete path is covered with leaves.
+(B) There is a vehicle behind a wooden fence.
+(C) Some power lines are being repaired.
+(D) A gate is being opened.
+
+======================================================================
+ETS 2027 - TEST8   [ETS_2027/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+1. M-Cn
+(A) He’s removing his headphones.
+(B) He’s putting on a safety vest.
+(C) He’s scanning a package.
+(D) He’s looking at a computer screen.
+
+2. W-Am
+(A) They’re watering some potted plants.
+(B) They’re approaching a closed door.
+(C) They’re seated on a patio.
+(D) They’re exiting a store.
+
+3. M-Au
+(A) Some taxis are picking up passengers.
+(B) A woman is fixing a car engine.
+(C) A woman is shoveling snow from a walkway.
+(D) A winter storm has covered a city in snow.
+
+4. W-Br
+(A) Some workers are carrying a ladder.
+(B) Some workers are picking up scraps of wood.
+(C) One of the workers is standing on a ladder.
+(D) One of the workers is holding up a sign.
+
+5. M-Cn
+(A) Some employees have gathered in a conference room.
+(B) Some of the employees are looking at a photocopier.
+(C) One of the women is speaking on the phone.
+(D) One of the men is plugging a cord into a laptop.
+
+6. W-Am
+(A) Tree branches are hanging over a row of vehicles.
+(B) A vehicle is parked beneath a garage’s protective roof.
+(C) Bags of leaves are lying by the side of a road.
+(D) Lampposts have been installed in a neighborhood.
+
+======================================================================
+ETS 2027 - TEST9   [ETS_2027/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+1. W-Am
+(A) A man is standing next to a bench.
+(B) A man is facing a row of store windows.
+(C) A man is carrying a box.
+(D) A man is taking off a pair of sunglasses.
+
+2. M-Cn
+(A) A worker is cleaning a dining area.
+(B) A worker is placing a bottle on a tray.
+(C) A worker is sweeping the floor.
+(D) A worker is wiping off a countertop.
+
+3. W-Br
+(A) Some vehicles are parked near a metal fence.
+(B) Some trees are shading a walkway.
+(C) A vehicle is passing through a gate.
+(D) A tree branch has fallen on a walkway.
+
+4. W-Am
+(A) One of the women is holding an umbrella.
+(B) One of the women is pulling a suitcase.
+(C) The man is throwing trash into a bin.
+(D) The man is drinking from a cup.
+
+5. M-Cn
+(A) She’s putting some merchandise into a basket.
+(B) She’s reaching for some merchandise in a refrigerator.
+(C) She’s stacking some packages on a shelf.
+(D) She’s opening her handbag to pay for some groceries.
+
+6. M-Au
+(A) A presentation is being given.
+(B) They’re connecting a laptop.
+(C) A binder has been placed on a desk.
+(D) They’re working in a garden.
+
+======================================================================
+ETS 2027 - TEST10   [ETS_2027/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+1. W-Br
+(A) He’s putting on a backpack.
+(B) He’s repairing a walkway.
+(C) He’s gathering leaves into a pile.
+(D) He’s drinking from a bottle.
+
+2. W-Am
+(A) The woman is stepping into an elevator.
+(B) The woman is painting a wall.
+(C) The woman is observing some artwork.
+(D) The woman is taking a photo of a painting.
+
+3. M-Au
+(A) She’s tying her shoelaces.
+(B) She’s looking at a computer monitor.
+(C) She’s reading a book in front of a store display.
+(D) She’s paying for an item in a bookstore.
+
+4. W-Br
+(A) Some people are seated in a dining area.
+(B) Some people are having beverages at a café counter.
+(C) One of the people is buying a book.
+(D) One of the people is taking a sip from a cup.
+
+5. W-Am
+(A) Some people are waiting in line at a restaurant.
+(B) Some dining tables are arranged in a row.
+(C) Some people are meeting in a conference room.
+(D) Some drinks have been spilled on the floor.
+
+6. M-Cn
+(A) Some cars are stopped at a traffic light.
+(B) Some clouds are scattered in the sky.
+(C) Some vehicles are passing by a parking area.
+(D) Some construction equipment has been set on the grass.
+
+======================================================================
+Analyst TOEIC - SAMPLE TEST   [Analyst_TOEIC/SAMPLE_TEST/SCRIPT_SAMPLE_TEST.txt]
+======================================================================
+Choose the best answer to each question.
+
+1. (A) The man is sleeping at his desk.
+(B) The man is typing at his desk.
+(C) The man is attending a meeting.
+(D) The man is drinking tea.
+
+2. (A) There are TVs stacked up on the shelves.
+(B) There is a microwave oven tacked up on the wall.
+(C) There are microwave ovens on the shelves.
+(D) There are many books on the shelves.
+
+3. (A) The man is standing in front of some picture frames.
+(B) The man is selling fans.
+(C) The man is standing beside a bus stop.
+(D) The man is satisfied with a fan.
+
+4. (A) The woman is buying vegetables.
+(B) The man is going grocery shopping.
+(C) The woman is selling vegetables.
+(D) The woman is buying shoes.
+
+5. (A) The woman is carrying a suitcase.
+(B) The woman is folding her umbrella.
+(C) An umbrella is being held by the woman.
+(D) The man is sleeping.
+
+6. (A) The woman is getting in a taxi.
+(B) The woman is talking to the driver.
+(C) The woman is being called.
+(D) The woman’s arm is held up.
+
+7. (A) The woman is sitting beside a computer.
+(B) The woman is sitting at a computer.
+(C) The woman is sitting next to a computer.
+(D) The woman is sitting at the back of a computer.
+
+8. (A) The three men are happy.
+(B) The three men are asleep.
+(C) The three men look disappointed.
+(D) The three men are angry.
+
+9. (A) The man has dropped his jacket.
+(B) The man is holding a briefcase.
+(C) The man is sitting outside.
+(D) There is a cat on the man’s lap.
+
+10. (A) The people are listening to the woman.
+(B) The woman is reading a letter.
+(C) The people are standing in a meeting room.
+(D) The woman is attending a concert.
+
+======================================================================
+Analyst TOEIC - TEST1   [Analyst_TOEIC/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+In this part of the test, you will hear four statements about each picture in your textbook. After listening to all four
+statements, you must select the one statement that best describes what you see in the picture. Then find the number of
+that question on your answer sheet and mark your answer. The statements will be spoken only one time, and are not
+printed in your test book.
+Example: Statement (B), “The woman is typing on a computer,” best describes the picture.
+
+[Page 222 of the book is missing from the scan, so the transcript of questions 1-10 is not available.
+Only the correct answers below are known, from the Answer Key.]
+
+1. (D) The man is looking at papers.
+2. (B) The office workers are looking at a whiteboard.
+3. (C) The chef is working.
+4. (A) There is no one in the store.
+5. (C) The man is taking a phone call.
+6. (D) The bicycle is between a tree and the stairs.
+7. (B) The desk is a little untidy.
+8. (B) The man is walking down the escalator.
+9. (C) The ladder is leaning against the wall.
+10. (B) A house is being built.
+
+======================================================================
+Analyst TOEIC - TEST2   [Analyst_TOEIC/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+In this part of the test, you will hear four statements about each picture in your textbook. After listening to all four
+statements, you must select the one statement that best describes what you see in the picture. Then find the number of
+that question on your answer sheet and mark your answer. The statements will be spoken only one time, and are not
+printed in your test book.
+Example: Statement (B), “The woman is typing on a computer,” best describes the picture.
+
+1. (A) The woman is learning about the pillar.
+(B) The woman is leaning on the pillar.
+(C) The woman is sitting against the pillar.
+(D) The woman is leaning on the sign.
+
+2. (A) The filing cabinet is empty.
+(B) The filing cabinet is open.
+(C) There is nothing in the drawer.
+(D) The filing cabinet is closed.
+
+3. (A) The woman is walking to her office.
+(B) The woman is on her lunch break.
+(C) The woman is carrying heavy boxes.
+(D) The woman is working in her office.
+
+4. (A) The restaurant is very popular.
+(B) The restaurant is close to the bar.
+(C) The restaurant is closed.
+(D) The restaurant has many customers.
+
+5. (A) The man and woman are talking.
+(B) The man is taking a picture.
+(C) The woman is taking a picture.
+(D) The man is taking the woman’s wallet.
+
+6. (A) The man and woman are being served by the waitress.
+(B) The waitress is being ordered by the woman.
+(C) The man and woman are taking a vacation.
+(D) The waitress is drinking tea.
+
+7. (A) People are sitting opposite the shopping mall.
+(B) The man is beside the shopping mall.
+(C) There are cars parked in front of the shopping mall.
+(D) There is a line of people across from the shopping mall.
+
+8. (A) The people are pointing at the form.
+(B) The man is filing some documents.
+(C) The woman is filling out a form.
+(D) The man has filled out the forms.
+
+9. (A) The man is standing in a supermarket.
+(B) The man is waiting for a bus.
+(C) The man is standing in a hardware store.
+(D) The man is serving customers.
+
+10. (A) There is a large vase on the reception desk.
+(B) There is a large vase on the table in the lobby.
+(C) The vase is next to the man.
+(D) A woman is arranging flowers.
+
+======================================================================
+Big Step TOEIC 1 - ACTUAL TEST   [Big_Step_TOEIC_1/ACTUAL_TEST/SCRIPT_ACTUAL_TEST.txt]
+======================================================================
+Directions: For each question in this part, you will hear four statements about a picture in your test book. When you
+hear the statements, you must select the one statement that best describes what you see in the picture. Then, find the
+number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book
+and will be spoken only one time.
+
+Look at the example item below.
+Now listen to the four statements.
+Statement (C), “They’re standing near the table,” is the best description of the picture, so you should select answer
+(C) and mark it on your answer sheet.
+
+1.
+(A) People are strolling through the forest.
+(B) The trees are being cut down.
+(C) The woman is pushing a stroller.
+(D) There is a bag hanging from the handle.
+
+2.
+(A) All the people are in uniforms.
+(B) Some men are putting on the hats.
+(C) All the seats are occupied.
+(D) Many people are walking up and down the stairs.
+
+3.
+(A) The umbrellas are folded.
+(B) Some people are relaxing outdoors.
+(C) The tables are being taken outside.
+(D) The boy is enjoying surfing.
+
+4.
+(A) Pedestrians are walking across the street.
+(B) People have stopped at the traffic light.
+(C) One of the women is holding her jacket on her arm.
+(D) People are waiting for the bus to come.
+
+5.
+(A) All the drums have labels on them.
+(B) Some drums are laid on their sides.
+(C) The drums are surrounded by wire fences.
+(D) Some drums are placed on the others’ tops.
+
+6.
+(A) People are sitting in a semi-circle.
+(B) Some of the people are shaking hands.
+(C) One of the people is leaning on the railing.
+(D) All the people are sitting with their legs crossed.
+
+7.
+(A) Food is being served.
+(B) They have just finished their meals.
+(C) All the chairs are being used.
+(D) There is a table cloth on each table.
+
+8.
+(A) People are rowing a boat.
+(B) The boat is being taken out of the water.
+(C) There is a potted plant by the boat.
+(D) The floor is being tiled.
+
+9.
+(A) The man is trying on the clothes.
+(B) The children are carrying their knapsacks.
+(C) The man is sitting on the box.
+(D) The man is examining the item.
+
+10.
+(A) The sky is very clear.
+(B) People are sitting on the deck of a boat.
+(C) The yachts are docked at the harbor.
+(D) The water is very rough.
+
+======================================================================
+Big Step TOEIC 2 - PART1 REVIEW TEST   [Big_Step_TOEIC_2/PART1_REVIEW_TEST/SCRIPT_PART1_REVIEW_TEST.txt]
+======================================================================
+1.
+(A) He is looking at the dramatic scenery.
+(B) The lake is covered with ice.
+(C) He is fishing in a lake.
+(D) He is walking toward the water.
+
+2.
+(A) He is swinging his bat.
+(B) He is playing tennis.
+(C) He is looking through a mirror.
+(D) He is mopping the floor.
+
+3.
+(A) The audiences are applauding the performance.
+(B) They are playing a musical instrument.
+(C) They are speaking to the audience.
+(D) They are performing in the event.
+
+4.
+(A) The boat is being loaded with cargo.
+(B) The boats are ready to leave.
+(C) The boats are sailing in the ocean.
+(D) People are putting down the sails.
+
+5.
+(A) Some of the seats are unoccupied.
+(B) Most of the chairs have been stacked up.
+(C) The people are looking for some books.
+(D) The professor is making a speech.
+
+6.
+(A) The people are waiting in line to buy some fish.
+(B) The man is weighing the fish.
+(C) The man is trying to catch some fish.
+(D) The people are having a friendly conversation.
+
+7.
+(A) The park is covered with snow.
+(B) The umbrellas are for sale.
+(C) There are plenty of picnic tables available.
+(D) All of the parasols are opened.
+
+8.
+(A) The cars are rushing out from the parking lot.
+(B) The parking lot is packed with sports cars.
+(C) There are a few spaces left for cars to park.
+(D) All of the cars look the same.
+
+9.
+(A) The couple are sitting on a chair.
+(B) The couple are looking toward each other.
+(C) The couple are wearing running shoes.
+(D) The stairs are too steep to climb on.
+
+10.
+(A) Everyone is sitting on a bench.
+(B) They are sitting in a circle.
+(C) Everyone in the room has a book in their hand.
+(D) The man on the right is looking into his watch.
+ANSWER KEY
+
+  1 (C)    2 (B)    3 (D)    4 (C)    5 (A)
+  6 (B)    7 (C)    8 (C)    9 (C)   10 (C)
+
+======================================================================
+Big Step TOEIC 3 - TEST1   [Big_Step_TOEIC_3/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1.
+(A) He is working on a machine.
+(B) He is cutting the paper in pieces.
+(C) He is filing the documents.
+(D) He is writing something on the paper.
+
+2.
+(A) The woman is looking through the microscope.
+(B) The woman is putting on the protective glasses.
+(C) The woman is using laboratory equipment.
+(D) The woman is pouring liquid into a glass.
+
+3.
+(A) People are leaving the stadium.
+(B) The sports game has begun.
+(C) Some people are facing a field.
+(D) The stadium is completely empty.
+
+4.
+(A) The office tables are being wiped off.
+(B) No man is working in the office.
+(C) The pipes have been hung from the ceiling.
+(D) The computers are being raised onto the tables.
+
+5.
+(A) The customers are dressed up.
+(B) The customers are standing in front of the counter.
+(C) One of the clerks is placing an item into the display case.
+(D) One of the clerks is handing something to the customers.
+
+6.
+(A) They are paving the road.
+(B) They are walking across the street.
+(C) They are stuck in the middle of traffic.
+(D) They are moving along the road.
+
+7.
+(A) There are some chairs around the round table.
+(B) There are glasses and plates on the table.
+(C) Some diners are ordering in a restaurant.
+(D) The glasses are being filled.
+
+8.
+(A) The construction site is open.
+(B) The construction vehicles are digging in the ground.
+(C) The man is stopping traffic.
+(D) The man is stacking up some construction materials.
+
+9.
+(A) People are sweeping the path.
+(B) The ground is covered with leaves.
+(C) The leaves are being raked.
+(D) The trees are being cut down.
+
+10.
+(A) The aircraft is landing onto the ground.
+(B) The passengers are exiting the plane.
+(C) The sky is clear.
+(D) The plane is parked at the airport.
+
+======================================================================
+Big Step TOEIC 3 - TEST2   [Big_Step_TOEIC_3/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1.
+(A) He is walking down the corridor.
+(B) He is entering the room.
+(C) He is wiping the hallway with a mop.
+(D) He is sitting on the floor.
+
+2.
+(A) They are watching the race.
+(B) They are parking their bikes.
+(C) They are riding bikes over rocks.
+(D) They are getting on bicycles.
+
+3.
+(A) The man is typing a document.
+(B) The cup is sitting on the table.
+(C) The woman is facing the man.
+(D) The plant is being watered.
+
+4.
+(A) Two men are walking past a bench.
+(B) People are moving the chairs near the trees.
+(C) One man is leaning on the other.
+(D) Some people are resting outdoors.
+
+5.
+(A) The ATM is out of order.
+(B) The machine is against a wall.
+(C) People are withdrawing money from the machine.
+(D) The machine is being inspected.
+
+6.
+(A) People are packing their bags.
+(B) People are boarding the bus.
+(C) The windows are open widely.
+(D) The tires are being replaced.
+
+7.
+(A) The people are getting into boats.
+(B) The boats are floating on the water.
+(C) The boats are docked near the trees.
+(D) The people are taking the boats out on the water.
+
+8.
+(A) The people are getting off the buses.
+(B) The buses are on a city street.
+(C) The people are waiting for the bus to come.
+(D) The buses are approaching the bus stop.
+
+9.
+(A) The dessert is being made.
+(B) The man is stirring something in the pot.
+(C) The meal is being served at the table.
+(D) The food is being spooned onto a plate.
+
+10.
+(A) The people are boarding the airplane.
+(B) The airplane is sitting indoors.
+(C) The airplane is on the runway.
+(D) The truck is moving toward the airplane.
+
+======================================================================
+Big Step TOEIC 3 - TEST3   [Big_Step_TOEIC_3/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1.
+(A) The man is looking down.
+(B) The man is calling from a pay phone.
+(C) The man is putting on a tie.
+(D) The man is smiling at another person.
+
+2.
+(A) She is peering through the microscope.
+(B) She is wearing the eyewear.
+(C) She is taking off her gloves.
+(D) She is labeling a sample.
+
+3.
+(A) They are sitting next to each other.
+(B) The documents are spread over the table.
+(C) They are looking out the window.
+(D) The floor is partially shaded.
+
+4.
+(A) They are greeting each other.
+(B) They are leaving the office.
+(C) Both men are rolling up their sleeves.
+(D) They are both holding something.
+
+5.
+(A) People are standing near the street.
+(B) The road has recently been paved.
+(C) People are walking across the street.
+(D) Cars are parked along the curb.
+
+6.
+(A) The ship is docked at the harbor.
+(B) The cargo is being loaded onto the ship.
+(C) The ship is taking goods overseas.
+(D) The water is very calm.
+
+7.
+(A) The woman is examining the menu.
+(B) The man is serving food.
+(C) They are holding forks.
+(D) They are finishing their meals.
+
+8.
+(A) He is laying pipes on the ground.
+(B) He is working with a hand tool.
+(C) He is checking his hard hat.
+(D) He is cutting the pipe into pieces.
+
+9.
+(A) They are watering plants.
+(B) The ground is covered with fallen leaves.
+(C) Some of them are wearing shorts.
+(D) The trees have thick leaves.
+
+10.
+(A) The tire has been replaced.
+(B) The car is damaged.
+(C) The car is being towed away.
+(D) The car has been raised for repair.
+
+======================================================================
+Big Step TOEIC 3 - TEST4   [Big_Step_TOEIC_3/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1.
+(A) The woman is making coffee.
+(B) The window is being closed.
+(C) The woman is looking outside.
+(D) The woman is drinking coffee.
+
+2.
+(A) They are raising the pipes.
+(B) They are tying down on the ground.
+(C) They are digging in the ground.
+(D) They are repairing a power cable.
+
+3.
+(A) He is putting on some protective clothes.
+(B) He is standing near equipment.
+(C) He is fixing some machinery.
+(D) He is turning the machine on.
+
+4.
+(A) They are sitting with their legs crossed.
+(B) They are putting the mats away.
+(C) They are standing in a circle.
+(D) They are waving their hands to one another.
+
+5.
+(A) The classroom is nearly empty.
+(B) The man is handing out some papers.
+(C) The board has been written on.
+(D) The man is facing a group of people.
+
+6.
+(A) The boxes are on a conveyor belt.
+(B) Workers are taping the boxes.
+(C) Workers are moving goods.
+(D) The boxes are stacked in the corner of the room.
+
+7.
+(A) The woman is having her picture taken.
+(B) The camera lens is being focused.
+(C) The woman is holding a camera.
+(D) The woman is adjusting the camera stand.
+
+8.
+(A) The presenter is entering the room.
+(B) Some booklets have been passed out to the people.
+(C) The chairs are being set up in a room.
+(D) Some people are sitting in chairs.
+
+9.
+(A) The car is in a garage.
+(B) The driver is getting in the car.
+(C) The car is on the road.
+(D) The driver is checking the engine.
+
+10.
+(A) The fruit is displayed for sale.
+(B) All the people are under the canopy.
+(C) The woman is preparing some food.
+(D) Some people are picking apples from the trees.
+
+======================================================================
+Big Step TOEIC 3 - TEST5   [Big_Step_TOEIC_3/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1.
+(A) The girls are reaching for notebooks.
+(B) The girls are looking at a laptop computer.
+(C) The girls are moving the monitor to the side.
+(D) The girls are getting up from the chairs.
+
+2.
+(A) The man is driving a machine.
+(B) The tractor is pulling back toward construction materials.
+(C) The tractor is moving equipment.
+(D) The man is using a hand tool to fix the machine.
+
+3.
+(A) The man is speaking to the children.
+(B) The man is holding both children in his arms.
+(C) Some people are walking outside.
+(D) Some people are climbing the mountain. Key
+
+4.
+(A) The man is stepping toward the copier.
+(B) The man is carrying a backpack.
+(C) The copier is unplugged.
+(D) The man is loading paper into the machine.
+
+5.
+(A) The woman is touching the computer screen.
+(B) They are standing side by side.
+(C) They are looking at the monitor.
+(D) The man is trying on some clothes.
+
+6.
+(A) The train is carrying containers.
+(B) The train is leaving the station.
+(C) The trees are being cut down.
+(D) Containers are being put on the train.
+
+7.
+(A) Some people are putting tables away.
+(B) One man is walking into the building.
+(C) All the chairs are occupied.
+(D) The tables and chairs are in a hallway.
+
+8.
+(A) The computer has been turned off.
+(B) The man is seated around a round table.
+(C) The computer is on the table.
+(D) The man is holding a cup of coffee.
+
+9.
+(A) They are looking in the same direction.
+(B) They are wearing working clothes.
+(C) They are resting at the edge of the sidewalk.
+(D) They are waiting for the light to change.
+
+10.
+(A) The people have left the building.
+(B) The lights are being installed.
+(C) The seats have been arranged in rows.
+(D) Some of the seats are occupied.
+
+======================================================================
+Developing TOEIC - PRACTICE TEST   [Developing_TOEIC/PRACTICE_TEST/SCRIPT_PRACTICE_TEST.txt]
+======================================================================
+Directions: In this part of the test, you will hear four statements about each picture in your textbook. After listening
+to all four statements, you must select the one statement that best describes what you see in the picture. Then, find
+the number of that question on your answer sheet and mark your answer. The statements will be spoken only one time and
+are not printed in your test book.
+Example: Now listen to the four statements.
+Statement (B), “The woman is typing on a computer,” best describes what you see in the picture. Therefore, you should
+choose answer (B).
+
+1.
+(A) They are playing soccer.
+(B) They are standing in a line.
+(C) They are waiting for a bus.
+(D) They are running in a field.
+
+2.
+(A) The man is drinking coffee from a cup.
+(B) The man is pouring a beverage.
+(C) The table is on top of the cups.
+(D) The coffee is on the table.
+
+3.
+(A) The forest is next to the house.
+(B) There is a gate beside the tall tree.
+(C) The man is walking in the forest.
+(D) There is a fence in front of some trees.
+
+4.
+(A) There is a girl on the railing.
+(B) She is stepping away from the cars.
+(C) She is walking up some steps.
+(D) The girl with the bag is running.
+
+5.
+(A) The youth is using a computer.
+(B) There is a cup on the table.
+(C) The youth is not alone at the table.
+(D) The boy is sleeping at the table.
+
+6.
+(A) They are about to walk between two vehicles.
+(B) They have parked their cars illegally.
+(C) The signs are being changed.
+(D) One of the cars is going to be towed away.
+
+7.
+(A) The women are browsing in a garden.
+(B) There are no flowers for sale.
+(C) The flowers are displayed on a cart.
+(D) The flowers are being offered at a discount.
+
+8.
+(A) The girl is slamming the door shut.
+(B) The girl is knocking on the wall.
+(C) The girl is knocking on the door.
+(D) The girl cannot open the door by herself.
+
+9.
+(A) The driver is locking up the bus.
+(B) There are a number of passengers on the bus.
+(C) The man has decided not to ride the bus.
+(D) The man is walking alongside the bus.
+
+10.
+(A) The car is being repaired.
+(B) He is repairing his motorcycle.
+(C) The car’s tires have a puncture.
+(D) The car has been in an accident.
+
+======================================================================
+New TOEIC 4n4 520 - ACTUAL TEST   [New_TOEIC_4n4_520/ACTUAL_TEST/SCRIPT_ACTUAL_TEST.txt]
+======================================================================
+Directions: For each question in this part, you will hear four statements about a picture in your test book. When you
+hear the statements, you must select the one statement that best describes what you see in the picture. Then find the
+number of the question on your answer sheet and mark your answer. The statements will not be printed in your test book
+and will be spoken only one time.
+
+Example
+Statement (B), “They’re talking in a group,” is the best description of the picture, so you should select answer (B) and
+mark it on your answer sheet.
+
+1.
+(A) They are getting into the vehicle.
+(B) They are walking along the path.
+(C) They are crossing the street.
+(D) They are passing through the park.
+
+2.
+(A) She is talking on her cellular phone.
+(B) She is checking her watch.
+(C) She is putting the papers in the drawer.
+(D) She is using the calculator.
+
+3.
+(A) People are watching a sports game.
+(B) People are gathered at the indoor stadium.
+(C) Most of the seats are empty.
+(D) One of the players is running to catch the ball.
+
+4.
+(A) Automobiles are crossing the railway line.
+(B) Some people are working on the railways.
+(C) There are many railway tracks on the ground.
+(D) A train is approaching the platform.
+
+5.
+(A) The woman is browsing in a bookstore.
+(B) The woman is reading a paper on a sofa.
+(C) The woman is opening up her bag.
+(D) The woman is sitting down at her desk.
+
+6.
+(A) A number of ships are docked at the port.
+(B) There are sailboats racing on the river.
+(C) The tugboat is pulling a barge in the ocean.
+(D) Some crew members are boarding the ship.
+
+7.
+(A) The path is crowded with people.
+(B) One man is taking an umbrella from his bag.
+(C) They are walking through a tunnel.
+(D) They are using their umbrellas.
+
+8.
+(A) Construction of the building is in progress.
+(B) Columns support the front of the building.
+(C) The building has very few windows.
+(D) There are some posters hanging on the building.
+
+9.
+(A) The restaurant is full of people.
+(B) The man is looking at the restaurant’s menu.
+(C) They are having a meal together.
+(D) A waiter is serving food to a customer.
+
+10.
+(A) The plane is connected with the boarding gate.
+(B) Containers are being loaded onto the plane.
+(C) The passengers are waiting to board the airplane.
+(D) The airplane is about to land at the airport.
+
+======================================================================
+Pass TOEIC Introductory - LISTENING TEST   [Pass_TOEIC_Introductory/LISTENING_TEST/SCRIPT_LISTENING_TEST.txt]
+======================================================================
+Directions: For each question, you will hear four statements about a photograph. Listen and select the one statement:
+(A), (B), (C), or (D), that best describes the picture. Then mark your answer on the Answer Sheet. You will hear the
+statements only once.
+
+EXAMPLE
+
+The best description of the picture is statement (B), “He’s drawing on the board.” You should mark answer choice (B) on
+your Answer Sheet.
+
+1.
+(A) Some bags are on the baggage carousel.
+(B) People are unpacking their bags.
+(C) The bags are being loaded into an airplane.
+(D) The bags are for sale in a store.
+
+2.
+(A) The man is entering the room.
+(B) The room is very messy.
+(C) The man is looking outside.
+(D) The bed is next to the door.
+
+3.
+(A) The hotel guest is checking his bag.
+(B) They’re standing in a store.
+(C) There’s a telephone on the counter.
+(D) The men are shaking hands.
+
+4.
+(A) The boots are on the floor.
+(B) The samples are in the way.
+(C) The shoes are displayed for sale.
+(D) Shelves are filled with clothes.
+
+5.
+(A) He’s rinsing the plates at the sink.
+(B) He’s exercising in the water.
+(C) He’s drying the dishes.
+(D) He’s waiting for more plates.
+
+6.
+(A) She’s helping a patient.
+(B) She’s getting into an elevator.
+(C) She’s holding a badge.
+(D) She’s walking through the doorway.
+
+======================================================================
+Pass TOEIC Introductory - PART1 REVIEW TEST   [Pass_TOEIC_Introductory/PART1_REVIEW_TEST/SCRIPT_PART1_REVIEW_TEST.txt]
+======================================================================
+Directions: For each question, you will hear four statements about a photograph. Listen and select the one statement:
+(A), (B), (C), or (D), that best describes the picture. Then mark your answer. You will hear the statements only once.
+
+1.
+(A) He’s filling the car with gas.
+(B) He’s loading the truck.
+(C) He’s putting something in the trunk.
+(D) He’s going to change the tire.
+
+2.
+(A) There’s some fruit on a plate.
+(B) The food is on the floor.
+(C) People are sitting on the sofa.
+(D) There’s a saucepan on the table.
+
+3.
+(A) The man is standing on a chair.
+(B) The man is fixing the lights.
+(C) The people are sitting outside.
+(D) The chairs are facing the poster.
+
+4.
+(A) She’s sitting on the counter.
+(B) She’s working at a computer.
+(C) She’s looking at the picture on the wall.
+(D) She’s talking on the phone.
+
+5.
+(A) They’re waiting for a bus to arrive.
+(B) They’re standing in the rain.
+(C) They’re getting on a bus.
+(D) They’re boarding a train.
+
+6.
+(A) The pillows are on the floor.
+(B) The woman is making the bed.
+(C) There’s a picture above the bed.
+(D) Someone’s sleeping in the bed.
+
+ANSWER KEY
+
+  1 (C)    2 (A)    3 (B)    4 (D)    5 (C)
+  6 (B)
+
+======================================================================
+Pass TOEIC Introductory - PRACTICE TEST 1   [Pass_TOEIC_Introductory/PRACTICE_TEST_1/SCRIPT_PRACTICE_TEST_1.txt]
+======================================================================
+Directions: For each question, you will hear four statements about a photograph. Listen and select the one statement:
+(A), (B), (C), or (D), that best describes the picture. Then mark your answer on the Answer Sheet. You will hear the
+statements only once.
+
+EXAMPLE
+
+The best description of the picture is statement (B), “He’s drawing on the board.” You should mark answer choice (B) on
+your Answer Sheet.
+
+1.
+(A) They’re entering a building.
+(B) They’re walking on the grass.
+(C) They’re sitting in a circle.
+(D) They’re relaxing on the beach.
+
+2.
+(A) The vehicles are parked under cover.
+(B) The man is standing next to the truck.
+(C) The truck is driving down the road.
+(D) The construction worker is lying on the ground.
+
+3.
+(A) The shopping mall is crowded with people.
+(B) The sign shows travelers where to go.
+(C) The passengers are waiting at the gate.
+(D) The flight is about to take off.
+
+4.
+(A) The man is reading a newspaper.
+(B) The people are asking for directions.
+(C) The woman is wearing sunglasses.
+(D) The tourists are taking a cruise.
+
+5.
+(A) They’re sitting on some benches.
+(B) They’re showing people to their seats.
+(C) They’re giving a presentation.
+(D) They’re arranging the chairs.
+
+6.
+(A) He’s digging with a shovel.
+(B) He’s getting into a hole.
+(C) He’s trying on some gloves.
+(D) He’s walking in the sunshine.
+
+======================================================================
+Pass TOEIC Introductory - PRACTICE TEST 2   [Pass_TOEIC_Introductory/PRACTICE_TEST_2/SCRIPT_PRACTICE_TEST_2.txt]
+======================================================================
+Directions: For each question, you will hear four statements about a photograph. Listen and select the one statement:
+(A), (B), (C), or (D), that best describes the picture. Then mark your answer on the Answer Sheet. You will hear the
+statements only once.
+
+EXAMPLE
+
+The best description of the picture is statement (B), “He’s drawing on the board.” You should mark answer choice (B) on
+your Answer Sheet.
+
+1.
+(A) He’s adjusting his tie.
+(B) He’s clearing dishes from a table.
+(C) He’s checking the time.
+(D) He’s taking salad from a bowl.
+
+2.
+(A) The cashier is serving a customer.
+(B) The women are buying some coats.
+(C) The shoppers are leaving the store.
+(D) The workers are cleaning the counter.
+
+3.
+(A) She’s watching the news.
+(B) She’s watering a plant.
+(C) She’s reading a newspaper.
+(D) She’s opening a book.
+
+4.
+(A) The chairs are stacked in a corner.
+(B) The exam is almost finished.
+(C) The desks are arranged in rows.
+(D) The class is about to start.
+
+5.
+(A) They’re writing on the board.
+(B) They’re standing side by side.
+(C) They’re getting clubs from the carts.
+(D) They’re playing a round of golf.
+
+6.
+(A) Some people are climbing trees in the park.
+(B) The man is carrying a ladder over his shoulder.
+(C) The ladder is resting against a tall tree.
+(D) The construction workers are taking a break.
+
+======================================================================
+Rainbow TOEIC - TEST1   [Rainbow_TOEIC/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1.
+(A) They’re parking the car.
+(B) They’re paying their taxes.
+(C) They’re changing a tire.
+(D) They’re getting into the car.
+
+2.
+(A) The stadium is closed for repairs.
+(B) The stadium is full of fans.
+(C) The fans are lined up outside the stadium.
+(D) The people are leaving the stadium.
+
+3.
+(A) There are two dishes in the sink.
+(B) There is a fork on the plate.
+(C) There are menus on the table.
+(D) There is food on the plates.
+
+4.
+(A) The woman is watching television.
+(B) The woman is pointing at the monitor.
+(C) The woman is putting information in the computer.
+(D) The woman is arriving at the gate.
+
+5.
+(A) People are walking down the steps.
+(B) People are working downtown.
+(C) People are sitting on the stairs.
+(D) People are going down the escalator.
+
+6.
+(A) He’s climbing a tree.
+(B) He’s wearing short pants.
+(C) He’s painting a picture.
+(D) He’s brushing his hair.
+
+7.
+(A) The men are fishing.
+(B) The man is rowing the boat.
+(C) The water is very calm.
+(D) The people are in the sailboat.
+
+8.
+(A) She’s reading a book on the bench.
+(B) She’s reaching for a book.
+(C) She’s looking for a seat.
+(D) She’s drinking from a cup.
+
+9.
+(A) People are going into an amusement park.
+(B) People are working on a building.
+(C) People are riding a roller coaster.
+(D) People are roller skating.
+
+10.
+(A) They are brushing their teeth.
+(B) The man is shaving.
+(C) They are washing their hands.
+(D) The man is adjusting his tie.
+
+======================================================================
+Rainbow TOEIC - TEST2   [Rainbow_TOEIC/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1.
+(A) The bird is stretching its wings.
+(B) The ball is in the pool.
+(C) The bird is standing in a tree.
+(D) The board is floating on the water.
+
+2.
+(A) They’re working on the building.
+(B) She is carrying a baby.
+(C) The man is holding the door for the woman.
+(D) The woman is placing her luggage in the car.
+
+3.
+(A) The man is bending down.
+(B) The man is putting on a tie.
+(C) The man is holding a tire.
+(D) The man is washing a car.
+
+4.
+(A) The man is planting a tree.
+(B) The man is filling the glasses with water.
+(C) The man is picking flowers from the garden.
+(D) The man is watering the plants.
+
+5.
+(A) The men are wearing hats.
+(B) The men are fixing a table.
+(C) One man is standing up.
+(D) One of the chairs is unoccupied.
+
+6.
+(A) She’s holding an umbrella.
+(B) She’s walking down the stairs.
+(C) She’s wearing a raincoat.
+(D) She’s running on a track.
+
+7.
+(A) The man is picking a peach.
+(B) The man is gesturing.
+(C) The man is wearing a dark shirt.
+(D) The man is speaking into the microphone.
+
+8.
+(A) The police officer is leaning against a car.
+(B) The man is wearing a vest.
+(C) The man is putting on his hat.
+(D) His hands are in his pocket.
+
+9.
+(A) The building is under construction.
+(B) The man is using a shovel to pick up the dirt.
+(C) The man is driving a tractor.
+(D) The man is working on the truck.
+
+10.
+(A) He’s playing in a band.
+(B) He’s adjusting the sound.
+(C) He’s pressing the elevator button.
+(D) He’s reading a newspaper.
+
+======================================================================
+Rainbow TOEIC - TEST3   [Rainbow_TOEIC/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1.
+(A) She’s carrying the items in a cart.
+(B) She’s putting the bags into the car.
+(C) She’s holding a bag of groceries.
+(D) She’s pushing the cart with her foot.
+
+2.
+(A) He’s sweeping the sidewalk.
+(B) He’s filling the gas tank.
+(C) He’s parking the vehicle.
+(D) He’s squatting next to the vehicle.
+
+3.
+(A) She is parking her car.
+(B) They are sitting in a park.
+(C) She’s lifting a wrench.
+(D) The woman is purchasing a book.
+
+4.
+(A) There are handrails on the stairs.
+(B) People are rushing toward the train.
+(C) People are walking up the stairs.
+(D) People are running on the track.
+
+5.
+(A) They’re boarding a train.
+(B) They’re waiting for the train.
+(C) It has started to rain.
+(D) They’re exiting the plane.
+
+6.
+(A) She’s feeding the horse.
+(B) She’s riding the horse.
+(C) She’s getting off the horse.
+(D) She’s walking through the woods.
+
+7.
+(A) They’re playing a board game.
+(B) They’re moving the desk.
+(C) They’re cutting wood with an axe.
+(D) They’re putting the board into the machine.
+
+8.
+(A) The equipment is being used.
+(B) Mirrors are on the wall.
+(C) An exercise class is in session.
+(D) They are riding the bikes.
+
+9.
+(A) He is wearing a hat.
+(B) He is wiping the window.
+(C) He is waiting at the counter.
+(D) He is closing the door.
+
+10.
+(A) They’re talking on the telephone.
+(B) They’re outside the restaurant.
+(C) They’re having a conversation.
+(D) They’re serving the food.
+
+======================================================================
+Rainbow TOEIC - TEST4   [Rainbow_TOEIC/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1.
+(A) He’s crossing his arms.
+(B) He’s trimming the bushes.
+(C) He’s writing something down.
+(D) He’s sitting by a tree.
+
+2.
+(A) The people are arranging the chairs.
+(B) The trees have lost their leaves.
+(C) The seats have been set up.
+(D) The road winds in the woods.
+
+3.
+(A) The people are packing their musical instruments.
+(B) The people are bowing on the stage.
+(C) One man is directing the orchestra.
+(D) The audience is enjoying the race.
+
+4.
+(A) The traffic lights are hanging on the line.
+(B) The road is under construction.
+(C) The vehicles are parked on the side of the road.
+(D) The gas stations are closed for business.
+
+5.
+(A) She’s brushing her hair.
+(B) She’s putting on makeup.
+(C) She’s using a keyboard.
+(D) She’s holding a mirror.
+
+6.
+(A) The man is serving food to the patrons.
+(B) The man is making sandwiches.
+(C) The man is taking the apron off.
+(D) Some boxes are stacked next to the man.
+
+7.
+(A) One woman is taking an order.
+(B) The people are getting some newspapers.
+(C) Some people are waiting to enter the restaurant.
+(D) The men are putting their hands into their pockets.
+
+8.
+(A) The water is turned on.
+(B) The sink is filled with water.
+(C) He is plugging the sink.
+(D) The glass is being filled.
+
+9.
+(A) The items are on sale.
+(B) The woman is looking at the merchandise.
+(C) The woman is buying an item.
+(D) The woman is wearing pants.
+
+10.
+(A) Some people are waving their hands.
+(B) The people look alike.
+(C) The people are standing on the stage.
+(D) Some of the people are getting on the airplane.
+
+======================================================================
+Rainbow TOEIC - TEST5   [Rainbow_TOEIC/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1.
+(A) He’s wearing glasses.
+(B) He’s clapping his hands.
+(C) He’s wearing a hood.
+(D) He’s putting on a coat.
+
+2.
+(A) There are two lanes on the road.
+(B) A road is being paved.
+(C) A road is going over the highway.
+(D) There are traffic signs under the road.
+
+3.
+(A) He’s reviewing the calendar.
+(B) He’s working at the computer.
+(C) He’s hanging up the telephone.
+(D) A plant is behind the man.
+
+4.
+(A) They’re holding cups.
+(B) They’re standing in a circle.
+(C) They’re getting glasses from the cupboard.
+(D) The man in the middle is opening a bottle.
+
+5.
+(A) The logs of the trees are being moved.
+(B) A variety of plants are on display.
+(C) There are benches next to the trees.
+(D) A path runs between the trees.
+
+6.
+(A) The boxes are stacked on top of each other.
+(B) He is sitting on a box.
+(C) They are packing the boxes.
+(D) The boxes have been opened.
+
+7.
+(A) She’s listening to music.
+(B) She’s looking at a screen.
+(C) She’s adjusting a headset.
+(D) She’s fixing the keyboard.
+
+8.
+(A) The men are shopping for groceries.
+(B) The men are buying some items.
+(C) The men are shaking hands.
+(D) There are some bags on the floor.
+
+9.
+(A) All of the beach chairs are taken.
+(B) People are relaxing on the beach.
+(C) There is a lamp on each table.
+(D) The bushes are planted in a row.
+
+10.
+(A) She’s reaching for a book.
+(B) She’s clapping her hands.
+(C) She’s reading a book.
+(D) Some books are open.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST1   [Tomato_TOEIC_Compact_Part_1_2/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1.
+(A) She is riding a moving walk.
+(B) She is pulling her luggage along.
+(C) She is packing her bags for a trip.
+(D) She is lining up at the check-in desk.
+
+2.
+(A) They’re enjoying the view.
+(B) They’re reviewing some documents.
+(C) They’re having a discussion.
+(D) They’re sitting in a circle.
+
+3.
+(A) He’s buying a newspaper.
+(B) He’s sending a text message.
+(C) He’s holding a publication.
+(D) He’s adjusting his tie.
+
+4.
+(A) The loaves are being taken out of the oven.
+(B) The loaves have been arranged on the shelves.
+(C) The loaves are being prepared by the baker.
+(D) The loaves have been displayed on the table.
+
+5.
+(A) The lighthouse is under construction.
+(B) The beach house is being torn down.
+(C) One structure is taller than the others.
+(D) There is a path through the field.
+
+6.
+(A) He’s making notes in his planner.
+(B) He’s typing on the keyboard.
+(C) He’s facing the monitor.
+(D) He’s turning the computer on.
+
+7.
+(A) All of the flowers are blooming.
+(B) There are trees along the path.
+(C) It’s snowing in the forest.
+(D) There are piles of logs on the road.
+
+8.
+(A) He’s entering a library.
+(B) She’s fixing a bookcase.
+(C) He’s indicating something on a page.
+(D) She’s turning the pages.
+
+9.
+(A) The lamps are being installed.
+(B) The windows have been left open.
+(C) The kitchen table is being set.
+(D) The chairs are placed around the table.
+
+10.
+(A) The people are meeting with a travel agent.
+(B) The people are boarding an airplane.
+(C) The people are waiting in a terminal.
+(D) The people are booking their flights.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST2   [Tomato_TOEIC_Compact_Part_1_2/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1.
+(A) She’s staring at the monitor.
+(B) She’s opening the file folder.
+(C) She’s holding the receiver.
+(D) She’s turning on the computer.
+
+2.
+(A) The food is being prepared in the kitchen.
+(B) There are chopped vegetables in a bowl.
+(C) There is a stack of eggs in the basket.
+(D) The pitcher on the table is empty.
+
+3.
+(A) They’re copying some documents.
+(B) They’re drawing a map.
+(C) They’re reviewing a menu.
+(D) They’re listening to the presenter.
+
+4.
+(A) A woman is opening the windows.
+(B) A woman is painting the shutters.
+(C) A woman is cleaning the house.
+(D) A woman is adjusting the painting.
+
+5.
+(A) They’re picking some leaves.
+(B) They’re emptying their shopping bags.
+(C) They’re buying some products.
+(D) They’re standing next to some plants.
+
+6.
+(A) He’s clearing snow from the path.
+(B) He’s feeding his pet dog.
+(C) He’s wearing warm clothes.
+(D) He’s checking the weather forecast.
+
+7.
+(A) The flowers are being watered.
+(B) The tables are set up on the terrace.
+(C) The people are folding umbrellas.
+(D) The gardener is trimming the bushes.
+
+8.
+(A) A man is holding up some clothing.
+(B) They are putting their shoes on.
+(C) A man is designing some footwear.
+(D) They are browsing around a stand.
+
+9.
+(A) A man is sailing a yacht.
+(B) A man is rowing a boat.
+(C) A man is putting up the sail.
+(D) A man is tying up the ropes.
+
+10.
+(A) The warehouse has been burned out.
+(B) The warehouse is undergoing repairs.
+(C) The warehouse is being stocked.
+(D) The warehouse stores supplies.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST3   [Tomato_TOEIC_Compact_Part_1_2/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1.
+(A) They’re copying some papers.
+(B) They’re discussing a document.
+(C) They’re writing a book.
+(D) They’re looking for a folder.
+
+2.
+(A) He’s eating lunch outside.
+(B) He’s working at his desk.
+(C) He’s making a phone call.
+(D) He’s sitting on the grass.
+
+3.
+(A) She’s washing her clothes.
+(B) She’s doing the dishes.
+(C) She’s cleaning her bedroom.
+(D) She’s preparing dinner.
+
+4.
+(A) A woman is giving out presents.
+(B) A woman is leading a workshop.
+(C) A woman is distributing handouts.
+(D) A woman is registering for a seminar.
+
+5.
+(A) The waves are crashing against the rocks.
+(B) The park is surrounded by water.
+(C) There’s a fountain in the water.
+(D) The lake is being used for recreation.
+
+6.
+(A) The woman is making an appointment.
+(B) The woman is being examined.
+(C) The doctor is looking at the chart.
+(D) The doctor is being paged.
+
+7.
+(A) There is a ferry on the canal.
+(B) People are diving into the water.
+(C) Most of the houses are being restored.
+(D) There are houses on both sides of the river.
+
+8.
+(A) He’s wearing a business suit.
+(B) He’s getting on the train.
+(C) He’s unloading the bags.
+(D) He’s buying a train ticket.
+
+9.
+(A) They’re putting on a performance.
+(B) They’re singing in a choir.
+(C) They’re unpacking their instruments.
+(D) They’re going to a concert.
+
+10.
+(A) The waiter is carrying plates of food.
+(B) The cafeteria has been closed down.
+(C) The food is displayed in glass cabinets.
+(D) The cafe is inside a shopping mall.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST4   [Tomato_TOEIC_Compact_Part_1_2/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1.
+(A) They’re dancing together.
+(B) They’re sharing a drink.
+(C) They’re exchanging gifts.
+(D) They’re shaking hands.
+
+2.
+(A) The people are having a picnic.
+(B) The people are dining at a restaurant.
+(C) The people are clearing away the plates.
+(D) The people are about to order their lunch.
+
+3.
+(A) The fish have been spread out on the dock.
+(B) There is a small village beyond the water.
+(C) All the boats have been turned upside down.
+(D) The lake is full of small fishing boats.
+
+4.
+(A) The shoppers are waiting to pay for their goods.
+(B) Baskets have been stacked next to the merchandise.
+(C) Boxes of candy are being organized by a clerk.
+(D) People are pushing shopping carts through the aisles.
+
+5.
+(A) The man is boarding the airplane.
+(B) The man is opening his briefcase.
+(C) The man is collecting his luggage.
+(D) The man is waiting at the check-in counter.
+
+6.
+(A) The road is undergoing maintenance.
+(B) Construction supplies are being delivered.
+(C) The railroad tracks run across the street.
+(D) A power line has fallen down.
+
+7.
+(A) People are enjoying a musical performance.
+(B) Many people are dancing in the square.
+(C) Musical instruments have been put on display.
+(D) A parade is marching down the street.
+
+8.
+(A) The road is closed to all vehicles.
+(B) The traffic has stopped at an intersection.
+(C) Snow is being removed from the road.
+(D) Most of the cars have their headlights on.
+
+9.
+(A) They are applauding the speaker.
+(B) They are moving the office equipment.
+(C) They are seated around the table.
+(D) They are making copies of a document.
+
+10.
+(A) She’s relaxing on a couch.
+(B) She’s picking up the newspaper.
+(C) She’s resting her head in her hands.
+(D) She’s cleaning off the furniture.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST5   [Tomato_TOEIC_Compact_Part_1_2/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1.
+(A) She’s coming down the stairs.
+(B) She’s riding the escalator.
+(C) She’s taking the elevator.
+(D) She’s going up the ladder.
+
+2.
+(A) They’re doing the dishes.
+(B) They’re moving the furniture.
+(C) They’re unpacking some boxes.
+(D) They’re installing some equipment.
+
+3.
+(A) A man is registering for a conference.
+(B) A man is signing some books.
+(C) A man is browsing around the library.
+(D) A man is reading a pamphlet.
+
+4.
+(A) There is a tree behind the bench.
+(B) The sidewalk is being repaved.
+(C) The hedge is being trimmed.
+(D) The bench is positioned next to a house.
+
+5.
+(A) People are buying train tickets.
+(B) People are using public transportation.
+(C) People are waiting at a bus terminal.
+(D) People are looking at a subway map.
+
+6.
+(A) The café is closed for business.
+(B) Some of the trees are losing their leaves.
+(C) All of the parasols are being put away.
+(D) The tables are arranged around the courtyard.
+
+7.
+(A) The woman has checked out of the hotel.
+(B) The woman is ordering room service.
+(C) The woman has left her bag on the ground.
+(D) The woman is weighing her luggage.
+
+8.
+(A) The waste containers are labeled.
+(B) The garbage is being collected.
+(C) The trash cans are being emptied.
+(D) The litter is lying on the floor.
+
+9.
+(A) The tables have been stacked up.
+(B) The leftovers have been cleared away.
+(C) The restaurant is full of customers.
+(D) The dining hall has been set up.
+
+10.
+(A) They’re working in the mall.
+(B) They’re holding hands.
+(C) They’re putting on their backpacks.
+(D) They’re hiking through the woods.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST6   [Tomato_TOEIC_Compact_Part_1_2/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+1.
+(A) He’s changing the tires.
+(B) He’s washing the vehicle.
+(C) He’s checking the engine.
+(D) He’s pushing the car.
+
+2.
+(A) The taxis are stuck in traffic.
+(B) The taxis are lined up in a row.
+(C) The taxis have stopped at an intersection.
+(D) The taxis are being serviced.
+
+3.
+(A) The workers are installing the computer.
+(B) One woman is drinking from a glass.
+(C) The workers are attending a presentation.
+(D) One woman is pointing at the screen.
+
+4.
+(A) They’re looking at a photograph.
+(B) They’re walking along the path.
+(C) They’re having their picture taken.
+(D) They’re buying a camera.
+
+5.
+(A) The yachts are facing in the same direction.
+(B) There are several boats in the harbor.
+(C) There are many ships tied up together.
+(D) The wharf is being constructed.
+
+6.
+(A) There is a bus terminal across the street.
+(B) The pedestrians are using the underpass.
+(C) Some of the buildings are being renovated.
+(D) Most of the people are wearing coats.
+
+7.
+(A) The library is full of visitors.
+(B) The shelves are being restocked.
+(C) The books have been left lying around.
+(D) The reading materials have been assembled.
+
+8.
+(A) The people are leaning against the wall.
+(B) The woman is posting a notice on the wall.
+(C) The people are talking beside a bulletin board.
+(D) The woman is indicating something on a chart.
+
+9.
+(A) They’re preparing breakfast.
+(B) They’re eating out together.
+(C) They’re reading the menu.
+(D) They’re pointing at the waiter.
+
+10.
+(A) He’s repairing his bicycle.
+(B) He’s riding a motorcycle.
+(C) He’s holding the handlebars.
+(D) He’s adjusting the bike seat.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST7   [Tomato_TOEIC_Compact_Part_1_2/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+1.
+(A) They’re holding tickets for the train.
+(B) They’re walking through the train.
+(C) They’re doing some window-shopping.
+(D) They’re strolling along the platform.
+
+2.
+(A) A man is swimming in the ocean.
+(B) A man is facing his child.
+(C) A man is sharing some fish.
+(D) A man is standing on the beach.
+
+3.
+(A) The buses have been parked at the terminal.
+(B) The buses are filled with passengers.
+(C) The buses have left the station.
+(D) The buses are being washed off.
+
+4.
+(A) He’s holding onto the handrail.
+(B) He’s focusing on his laptop.
+(C) He’s setting down his backpack.
+(D) He’s coming down the stairs.
+
+5.
+(A) Renovations are underway in the town.
+(B) The houses have been built close to the river.
+(C) Three roadways run under the bridge.
+(D) Buildings stand on both sides of the water.
+
+6.
+(A) The man is helping her exercise.
+(B) The woman is walking out of the room.
+(C) The woman is weighing herself.
+(D) The man is lifting a dumbbell.
+
+7.
+(A) The restaurant is crowded with diners.
+(B) Food has been served at a party.
+(C) The customer is setting the table.
+(D) Two people are eating outdoors.
+
+8.
+(A) There are many types of fruit on display.
+(B) There are signs hanging from the ceiling.
+(C) There are fruit bins near the register.
+(D) There are pieces of fruit being eaten.
+
+9.
+(A) Construction equipment has been loaded onto a truck.
+(B) The farmers are digging in the field.
+(C) One machine is dumping dirt into the other.
+(D) The highway has been closed for maintenance work.
+
+10.
+(A) They are seeing a patient.
+(B) They are wearing masks.
+(C) They are behind a counter.
+(D) They are in a laboratory.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST8   [Tomato_TOEIC_Compact_Part_1_2/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+1.
+(A) She is stirring the pot.
+(B) She is chopping vegetables.
+(C) She is serving the food.
+(D) She is having a meal.
+
+2.
+(A) They’re camping outdoors.
+(B) They’re putting up tents.
+(C) They’re lighting a camp fire.
+(D) They’re hiking in the woods.
+
+3.
+(A) There is a bicycle leaning against a pole.
+(B) There are cars parked beside the road sign.
+(C) There are some shoppers entering the store.
+(D) There is a parking lot located by the sidewalk.
+
+4.
+(A) A man is getting out of a vehicle.
+(B) A man is buying building supplies.
+(C) A man is bending over a wooden board.
+(D) A man is reviewing some construction plans.
+
+5.
+(A) Snow is falling on the mountain.
+(B) All of the skiers are wearing backpacks.
+(C) Some of the people have fallen over.
+(D) There are several trees on the ski field.
+
+6.
+(A) He’s making some coffee.
+(B) He’s holding the lid open.
+(C) He’s reading some documents.
+(D) He’s fixing the photocopier.
+
+7.
+(A) They’re looking at a painting.
+(B) They’re redecorating the room.
+(C) They’re washing the wall.
+(D) They’re stripping the wallpaper.
+
+8.
+(A) People are gathered together in a group.
+(B) Customers are lined up outside a museum.
+(C) Tourists are walking down some steps.
+(D) Travelers are waiting for a tour bus.
+
+9.
+(A) She is selling the tickets.
+(B) She is working in a bank.
+(C) She is exchanging an item.
+(D) She is using a machine.
+
+10.
+(A) The bridge connects the roads.
+(B) The safety rail is being constructed.
+(C) The road has been blocked off.
+(D) The bushes cover the path.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST9   [Tomato_TOEIC_Compact_Part_1_2/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+1.
+(A) The woman is buying some groceries.
+(B) The woman is parking her vehicle.
+(C) The woman is loading a bag into the trunk.
+(D) The woman is pushing the shopping cart.
+
+2.
+(A) They’re looking at a brochure stand.
+(B) They’re reading a tourist map.
+(C) They’re buying a newspaper.
+(D) They’re following a tour guide.
+
+3.
+(A) The parking meter is next to the curb.
+(B) The car is parked in front of a bus stop.
+(C) The sidewalk is being repaved.
+(D) The vehicle is waiting at an intersection.
+
+4.
+(A) He’s carrying the baggage.
+(B) He’s lifting some suitcases.
+(C) He’s waiting for the elevator.
+(D) He’s inspecting some luggage.
+
+5.
+(A) The people in the pool are wearing swimming caps.
+(B) All of the people are getting out of the water.
+(C) The people are taking part in a swimming race.
+(D) Most of the people are diving into the water.
+
+6.
+(A) The dishes have been served.
+(B) Plants are being hung on the wall.
+(C) The tables are being pushed together.
+(D) The napkins are placed on top of plates.
+
+7.
+(A) A man is opening his briefcase.
+(B) A man is wearing a business suit.
+(C) A man is using a laptop.
+(D) A man is writing a report.
+
+8.
+(A) Some of the boats are being launched.
+(B) The wharf is being used for fishing.
+(C) There are some ships in the ocean.
+(D) There are rocks along the side of the wharf.
+
+9.
+(A) The customer is signing a receipt.
+(B) The customer is opening her wallet.
+(C) The cashier is standing behind the counter.
+(D) The cashier is handing over some change.
+
+10.
+(A) She’s talking on the phone.
+(B) She’s having coffee.
+(C) She’s cleaning a cup.
+(D) She’s ordering a drink.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST10   [Tomato_TOEIC_Compact_Part_1_2/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+1.
+(A) She’s riding a horse along the path.
+(B) She’s holding the rope in both hands.
+(C) She’s feeding the farm animal.
+(D) She’s tying the horse to a tree.
+
+2.
+(A) The man is talking to some children.
+(B) The man is eating a salad.
+(C) The man is preparing a meal.
+(D) The man is getting off the sofa.
+
+3.
+(A) The tables and chairs are being arranged.
+(B) The trees are standing in front of the building.
+(C) The lobby floor is being polished.
+(D) The painting is hanging on the back wall.
+
+4.
+(A) The check-in counter is unoccupied.
+(B) The monitors are turned off.
+(C) The barriers have been taken down.
+(D) The airplane is on the runway.
+
+5.
+(A) She’s making hot drinks.
+(B) She’s handing out beverages.
+(C) She’s buying some refreshments.
+(D) She’s drinking a cup of coffee.
+
+6.
+(A) They’re buying lunch from the cafeteria.
+(B) They’re looking in each other’s bags.
+(C) They’re standing outside a building.
+(D) They’re eating at a dining table.
+
+7.
+(A) The plants have been watered.
+(B) There is a bridge over the river.
+(C) There are two boats in the water.
+(D) The canoes are filled with goods.
+
+8.
+(A) They’re looking at some jewelry.
+(B) They’re putting on their watches.
+(C) They’re paying for some items.
+(D) They’re walking past a store.
+
+9.
+(A) People are making a presentation.
+(B) People are watching a performance.
+(C) People are attending a seminar.
+(D) People are signing up for a course.
+
+10.
+(A) He’s working in a hardware store.
+(B) He’s wearing safety gear.
+(C) He’s putting down a tool.
+(D) He’s purchasing some machinery.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST11   [Tomato_TOEIC_Compact_Part_1_2/TEST11/SCRIPT_TEST11.txt]
+======================================================================
+1.
+(A) She’s sitting at her desk.
+(B) She’s looking at some documents.
+(C) She’s connecting her phone line.
+(D) She’s turning on the computer.
+
+2.
+(A) They’re adjusting the television.
+(B) They’re sitting together on the sofa.
+(C) They’re purchasing some snacks.
+(D) They’re looking in the same direction.
+
+3.
+(A) The remote control is on the pillow.
+(B) The bed has been made up.
+(C) There is a lamp on the table.
+(D) There is a mirror above the bed.
+
+4.
+(A) He’s unpacking the crates.
+(B) He’s walking through the warehouse.
+(C) He’s operating the machinery.
+(D) He’s installing the shelves.
+
+5.
+(A) Most of the trees have lost their leaves.
+(B) Part of the forest has been cleared.
+(C) The wooden logs are being transported.
+(D) The bushes are being planted.
+
+6.
+(A) A woman is holding some produce.
+(B) A woman is eating some food.
+(C) A woman is paying for groceries.
+(D) A woman is picking fruit.
+
+7.
+(A) They’re waiting for a streetcar.
+(B) They’re getting off the vehicle.
+(C) They’re traveling on the tour bus.
+(D) They’re entering a bus terminal.
+
+8.
+(A) He’s watering the plant.
+(B) He’s sitting in the garden.
+(C) He’s harvesting crops.
+(D) He’s working outdoors.
+
+9.
+(A) The trays are being washed.
+(B) The worker is reaching into a basket.
+(C) The bread is sitting under the counter.
+(D) The cups are stacked on the coffee machine.
+
+10.
+(A) The paddlers are getting in their boats.
+(B) The people are swimming in the lake.
+(C) The paddlers are wearing safety helmets.
+(D) The people are fishing in the water.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST12   [Tomato_TOEIC_Compact_Part_1_2/TEST12/SCRIPT_TEST12.txt]
+======================================================================
+1.
+(A) They’re having a conversation.
+(B) They’re being led to their seats.
+(C) They’re packing their bags.
+(D) They’re seated on an airplane.
+
+2.
+(A) The man is lifting the equipment.
+(B) The man is assembling the machine.
+(C) The man is working out in a gym.
+(D) The man is relaxing in a chair.
+
+3.
+(A) There is a church at the top of the hill.
+(B) The city street is nearly empty.
+(C) The road has been closed for repairs.
+(D) The cars are waiting at a traffic light.
+
+4.
+(A) The woman is standing over the men.
+(B) One worker is drawing a chart on the board.
+(C) Each person has a coffee mug on the table.
+(D) They are all wearing glasses.
+
+5.
+(A) A family is eating some toast.
+(B) A large meal has been served.
+(C) The people are rinsing their glasses.
+(D) The kitchen is full of chefs.
+
+6.
+(A) He’s extending the height of the ladder.
+(B) He’s climbing to the top of the building.
+(C) He’s hammering nails into the wood.
+(D) He’s standing at the bottom of the ladder.
+
+7.
+(A) A busy street runs through the city park.
+(B) A car has been left in the parking garage.
+(C) There’s a fountain in the center of the pond.
+(D) Pedestrians are enjoying the scenery in the park.
+
+8.
+(A) The bathroom door has been shut.
+(B) Pictures have been displayed in a museum.
+(C) There’s a potted plant next to the window.
+(D) A portrait has been hung above the fireplace.
+
+9.
+(A) They’re looking for something in their bags.
+(B) They’re examining the merchandise for sale.
+(C) They’re trying on jackets in a dressing room.
+(D) They’re exchanging gifts at a store.
+
+10.
+(A) The ferry is crossing the lake.
+(B) The ferry is letting off passengers.
+(C) The ferry is traveling toward the mountains.
+(D) The ferry is tied to the pole.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST13   [Tomato_TOEIC_Compact_Part_1_2/TEST13/SCRIPT_TEST13.txt]
+======================================================================
+1.
+(A) She’s cleaning the vehicle.
+(B) She’s using the washing machine.
+(C) She’s putting gas in the car.
+(D) She’s wiping the windshield.
+
+2.
+(A) The customers are studying the menu.
+(B) The customers are having a chat.
+(C) The customers are looking at the waiter.
+(D) The customers are waiting for a table.
+
+3.
+(A) He’s working in a ticket booth.
+(B) He’s applying for a credit card.
+(C) He’s purchasing a snack.
+(D) He’s putting down his child.
+
+4.
+(A) Some goods are on display.
+(B) Some fruits are being weighed.
+(C) All of the stalls are closed.
+(D) The shoppers are entering the store.
+
+5.
+(A) A man is standing in an airport terminal.
+(B) A man is descending the staircase.
+(C) A man is about to leave the plane.
+(D) A man is boarding the aircraft.
+
+6.
+(A) The ships are caught in a storm.
+(B) The dock is being repaved.
+(C) Containers are being loaded onto the ship.
+(D) Crates are floating on the water.
+
+7.
+(A) The farmers are resting in a field.
+(B) The crops are being harvested.
+(C) The vegetables have been sold.
+(D) The fields are being plowed.
+
+8.
+(A) They’re eating a picnic lunch.
+(B) They’re driving through the countryside.
+(C) They’re standing beside the vehicle.
+(D) They’re going to work together.
+
+9.
+(A) The stones are being transported.
+(B) The castle has been restored.
+(C) The ruins are on a hilltop.
+(D) The building is under construction.
+
+10.
+(A) The woman is looking for some equipment.
+(B) The woman is taking a photograph.
+(C) The woman is staring at the scenery.
+(D) The woman is watching a performance.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST14   [Tomato_TOEIC_Compact_Part_1_2/TEST14/SCRIPT_TEST14.txt]
+======================================================================
+1.
+(A) He’s climbing the stairs.
+(B) He’s crossing his legs.
+(C) He’s looking at some notes.
+(D) He’s submitting an assignment.
+
+2.
+(A) She’s searching for photos.
+(B) She’s painting a picture.
+(C) She’s sitting on the lawn.
+(D) She’s approaching the water.
+
+3.
+(A) The man is carrying a basket.
+(B) The man is pushing a baggage trolley.
+(C) The man is waiting at a supermarket checkout.
+(D) The man is reaching into a shopping cart.
+
+4.
+(A) The drapes have been drawn.
+(B) The flowers are being picked.
+(C) The table is covered with fabric.
+(D) The curtains are being sewn.
+
+5.
+(A) They’re exchanging business cards.
+(B) They’re buying business suits.
+(C) They’re playing a card game.
+(D) They’re shaking hands.
+
+6.
+(A) The land is being developed.
+(B) The trees are being cut down.
+(C) The machine is being manufactured.
+(D) The fields are being planted.
+
+7.
+(A) She’s cleaning a jar.
+(B) She’s working in a laboratory.
+(C) She’s taking some medicine.
+(D) She’s rearranging test equipment.
+
+8.
+(A) The woman is cutting the grass.
+(B) The man is holding the dog leashes.
+(C) The man is giving the animals a bath.
+(D) The woman is running ahead of the man.
+
+9.
+(A) There are houses along the beachfront.
+(B) There are residents sunbathing in the garden.
+(C) There are swimmers relaxing by the pool.
+(D) There are people lying on the beach.
+
+10.
+(A) The front gate has been left open.
+(B) The iron fence has fallen down.
+(C) The path curves around the tree.
+(D) The park is being used for recreation.
+
+======================================================================
+Tomato TOEIC Compact Part 1 2 - TEST15   [Tomato_TOEIC_Compact_Part_1_2/TEST15/SCRIPT_TEST15.txt]
+======================================================================
+1.
+(A) The women are sitting on a terrace.
+(B) The women are chatting across a table.
+(C) The women are taking off their coats.
+(D) The women are looking out the window.
+
+2.
+(A) Vehicles are being towed away.
+(B) The highway is being repaved.
+(C) A car has been left in the middle of the street.
+(D) Traffic is backed up on one side of the road.
+
+3.
+(A) He’s shopping for a computer in a store.
+(B) He’s unpacking one of his computers.
+(C) He’s sitting in front of several computers.
+(D) He’s pressing a button on a monitor.
+
+4.
+(A) Most of the shops have closed for the day.
+(B) Many shoppers are crowding around the stalls.
+(C) Some of the people are carrying umbrellas.
+(D) Pedestrians are strolling through a marketplace.
+
+5.
+(A) A worker is fixing a vehicle.
+(B) A worker is changing a tire.
+(C) A worker is cleaning the garage.
+(D) A worker is parking a car.
+
+6.
+(A) The boats are lined up in the harbor.
+(B) The bridges are placed side by side.
+(C) Tourists are taking a cruise up the river.
+(D) Cargo is being transported across a bridge.
+
+7.
+(A) Spectators have gathered to see the parade.
+(B) A band is playing some music in a field.
+(C) Flags are being raised to the top of the poles.
+(D) The people are waiting to cross the street.
+
+8.
+(A) There is a fireplace behind the sofa.
+(B) There are two doors leading to the yard.
+(C) There is a table alongside the chairs.
+(D) There are cushions lying on the table.
+
+9.
+(A) The passengers are boarding a plane.
+(B) The passengers are waiting for their bags.
+(C) The passengers are relaxing in their seats.
+(D) The passengers are listening to a flight attendant.
+
+10.
+(A) A woman is getting ready to go skiing.
+(B) A woman is rollerblading outdoors.
+(C) A woman is tying up her laces.
+(D) A woman is leaning against a wooden stool.
+
+======================================================================
+Very Easy TOEIC - PRACTICE TEST   [Very_Easy_TOEIC/PRACTICE_TEST/SCRIPT_PRACTICE_TEST.txt]
+======================================================================
+Directions: In this part of the test, you will hear four statements about each picture in your textbook. After listening
+to all four statements, you must select the one statement that best describes what you see in the picture. Then, find
+the number of that question on your answer sheet and mark your answer. The statements will be spoken only one time, and
+are not printed in your test book.
+Example: Statement (B), “The woman is typing on a computer,” best describes what you see in the picture. Therefore, you
+should choose answer (B).
+
+1.
+(A) There is one hand.
+(B) This is a keyboard.
+(C) This is a board.
+(D) There are two computers.
+
+2.
+(A) The people are swimming.
+(B) The people are standing.
+(C) The people are watching a show.
+(D) The people are watching TV.
+
+3.
+(A) This is a boat.
+(B) This is a market.
+(C) This is a truck.
+(D) This is a fish.
+
+4.
+(A) The women are singing.
+(B) The women are sitting.
+(C) The women are dancing.
+(D) The women are chatting.
+
+5.
+(A) The woman is talking on the phone.
+(B) The woman is crying.
+(C) The woman is frowning.
+(D) The woman is laughing.
+
+6.
+(A) The car is for sale.
+(B) The car is on top of the building.
+(C) The car is inside the house.
+(D) The car is in front of the house.
+
+7.
+(A) The people are reading the menu.
+(B) They have no menus.
+(C) The waiter is giving them a menu.
+(D) They’re sharing one menu.
+
+8.
+(A) People are in the swimming pool.
+(B) People are on the beach.
+(C) People are at the tennis courts.
+(D) People are in the restaurant.
+
+9.
+(A) The man is sleeping on the table.
+(B) The man is sitting next to the table.
+(C) The man is drinking from the glass.
+(D) The man is holding a bottle.
+
+10.
+(A) The man is riding a jet ski.
+(B) The man is jumping in the water.
+(C) The man is swimming fast.
+(D) The man is flying over the water.
