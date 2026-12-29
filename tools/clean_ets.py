@@ -156,7 +156,7 @@ Không tự bổ sung câu, đáp án, thông tin mail hoặc sửa từ tiếng
 ## Cần đối chiếu nguồn
 
 - ETS2024/TEST5 trống; ETS2025/TEST1 chỉ có câu 32–100, không có transcript và Reading.
-- Các năm 2018–2022 có nhiều đề gộp trong một file. Không coi tên thư mục TEST1 hiện tại là bằng chứng file chỉ chứa một đề.
+- Các năm 2017–2022 có nhiều đề gộp trong một file. Không coi tên thư mục TEST1 hiện tại là bằng chứng file chỉ chứa một đề.
 - OCR hai cột có thể xen câu hỏi và lựa chọn (ví dụ ETS2019, đề thứ ba, câu 101/105); cần PDF/ảnh gốc để khôi phục thứ tự chính xác.
 - Bảng, lịch, hội thoại, địa chỉ và phần thân bài đọc được giữ xuống dòng để tránh ghép sai cấu trúc.
 - Header mail bị mất nhãn hoặc xáo trộn, chữ sai OCR, hình minh họa và chỗ trống bị mất nét chưa thể xác nhận chỉ từ TXT. Không suy đoán để lấp dữ liệu thiếu.

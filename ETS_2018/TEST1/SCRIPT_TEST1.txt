@@ -1,0 +1,963 @@
+ETS 2018 - TEST 1 - LISTENING SCRIPT
+
+PART 1
+
+1. M-Cn
+(A) One of the men is writing on a document.
+(B) One of the men is checking his watch.
+(C) One of the men is looking in a drawer.
+(D) One of the men is passing out pens from a box.
+
+2. W-Br
+(A) They’re hanging a picture on a wall.
+(B) They’re setting the table.
+(C) They’re opening a window.
+(D) They’re rearranging some furniture.
+
+3. M-Au
+(A) She’s putting away a microscope.
+(B) She’s taking off a coat.
+(C) She’s examining some safety glasses.
+(D) She’s using some laboratory equipment.
+
+4. W-Br
+(A) A man is pushing a shopping cart.
+(B) A man is waiting to make a purchase.
+(C) A man is holding some merchandise.
+(D) A man is assembling some shelves.
+
+5. W-Am
+(A) Some customers are leaving a shop.
+(B) A seating area is decorated with plants.
+(C) A worker is repairing some light fixtures.
+(D) A bench is being moved into a corner.
+
+6. M-Cn
+(A) Some suitcases are being loaded onto a bus.
+(B) Some people are crossing an intersection.
+(C) Some buses are parked in a garage.
+(D) Some people are lined up at the side of a road.
+
+PART 2
+
+7.
+W-Br: Do you want some coffee while you wait?
+M-Cn:
+(A) No, we don’t need the copies now.
+(B) Yes, that’d be great.
+(C) It was scheduled for ten o’clock.
+
+8.
+M-Au: Where will the conference be held this year?
+W-Br:
+(A) In Düsseldorf, Germany.
+(B) Tuesday or Wednesday.
+(C) Yes, I met him there.
+
+9.
+W-Am: Who did you contact at the bank for your business loan?
+W-Br:
+(A) Her name was Leslie.
+(B) Sorry, I can’t lend it to you.
+(C) Yes, I opened an account.
+
+10.
+M-Au: When is the safety inspector due to visit the factory?
+M-Cn:
+(A) I didn’t expect it.
+(B) Monday at the latest.
+(C) On the factory floor.
+
+11.
+W-Br: What’s the membership fee at the fitness center on Oak Street?
+M-Au:
+(A) They were highly recommended.
+(B) The shop’s on Washington Way.
+(C) Twenty euros a month.
+
+12.
+M-Cn: Where can I store my luggage?
+W-Am:
+(A) You can check out now.
+(B) It’s no trouble at all.
+(C) At the service desk over there.
+
+13.
+W-Br: Who’s managing the production line?
+M-Au:
+(A) In about two weeks.
+(B) It’s Lisa’s shift.
+(C) From the warehouse.
+
+14.
+M-Cn: Isn’t the bridge still closed?
+W-Br:
+(A) No, I think it’s been repaired.
+(B) It’s not far from here.
+(C) The store closes at nine.
+
+15.
+W-Am: The chair in my office is very uncomfortable.
+M-Au:
+(A) Let me find you another one.
+(B) It’s a difficult decision.
+(C) There’s room for six at the table.
+
+16.
+W-Br: Which printer did you buy?
+W-Am:
+(A) Unless we have more paper.
+(B) The publisher’s on Madison Avenue.
+(C) I ordered the cheapest one.
+
+17.
+M-Au: How do I enter your contest?
+M-Cn:
+(A) No, I didn’t have time.
+(B) The winner receives fifty dollars.
+(C) The instructions are on our Web site.
+
+18.
+W-Am: I can make a list of the candidates for the receptionist position.
+M-Cn:
+(A) Yes, they’ll probably receive it soon.
+(B) Thanks, that would be very helpful.
+(C) When was Ms. Chen hired?
+
+19.
+W-Br: Is this enough food for everyone who’s coming?
+W-Am:
+(A) He’d prefer pizza.
+(B) That should solve the problem.
+(C) Well, some people are bringing their lunch.
+
+20.
+M-Cn: You finished installing the updated software on all the computers, right?
+M-Au:
+(A) Yes, the system is working better now.
+(B) A new art installation.
+(C) He’s a technology consultant.
+
+21.
+W-Br: Could you give me a ride to work tomorrow?
+M-Cn:
+(A) For the Ritterson firm.
+(B) My car’s still in the shop.
+(C) They’re on my desk.
+
+22.
+W-Am: Why did the finance department send that memo?
+M-Cn:
+(A) You received a memo?
+(B) I’m sure they can do that.
+(C) Directly to the client.
+
+23.
+W-Br: You accept submissions from freelance writers, don’t you?
+M-Au:
+(A) Not at the moment.
+(B) A small application fee.
+(C) He’s an editorial assistant.
+
+24.
+M-Cn: Can I place an international call from my hotel room?
+W-Br:
+(A) Gate six is on your right.
+(B) The cashier is open.
+(C) There will be an extra fee.
+
+25.
+M-Cn: Who can show me how to set up the projector?
+W-Am:
+(A) I just saw this month’s figures.
+(B) I can in a few minutes.
+(C) A new project.
+
+26.
+M-Au: Let’s move to a quieter location.
+W-Br:
+(A) They moved to Singapore last year.
+(B) A new apartment building.
+(C) Room 503 is empty.
+
+27.
+W-Am: How did the event planner decide on the color scheme for the banquet?
+M-Au:
+(A) After the holidays.
+(B) He used colors that match our logo.
+(C) Please order more tablecloths.
+
+28.
+M-Cn: Our train will be an hour late.
+W-Br:
+(A) I hope the client can push back the meeting.
+(B) We really enjoyed the training.
+(C) Tracks seven and eight.
+
+29.
+W-Am: Do you think we should leave now, or can we wait a bit?
+M-Au:
+(A) I’ll have a little bit.
+(B) You can leave it here, thanks.
+(C) What’s traffic like this time of day?
+
+30.
+M-Cn: I think my interview at the television station went well.
+W-Am:
+(A) My favorite show.
+(B) I didn’t know they were hiring.
+(C) It’s on the application form.
+
+31.
+M-Au: Wasn’t the budget report supposed to be finished this morning?
+W-Am:
+(A) There was an error on page two.
+(B) I suppose it’ll work.
+(C) No, by the director’s office.
+
+PART 3
+
+Questions 32-34 refer to the following conversation.
+
+M-Cn: I’m glad your store carries the new EPG8 smartphone. I’ve been waiting a long time to get it.
+
+W-Br: Yes, there’s been a lot of interest in this phone.
+
+M-Cn: What colors does it come in?
+
+W-Br: Three: white, black, and gold. However, since the phone has been in such high demand, our store doesn’t have all
+three colors in stock now.
+
+M-Cn: Oh. What colors do you have?
+
+W-Br: Let’s see. We have black phones, but no white or gold. We can place an order from the warehouse ...
+
+M-Cn: The black phone looks nice. I think that’s the one I’ll get.
+
+W-Br: OK. Follow me to the register and I’ll ring up your purchase. Then I’ll activate the device for you.
+
+32. What are the speakers discussing?
+(A) A motorcycle
+(B) A mobile phone
+(C) A laptop computer
+(D) An exercise machine
+
+33. What does the man ask about?
+(A) The prices
+(B) The battery life
+(C) The warranty
+(D) The color options
+
+34. What will the woman most likely do next?
+(A) Request some feedback
+(B) Contact a technician
+(C) Complete a transaction
+(D) Create an online profile
+
+Questions 35-37 refer to the following conversation.
+
+W-Am: Hi, Charlie. The driver who usually delivers our merchandise to the J.M. Cuisine store is out today. Do you think
+you could make his four o’clock delivery for him this afternoon?
+
+M-Cn: Alright, but I’ve never made any deliveries to that store before, so I’ll need some directions. How do I get there
+from our warehouse?
+
+W-Am: I suggest taking Route Five and getting off at the Sixth Street exit. Once you’re there, don’t forget to have the
+store manager sign the delivery confirmation form.
+
+35. What does the woman ask the man to do?
+(A) Schedule an appointment
+(B) Make a coworker’s delivery
+(C) Call a colleague
+(D) Prepare an invoice
+
+36. What does the man say he needs?
+(A) Keys to a vehicle
+(B) A telephone number
+(C) A price list
+(D) Directions to a store
+
+37. What does the woman remind the man to do?
+(A) Notify his manager
+(B) Check some merchandise
+(C) Print a document
+(D) Get a signature
+
+Questions 38-40 refer to the following conversation.
+
+W-Br: Hi, I’m calling about the International Food expo next month ... I tried to sign up online for a display space,
+but I couldn’t submit the form. Are you accepting any more registrations?
+
+M-Au: I’m sorry, but we’re currently having some problems with our Web site. But I can register you by phone. Is this
+your first time attending the expo?
+
+W-Br: No, I had a booth last year. In fact, I’d like to have the same exhibit location again, if possible.
+
+M-Au: Let me check. What name was the registration under? I can look up the records from last year and see if that space
+is still available.
+
+38. What is the woman trying to do?
+(A) Confirm an appointment
+(B) Receive a,refund
+(C) Book a flight
+(D) Register for an event
+
+39. What has caused a problem?
+(A) A business is closed.
+(B) A Web site is not working.
+(C) A credit card has expired.
+(D) A date is incorrect.
+
+40. What information does the man ask the woman for?
+(A) A name
+(B) An address
+(C) A password
+(D) A tracking number
+
+Questions 41-43 refer to the following conversation.
+
+M-Cn: Hi Tricia, I was just looking over the advertisement that you finished for Jenning Bank, and you did a wonderful
+job.
+
+W-Am: Thanks, it was a great campaign to work on.
+
+M-Cn: Would you consider joining my team for our new contract with Circle Bookings? They’re a popular travel Web site,
+and they’re looking to expand their market with some new advertisements.
+
+W-Am: It sounds exciting, but at this point I really can’t say. I have a meeting with my manager tomorrow morning
+though.
+
+M-Cn: OK. Would it help if I stop by your meeting and go over the details with both of you? This way, your manager will
+know what the project entails.
+
+W-Am: That sounds good.
+
+41. Where do the speakers most likely work?
+(A) At an advertising firm
+(B) At a bank
+(C) At a law office
+(D) At a travel agency
+
+42. What does the woman mean when she says, “I really can’t say”?
+(A) She is not allowed to repeat certain information.
+(B) She cannot make a commitment yet.
+(C) She should leave for an appointment.
+(D) She has to correct some errors in a report.
+
+43. What does the man propose?
+(A) Making travel arrangements
+(B) Preparing a contract
+(C) Joining a meeting
+(D) Reviewing a report
+
+Questions 44-46 refer to the following conversation.
+
+M-Au: Hello, I’m calling about renting a furnished apartment from your agency. I’ll be in Kiev for two months on
+business, and I’d rather stay in an apartment than a hotel.
+
+W-Am: We’d be happy to help you. Can you tell me a little more about what you’re looking for?
+
+M-Au: My office is in the city center, on Pushkinska Street, and I want to be within short walking distance of it. I’d
+like a one-bedroom apartment that has Internet and cable television. Do you think you might be able to help me with
+this?
+
+W-Am: We do have several rental properties in that area, though I’ll need to check their availability. What are your
+exact arrival and departure dates?
+
+44. Where most likely does the woman work?
+(A) At a utility company
+(B) At a moving company
+(C) At an employment firm
+(D) At a real estate agency
+
+45. What does the man say about his office?
+(A) It does not have air conditioning.
+(B) Its lease has expired.
+(C) It is located in the city center.
+(D) It is close to public transportation.
+
+46. What information does the woman request?
+(A) The timing of a visit
+(B) The name of a supervisor
+(C) The amount of a bill
+(D) The measurements of a room
+
+Questions 47-49 refer to the following conversation.
+
+W-Br: Mr. Colson, I’m a journalist for Health and Wellness Magazine. May I ask you a few questions about the new
+employee wellness program that you introduced at your company? I’ve heard wonderful things about it.
+
+M-Cn: Sure, thank you! Well, basically we focused on changes to our employee cafeteria. We hired Capers Caterers to
+create healthy menu options. They now provide all of the food for the cafeteria.
+
+W-Br: So what about costs? Doesn’t that make the program very expensive?
+
+M-Cn: Well, yes it does. But we feel the increase in cost is worth it in terms of employee health and morale.
+
+47. Who is the woman?
+(A) A chef
+(B) An accountant
+(C) A journalist
+(D) A nutritionist
+
+48. What has the man recently done?
+(A) Won an award
+(B) Hired a new caterer
+(C) Given a presentation
+(D) Expanded a business
+
+49. What does the man say about the cost of the program?
+(A) It is not being changed.
+(B) It is justified by the benefits.
+(C) It is still being determined.
+(D) It was published in a newspaper.
+
+Questions 50-52 refer to the following conversation.
+
+W-Am: I can’t wait to hear William McGraw’s speech today! I’ve read so many of his articles on risk management. I think
+this is one of the best business management conferences I’ve ever attended.
+
+M-Au: I know, and there are so many people here! It looks like the only available seats are here in the back. Let’s just
+sit in this row.
+
+W-Am: The last row? I think we can do better. I’d like to see the slides that go with the presentation up close.
+
+M-Au: Oh, don’t worry about that. Look over there! There’re presentation handouts piled up close to the front entrance.
+I’ll get a copy for you if you’d like.
+
+50. What type of event are the speakers attending?
+(A) A business conference
+(B) An employee orientation
+(C) A film festival
+(D) A staff meeting
+
+51. Why does the woman say, “I think we can do better”?
+(A) She prefers to try another option.
+(B) She wants to encourage the man to work harder.
+(C) She is disappointed in the quality of the presentation.
+(D) She thinks her team is more competent than other teams.
+
+52. What does the man say about the presentation handouts?
+(A) They are printed in color.
+(B) They are available near the entrance.
+(C) There are not enough copies for everyone.
+(D) They can be found online.
+
+Questions 53-55 refer to the following conversation.
+
+M-Au: Hello. This is Jeremy Sato. I was a patient at your medical clinic, but I recently moved to Kyoto. I requested
+that my records be sent to my new doctor here ... but ... they haven’t received them yet.
+
+W-Br: Mr. Sato ... yes. I see the request in your file, but because it’s not signed, we haven’t been able to transfer
+your records.
+
+M-Au: Oh. I must have forgotten to sign it. I don’t need to come in to do that, do I?
+
+W-Br: No. I can e-mail the form to you. Just sign it and send it back by express mail.
+
+53. What type of business is the man calling?
+(A) A doctor’s office
+(B) A delivery service
+(C) A copy center
+(D) A publishing company
+
+54. What problem does the woman mention?
+(A) An appointment was canceled.
+(B) A payment was not received.
+(C) An address is incorrect.
+(D) A form has not been signed.
+
+55. What does the woman say she will do?
+(A) Submit an invoice
+(B) Update contact information
+(C) E-mail a document
+(D) Speak with a colleague
+
+Questions 56-58 refer to the following conversation.
+
+M-Cn: To start today’s meeting, I’d like to talk about the recent drop in sales for our vitamins. Does anyone have any
+ideas?
+
+W-Br: You know, what we really should do is start advertising on social media Web sites. That would increase our client
+base and give Nectar Vitamins a more modern image. Bob, didn’t you create ads for social media at your last job?
+
+M-Au: Yes, I did. I was responsible for promoting all of our products online.
+
+W-Br: That’s great. Well, Bob, would you be willing to present some tips on online advertising at our next team meeting?
+
+M-Au: Sure. I can do that.
+
+56. What problem does the company have?
+(A) Customer reviews have been negative.
+(B) Product sales have gone down.
+(C) Some deliveries have been lost.
+(D) Office space is limited.
+
+57. What does the woman suggest?
+(A) Hiring new employees
+(B) Offering product discounts
+(C) Purchasing updated equipment
+(D) Starting an online advertising campaign
+
+58. What does the woman ask Bob to do?
+(A) Set up a conference call with clients
+(B) Review a budget proposal
+(C) Share information at a team meeting
+(D) Contact a graphic designer
+
+Questions 59-61 refer to the following conversation.
+
+W-Am: Hello, Mr. Tan. Didn’t your company use Zane Staffing Company to find a lot of your employees? Are you happy with
+the service they provide?
+
+M-Au: Yes, we’ve used Zane several times to find qualified temporary help.
+
+W-Am: Now that it’s summer, my landscaping business is getting pretty busy. I’d like to hire a few part-time employees
+to help with some of our larger outdoor jobs.
+
+M-Au: Oh, actually Zane focuses on filling office jobs, so I don’t think that their company would be the right one for
+you. I’m sure if you look on the Internet, you’ll find a company that specializes in staffing for landscaping work,
+though.
+
+59. What are the speakers discussing?
+(A) Expanding a client base
+(B) Hosting a sales event
+(C) Providing a training session
+(D) Using an employment agency
+
+60. What type of business does the woman own?
+(A) A landscaping company
+(B) An advertisement agency
+(C) A sporting goods store
+(D) An accounting firm
+
+61. What does the man suggest?
+(A) Reviewing a résumé
+(B) Touring a facility
+(C) Looking for a different company
+(D) Calling a client
+
+Questions 62-64 refer to the following conversation and graphic.
+
+W-Br: Tom, there’s a new theater production opening at the Town Playhouse, and some of us from work are planning to go.
+Are you interested?
+
+M-Cn: Sure, I’ve heard it’s a good play. How much do tickets cost?
+
+W-Br: It depends. Look, here’s the information. We already have more than ten people interested, so we should qualify
+for that price.
+
+M-Cn: That’s certainly reasonable. Would that be for this weekend?
+
+W-Br: Yes, after work on Friday. Do you want to go?
+
+M-Cn: Sure, are you going to order the tickets?
+
+W-Br: No, Mary Jones in the finance department is. You could give her a call and let her know to include you.
+
+[Graphic]
+Admission Price per Person
+University student  | $8
+Group of 10 or more | $12
+Member              | $15
+Nonmember           | $20
+
+62. What type of event are the speakers discussing?
+(A) A theater performance
+(B) A museum exhibit opening
+(C) A photography workshop
+(D) A live music concert
+
+63. Look at the graphic. What ticket price will the speakers probably pay?
+(A) $8
+(B) $12
+(C) $15
+(D) $20
+
+64. What does the woman suggest the man do?
+(A) Leave work early
+(B) Call a coworker
+(C) Pay with a credit card
+(D) Rent some equipment
+
+Questions 65-67 refer to the following conversation and graphic.
+
+W-Am: Mr. Schaffer, the president of Greenwich Industries, just called. He’s looking for a new law firm to represent his
+company, and he wants to come in on Thursday afternoon at three to discuss our legal services.
+
+M-Au: That’s exciting news—Greenwich Industries is a huge company, and they’d be our biggest client. Could you please
+reserve conference room A for the meeting? It’s our nicest room.
+
+W-Am: Actually, I already tried to, but that meeting room’s already booked at three.
+
+M-Au: Let me take a look ... Ah, it’s been reserved by Greg. Well, I’m sure Greg wouldn’t mind using room B instead.
+
+W-Am: Yeah, that’s true. I’ll give him a call and ask him if he’s willing to make that change.
+
+[Graphic]
+Conference Room A: Thursday
+Time      | Event
+Noon      | Networking Event
+1:00 P.M. | Equipment Installation
+2:00 P.M. | Management Meeting
+3:00 P.M. | Accounting Department Meeting
+
+65. Where do the speakers work?
+(A) At a law firm
+(B) At a manufacturing plant
+(C) At a beverage company
+(D) At a publishing house
+
+66. Look at the graphic. According to the man, what event is Greg in charge of?
+(A) Networking Event
+(B) Equipment Installation
+(C) Management Meeting
+(D) Accounting Department Meeting
+
+67. What does the woman say she will do?
+(A) Research a competitor
+(B) Conduct a job interview
+(C) Ask a coworker to change rooms
+(D) Revise a company policy
+
+Questions 68-70 refer to the following conversation and graphic.
+
+M-Cn: Hey Jenny, is the Internet working on your computer?
+
+W-Am: Yeah. I’m not having any issues with it.
+
+M-Cn: Well, I can’t connect to it, so I can’t see my e-mail. Did the one with the latest budget report come yet?
+
+W-Am: Hmm ... Let’s see. Yes, here it is. Do you want me to send a response?
+
+M-Cn: That won’t be necessary, but could you print it out for me? I need a copy of the budget report for the meeting
+this afternoon.
+
+[Graphic]
+From            | Subject
+Mike Collins    | ATTACHED: Budget Report
+Jared Huber     | Sales Projection Assistance
+Darla Rosenfeld | Conference Agenda
+Janice West     | CANCELED: Technology Seminar
+
+68. Why is the man unable to access his e-mail?
+(A) His password has expired.
+(B) His Internet Connection is not working.
+(C) He forgot to update some software.
+(D) He left a power cord at home.
+
+69. Look at the graphic. Who sent the e-mail the speakers are referring to?
+(A) Mike Collins
+(B) Jared Huber
+(C) Darla Rosenfeld
+(D) Janice West
+
+70. What does the man ask the woman to do?
+(A) Call for technical assistance
+(B) Prepare some training materials
+(C) Print out a document
+(D) Review some sales figures
+
+PART 4
+
+Questions 71-73 refer to the following talk.
+
+M-Au: Hi Ms. Xiao. This is Franklin Moore calling from Franklin Auto Express. I found the problem with your car’s air
+conditioner—you’ve got a bad sensor switch, which needs to be replaced. I ordered the part this morning, but it won’t
+arrive at the shop until tomorrow. So if you’d like, we can offer to lend you a car to use until your car is fixed.
+Please give me a call back at 555-0101.
+
+71. Where does the speaker work?
+(A) At an electronics store
+(B) At a plumbing company
+(C) At a car repair shop
+(D) At a cleaning service
+
+72. What does the speaker say he has done?
+(A) Scheduled an appointment
+(B) Completed a repair
+(C) Adjusted an invoice
+(D) Ordered a part
+
+73. What does the speaker offer?
+(A) Use of a vehicle
+(B) An extended warranty
+(C) A free inspection
+(D) Expedited delivery
+
+Questions 74-76 refer to the following talk.
+
+M-Cn: Good morning. I called this meeting to discuss how all cashiers at our store should interact with customers. I’ve
+noticed that some of you are so focused on scanning items and getting people through the line quickly, that you’re
+ignoring the customers. We want to leave customers at our supermarket with a good impression, so it’s crucial that you
+greet them. Be sure to be pleasant when they arrive at your cash register. I’m now going to have you work in pairs to
+play the part of the cashier and customer to practice being friendly, while also being fast and efficient.
+
+74. Who most likely are the listeners?
+(A) Factory workers
+(B) Medical specialists
+(C) Supermarket cashiers
+(D) Hotel clerks
+
+75. What is the topic of the meeting?
+(A) Interacting with customers
+(B) Operating new equipment
+(C) Protecting merchandise from damage
+(D) Maintaining a clean work area
+
+76. What will the listeners do next?
+(A) Turn on a machine
+(B) Tour a building
+(C) Give feedback
+(D) Work with a partner
+
+Questions 77-79 refer to the following talk.
+
+W-Br: Hi, it’s your neighbor, Indira. My return flight was scheduled to leave in an hour and they just announced it’s
+been canceled. I’m standing in line right now, waiting to talk to a ticket agent. I’m so tired of traveling, but it
+looks like I won’t make it home this evening—I think the next flight’s in the morning. Can you believe it? Anyway, I
+have a favor to ask. Could you go by my house after work? A package was supposed to arrive today, and I’d rather it
+didn’t just sit in front of my door overnight. I really appreciate it!
+
+77. Where most likely is the speaker?
+(A) At her house
+(B) At an airport
+(C) In a taxi
+(D) On a train
+
+78. What does the speaker imply when she says, “Can you believe it”?
+(A) She is annoyed.
+(B) She is excited.
+(C) She is embarrassed.
+(D) She is confused.
+
+79. What does the speaker ask the listener to do?
+(A) Lock a door
+(B) Check an address
+(C) Meet a colleague
+(D) Pick up a package
+
+Questions 80-82 refer to the following talk.
+
+W-Am: Welcome to the Hoffman Textiles Factory tour. As most of you know, our factory provides quality fabrics to
+clothing manufacturers around the world. During the tour of the facility, you’ll see the care that goes into making each
+of our many types of fabrics. Now, normally we’d start by showing you how fabric is made on the weaving machines, but
+another tour group is still in that area. So today we’ll start in the final packaging room and do the tour in reverse,
+visiting the weaving machines at the end. Then we can offer you a 10% discount on fabric purchases today only.
+
+80. Where is the tour most likely taking place?
+(A) At an outdoor market
+(B) At a fabric factory
+(C) At a fashion museum
+(D) At a trade fair
+
+81. What does the speaker say has changed about the tour?
+(A) The duration
+(B) The distance
+(C) The starting location
+(D) The tour guide
+
+82. What does the speaker offer the listeners?
+(A) A special discount
+(B) A longer tour
+(C) Free membership
+(D) Product samples
+
+Questions 83-85 refer to the following talk.
+
+W-Br: In local news, Westcot Railway officials have revealed a plan for a new railway line to be installed between the
+capital city, Milton, and the popular tourist destination Greenview City. Construction on the project is scheduled to
+begin at the end of this year. According to the announcement, railway cars on the new line will offer travelers more
+comfortable seats for the twelve-hour train ride. The Travel and Tourism Association has already voiced its strong
+support for the new railway line. Jackie Hall, spokesperson for the association, says tourism professionals are happy to
+see this much-needed upgrade and anticipate a boost to their industry.
+
+83. According to the news report, what will happen at the end of the year?
+(A) A tourist resort will be renovated.
+(B) An airline merger will take place.
+(C) Construction on a new railway line will begin.
+(D) A hotel association will select a new president.
+
+84. What benefit to travelers does the speaker mention?
+(A) Automated reservation service
+(B) Comfortable seats
+(C) Lower prices
+(D) Shorter travel times
+
+85. Who does the speaker say is pleased with the news?
+(A) Local mayors
+(B) Airline pilots
+(C) Tourism professionals
+(D) Construction supervisors
+
+Questions 86-88 refer to the following talk.
+
+M-Au: Welcome to this morning’s seminar for freelance writers. Today we’ll be discussing strategies for negotiating
+contracts between you and your publisher. I know some people are still on their way, but another conference is scheduled
+to begin here at one o’clock. So let’s go over some administrative details. As you know, the parking fee was included in
+your registration, so I have passes for everyone. I’ll come around and hand those out now. Just show it to the attendant
+on your way out and you won’t be charged.
+
+86. Who most likely are the listeners?
+(A) Teachers
+(B) Lawyers
+(C) Writers
+(D) Publishers
+
+87. What does the speaker mean when he says, “another conference is scheduled to begin here at 1:00”?
+(A) He wants to start the session now.
+(B) He is recommending an event.
+(C) A presentation will need to be canceled.
+(D) The room will need to be cleaned.
+
+88. What will the speaker distribute to the listeners?
+(A) Parking passes
+(B) Training materials
+(C) A sign-up sheet
+(D) A conference schedule
+
+Questions 89-91 refer to the following talk.
+
+W-Am: OK, the next topic I want to discuss is staffing. First of all, the management team knows how hard you’ve all been
+working in the Information Technology department, and we want to say thank you. The company has grown a lot over the
+last year—we’ve doubled our number of contracts! Because of this, we’ve decided to hire five additional employees to
+help with the work load in our department. We recently posted the openings online, but uh, we’re hoping to fill these
+positions as soon as possible. So if you can recommend anyone who meets the qualifications, please contact me at your
+earliest convenience.
+
+89. What does the speaker say about the company?
+(A) It acquired additional contracts.
+(B) It launched a product.
+(C) It appointed a new president.
+(D) It started a charity fund.
+
+90. According to the speaker, what decision was recently made?
+(A) To move a company overseas
+(B) To remodel an office
+(C) To upgrade technology
+(D) To hire more staff
+
+91. What does the speaker ask the listeners to do?
+(A) Attend a workshop
+(B) Make recommendations
+(C) Sign a contract
+(D) Submit a list of questions
+
+Questions 92-94 refer to the following talk.
+
+M-Cn: Thanks for listening to Radio KVS. I want to remind all our listeners that our free summer concert series starts
+next week. The first show’ll feature legendary guitarist Dimitri Phillips, performing with his band, so this will be a
+big event! The performance is next Wednesday in Salsbury Park, beginning at seven, but make sure you get in line early
+for your free ticket. Attendees can bring in their own food and drink, but certain items are prohibited. For a full list
+of what is allowed in the park, check out the park department Web site. And if you can’t make this show, there will be
+many concerts throughout the summer.
+
+92. What is the talk mostly about?
+(A) A concert series
+(B) A music award
+(C) A television show
+(D) A guest speaker
+
+93. What does the speaker imply when he says, “this will be a big event”?
+(A) A review was positive.
+(B) A performer is very popular.
+(C) Tickets are sold out.
+(D) An event venue is too small.
+
+94. Why does the speaker suggest that listeners visit a Web site?
+(A) To read a promotional brochure
+(B) To access an event schedule
+(C) To pay for registration in advance
+(D) To check a list of approved items
+
+Questions 95-97 refer to the following talk and graphic.
+
+W-Am: Before we talk about our sales results from this year, let me say how pleased I am with the success that Susie’s
+Online Clothing Boutique has been having. When I started the business last year, I was not sure how well it would do,
+but the results show that we’ve exceeded our goal! Of course, there’s always room for improvement. We know our biggest
+rival is Fashion Plus. This chart compares features of the two companies. If we want to be competitive, we’ll have to
+offer all the same services. So let’s talk about what we can add to our services so that we can keep up with Fashion
+Plus.
+
+[Graphic]
+                     | Susie’s Boutique | Fashion Plus
+Low prices           | ✓                | ✓
+Free shipping        |                  | ✓
+Variety of styles    | ✓                | ✓
+Convenient Web site  | ✓                |
+
+95. What is the main topic of the meeting?
+(A) A magazine article
+(B) A company merger
+(C) Clothing trends
+(D) Sales results
+
+96. Who most likely is the speaker?
+(A) A shipping supervisor
+(B) A marketing consultant
+(C) A business owner
+(D) A fashion reporter
+
+97. Look at the graphic. What will the speaker most likely discuss next?
+(A) Reducing product prices
+(B) Not charging for shipping
+(C) Offering different styles
+(D) Changing a Web site
+
+Questions 98-100 refer to the following talk and graphic.
+
+M-Au: Welcome to the new employee orientation at Tockney Nature Center. We’re happy that you’ll be guiding our
+bird-watching tours! Behind me there’s a trail map of the Nature Center. We’ll be walking down trail two so I can show
+you some interesting spots to take visitors. You can use the other trails as well, except for this trail right here
+because there’s a family of bald eagles nesting nearby. For the first time, the Center’s collaborating with the state
+university on a research project about eagles. We’ve positioned a live camera on one tree there, and we don’t want
+anything to disturb the birds for the duration of the study.
+
+[Graphic]
+Tockney Nature Center
+[Map: four trails around the Visitor Center]
+Trail 4: top left, next to the Eagle Nest
+Trail 1: top, between the Eagle Nest and the Visitor Center
+Trail 2: right, next to the Visitor Center
+Trail 3: bottom left
+
+98. Who is the talk intended for?
+(A) Nature photographers
+(B) City officials
+(C) New park employees
+(D) University students
+
+99. Look at the graphic. Which trail is closed to visitors?
+(A) Trail 1
+(B) Trail 2
+(C) Trail 3
+(D) Trail 4
+
+100. What project is the Center participating in?
+(A) A series of seminars on wildlife conservation
+(B) A research study on a bird species
+(C) An annual clean-up day
+(D) A program to plant more trees
+
+ANSWER KEY
+
+  1 (A)    2 (A)    3 (D)    4 (C)    5 (B)
+  6 (D)    7 (B)    8 (A)    9 (A)   10 (B)
+ 11 (C)   12 (C)   13 (B)   14 (A)   15 (A)
+ 16 (C)   17 (C)   18 (B)   19 (C)   20 (A)
+ 21 (B)   22 (A)   23 (A)   24 (C)   25 (B)
+ 26 (C)   27 (B)   28 (A)   29 (C)   30 (B)
+ 31 (A)   32 (B)   33 (D)   34 (C)   35 (B)
+ 36 (D)   37 (D)   38 (D)   39 (B)   40 (A)
+ 41 (A)   42 (B)   43 (C)   44 (D)   45 (C)
+ 46 (A)   47 (C)   48 (B)   49 (B)   50 (A)
+ 51 (A)   52 (B)   53 (A)   54 (D)   55 (C)
+ 56 (B)   57 (D)   58 (C)   59 (D)   60 (A)
+ 61 (C)   62 (A)   63 (B)   64 (B)   65 (A)
+ 66 (D)   67 (C)   68 (B)   69 (A)   70 (C)
+ 71 (C)   72 (D)   73 (A)   74 (C)   75 (A)
+ 76 (D)   77 (B)   78 (A)   79 (D)   80 (B)
+ 81 (C)   82 (A)   83 (C)   84 (B)   85 (C)
+ 86 (C)   87 (A)   88 (A)   89 (A)   90 (D)
+ 91 (B)   92 (A)   93 (B)   94 (D)   95 (D)
+ 96 (C)   97 (B)   98 (C)   99 (D)  100 (B)

@@ -5,6 +5,7 @@
 ## Nguồn đã kiểm tra
 
 - [File TXT trong thư mục này](ETS2018.txt).
+- Đề Reading thứ 3 trong sách ETS 2018 (bản PDF “Phần đọc”, trang 57–84); tách từ file gộp 5 đề trước đây.
 - File có 1 khối PART 5 của Reading, nhưng không có phần hướng dẫn và các phương án Part 1.
 - Không tìm thấy audio, PDF/ảnh đề hoặc transcript Part 1 bổ sung trong workspace khi lập mục lục này.
 

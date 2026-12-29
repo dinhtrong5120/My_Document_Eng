@@ -5,10 +5,9 @@
 ## Nguồn đã kiểm tra
 
 - [File TXT trong thư mục này](ETS2018.txt).
-- File có 5 khối PART 5 của Reading, nhưng không có phần hướng dẫn và các phương án Part 1.
+- Đề Reading thứ 1 trong sách ETS 2018 (bản PDF “Phần đọc”, trang 1–28); tách từ file gộp 5 đề trước đây.
+- File có 1 khối PART 5 của Reading, nhưng không có phần hướng dẫn và các phương án Part 1.
 - Không tìm thấy audio, PDF/ảnh đề hoặc transcript Part 1 bổ sung trong workspace khi lập mục lục này.
-
-**Lưu ý mã test:** file này gộp nhiều đề Reading. Tên thư mục không đủ để xác nhận toàn bộ mã đề bên trong. Chưa tách hoặc tự đánh số lại các đề.
 
 ## Nội dung còn thiếu
 

@@ -21,8 +21,8 @@
 
 ## Ví dụ đã đối chiếu trong ETS 2018, đề số 2
 
-Các liên kết dưới đây trỏ tới file [ETS2018.txt](ETS_2018/TEST1/ETS2018.txt), nằm trong thư mục `TEST1`
-và chứa nhiều đề Reading.
+Các nhóm câu dưới đây nằm trong file [ETS2018.txt](ETS_2018/TEST2/ETS2018.txt) của thư mục `TEST2`.
+Lúc chỉnh sửa, đề này còn nằm trong file gộp 5 đề ở thư mục `TEST1`; nay mỗi đề đã tách thành một thư mục riêng.
 
 | Câu | Tài liệu | Đã sửa |
 | --- | --- | --- |

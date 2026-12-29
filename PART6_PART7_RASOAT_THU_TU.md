@@ -15,9 +15,8 @@ Không thêm nội dung tiếng Anh, không đoán đáp án và không sửa t�
 
 ## Các file đã sửa
 
-- ETS_2018/TEST1/ETS2018.txt
-- ETS_2018/TEST2/ETS2018.txt
-- ETS_2018/TEST3/ETS2018.txt
+- ETS_2017/TEST1/ETS2017.txt
+- ETS_2018/TEST1/ETS2018.txt (nay tách thành TEST1–TEST5)
 - ETS_2019/TEST1/ETS2019.txt
 - ETS_2020/TEST1/ETS2020.txt
 - ETS_2021/TEST1/ETS2021.txt
@@ -56,30 +55,27 @@ Các khối dưới đây có nhãn câu/lựa chọn không liền mạch hoặ
 Đây là danh sách cần đối chiếu bản gốc, không khẳng định tất cả đều thiếu nội dung.
 “Đề” là thứ tự Reading xuất hiện trong file gộp, không suy ra từ tên thư mục.
 
+- ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 169.
+- ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 172.
+- ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 186.
+- ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 191.
+- ETS_2017/TEST1/ETS2017.txt: đề 2, Part 7, nhóm bắt đầu 186.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 159.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 164.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 176.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 181.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 186.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 191.
+- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 196.
+- ETS_2017/TEST1/ETS2017.txt: đề 4, Part 6, nhóm bắt đầu 135.
+- ETS_2017/TEST1/ETS2017.txt: đề 4, Part 7, nhóm bắt đầu 155.
+- ETS_2017/TEST1/ETS2017.txt: đề 4, Part 7, nhóm bắt đầu 176.
+- ETS_2017/TEST1/ETS2017.txt: đề 5, Part 7, nhóm bắt đầu 176.
+- ETS_2017/TEST1/ETS2017.txt: đề 5, Part 7, nhóm bắt đầu 186.
 - ETS_2018/TEST1/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 176.
-- ETS_2018/TEST1/ETS2018.txt: đề 4, Part 6, nhóm bắt đầu 131.
-- ETS_2018/TEST1/ETS2018.txt: đề 4, Part 6, nhóm bắt đầu 143.
-- ETS_2018/TEST1/ETS2018.txt: đề 4, Part 7, nhóm bắt đầu 176.
-- ETS_2018/TEST2/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 169.
-- ETS_2018/TEST2/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 172.
-- ETS_2018/TEST2/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 186.
-- ETS_2018/TEST2/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 191.
-- ETS_2018/TEST2/ETS2018.txt: đề 2, Part 7, nhóm bắt đầu 186.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 159.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 164.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 176.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 181.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 186.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 191.
-- ETS_2018/TEST2/ETS2018.txt: đề 3, Part 7, nhóm bắt đầu 196.
-- ETS_2018/TEST2/ETS2018.txt: đề 4, Part 6, nhóm bắt đầu 135.
-- ETS_2018/TEST2/ETS2018.txt: đề 4, Part 7, nhóm bắt đầu 155.
-- ETS_2018/TEST2/ETS2018.txt: đề 4, Part 7, nhóm bắt đầu 176.
-- ETS_2018/TEST2/ETS2018.txt: đề 5, Part 7, nhóm bắt đầu 176.
-- ETS_2018/TEST2/ETS2018.txt: đề 5, Part 7, nhóm bắt đầu 186.
-- ETS_2018/TEST3/ETS2018.txt: đề 1, Part 6, nhóm bắt đầu 135.
-- ETS_2018/TEST3/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 149.
-- ETS_2018/TEST3/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 172.
+- ETS_2018/TEST4/ETS2018.txt: đề 1, Part 6, nhóm bắt đầu 131.
+- ETS_2018/TEST4/ETS2018.txt: đề 1, Part 6, nhóm bắt đầu 143.
+- ETS_2018/TEST4/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 176.
 - ETS_2019/TEST1/ETS2019.txt: đề 4, Part 7, nhóm bắt đầu 147.
 - ETS_2019/TEST1/ETS2019.txt: đề 8, Part 6, nhóm bắt đầu 131.
 - ETS_2019/TEST1/ETS2019.txt: đề 10, Part 7, nhóm bắt đầu 161.

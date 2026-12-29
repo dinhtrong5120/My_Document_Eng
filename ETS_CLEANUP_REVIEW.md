@@ -8,9 +8,8 @@ Không tự bổ sung câu, đáp án, thông tin mail hoặc sửa từ tiếng
 
 | File | Số đề Reading | Dòng thừa bỏ | Chỗ trống gắn số | Ghi chú |
 | --- | ---: | ---: | ---: | --- |
-| ETS_2018/TEST1/ETS2018.txt | 5 | 247 | 10 | Gộp 5 đề; giữ vị trí file gốc; Header mail rời cần đối chiếu; Số chỗ trống PART 6 chưa gắn được chắc chắn |
-| ETS_2018/TEST2/ETS2018.txt | 5 | 150 | 5 | Gộp 5 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
-| ETS_2018/TEST3/ETS2018.txt | 1 | 4 | 0 | Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2017/TEST1/ETS2017.txt | 5 | 150 | 5 | Gộp 5 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2018/TEST1–TEST5/ETS2018.txt | 5 | 247 | 10 | Lúc làm sạch là file gộp 5 đề, nay đã tách mỗi đề một thư mục; Header mail rời cần đối chiếu; Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2019/TEST1/ETS2019.txt | 10 | 320 | 34 | Gộp 10 đề; giữ vị trí file gốc; Header mail rời cần đối chiếu; Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2020/TEST1/ETS2020.txt | 10 | 386 | 39 | Gộp 10 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2021/TEST1/ETS2021.txt | 5 | 147 | 15 | Gộp 5 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
@@ -30,7 +29,7 @@ Không tự bổ sung câu, đáp án, thông tin mail hoặc sửa từ tiếng
 ## Cần đối chiếu nguồn
 
 - ETS2024/TEST5 trống; ETS2025/TEST1 chỉ có câu 32–100, không có transcript và Reading.
-- Các năm 2018–2022 có nhiều đề gộp trong một file. Không coi tên thư mục TEST1 hiện tại là bằng chứng file chỉ chứa một đề.
+- Các năm 2017–2022 có nhiều đề gộp trong một file. Không coi tên thư mục TEST1 hiện tại là bằng chứng file chỉ chứa một đề.
 - OCR hai cột có thể xen câu hỏi và lựa chọn (ví dụ ETS2019, đề thứ ba, câu 101/105); cần PDF/ảnh gốc để khôi phục thứ tự chính xác.
 - Bảng, lịch, hội thoại, địa chỉ và phần thân bài đọc được giữ xuống dòng để tránh ghép sai cấu trúc.
 - Header mail bị mất nhãn hoặc xáo trộn, chữ sai OCR, hình minh họa và chỗ trống bị mất nét chưa thể xác nhận chỉ từ TXT. Không suy đoán để lấp dữ liệu thiếu.

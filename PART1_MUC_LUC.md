@@ -1,6 +1,6 @@
 # Mục lục tài liệu học thuộc TOEIC Part 1
 
-Đã rà soát **28 thư mục chứa nguồn TXT, thuộc 8 năm từ 2018 đến 2025** trong workspace. **10 thư mục năm 2023 có transcript Part 1** và có tài liệu học riêng; **18 thư mục còn lại thiếu nguồn Part 1**, đã có file ghi rõ tình trạng. Một số thư mục năm 2018–2022 chứa nhiều đề Reading gộp, nên 28 là số thư mục nguồn, không phải số mã đề độc lập đã xác minh.
+Đã rà soát **31 thư mục chứa nguồn TXT, thuộc 9 năm từ 2017 đến 2025** trong workspace. **10 thư mục năm 2023 có transcript Part 1** và có tài liệu học riêng; **21 thư mục còn lại thiếu nguồn Part 1**, đã có file ghi rõ tình trạng. Một số thư mục năm 2017–2022 chứa nhiều đề Reading gộp, nên 31 là số thư mục nguồn, không phải số mã đề độc lập đã xác minh.
 
 Mỗi tài liệu học giữ câu tiếng Anh, bản dịch, cụm cần thuộc, phân loại, giải thích, cấu trúc dễ nhầm, giới từ/vị trí, bảng tra cứu theo câu và câu ví dụ riêng. TEST 1 ETS 2023 được giữ làm mẫu; các test mới có thêm giải thích riêng cho từng phương án. Không rút gọn các test sau thành danh sách từ vựng.
 
@@ -17,7 +17,8 @@ Mỗi tài liệu học giữ câu tiếng Anh, bản dịch, cụm cần thuộ
 
 | Năm | Thư mục nguồn | Có tài liệu học | Chưa có nguồn Part 1 |
 |---|---|---|---|
-| 2018 | 3 | 0 | 3 |
+| 2017 | 1 | 0 | 1 |
+| 2018 | 5 | 0 | 5 |
 | 2019 | 1 | 0 | 1 |
 | 2020 | 1 | 0 | 1 |
 | 2021 | 1 | 0 | 1 |
@@ -26,13 +27,21 @@ Mỗi tài liệu học giữ câu tiếng Anh, bản dịch, cụm cần thuộ
 | 2024 | 10 | 0 | 10 |
 | 2025 | 1 | 0 | 1 |
 
+## ETS 2017
+
+| Test hoặc thư mục nguồn | Tài liệu và trạng thái | Chi tiết |
+|---|---|---|
+| [TEST1](ETS_2017/TEST1/ETS2017.txt) | [Chưa có nguồn Part 1](ETS_2017/TEST1/PART1_HOC_THUOC.md) | Chỉ có Reading (5 khối PART 5); không có transcript Part 1. File gộp nhiều đề. |
+
 ## ETS 2018
 
 | Test hoặc thư mục nguồn | Tài liệu và trạng thái | Chi tiết |
 |---|---|---|
-| [TEST1](ETS_2018/TEST1/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST1/PART1_HOC_THUOC.md) | Chỉ có Reading (5 khối PART 5); không có transcript Part 1. File gộp nhiều đề. |
-| [TEST2](ETS_2018/TEST2/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST2/PART1_HOC_THUOC.md) | Chỉ có Reading (5 khối PART 5); không có transcript Part 1. File gộp nhiều đề. |
+| [TEST1](ETS_2018/TEST1/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST1/PART1_HOC_THUOC.md) | Chỉ có Reading (1 khối PART 5); không có transcript Part 1. |
+| [TEST2](ETS_2018/TEST2/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST2/PART1_HOC_THUOC.md) | Chỉ có Reading (1 khối PART 5); không có transcript Part 1. |
 | [TEST3](ETS_2018/TEST3/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST3/PART1_HOC_THUOC.md) | Chỉ có Reading (1 khối PART 5); không có transcript Part 1. |
+| [TEST4](ETS_2018/TEST4/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST4/PART1_HOC_THUOC.md) | Chỉ có Reading (1 khối PART 5); không có transcript Part 1. |
+| [TEST5](ETS_2018/TEST5/ETS2018.txt) | [Chưa có nguồn Part 1](ETS_2018/TEST5/PART1_HOC_THUOC.md) | Chỉ có Reading (1 khối PART 5); không có transcript Part 1. |
 
 ## ETS 2019
 
@@ -110,4 +119,4 @@ Tổng dự kiến cho 10 test × 6 câu × 4 phương án là **240 vị trí**
 
 ## Cách bổ sung các năm còn thiếu
 
-Đặt transcript/audio Part 1 đúng năm và đúng mã đề vào workspace, rồi dùng `$toeic-part1-study` cập nhật các file đang ghi thiếu nguồn. Với file Reading gộp nhiều đề, cần nguồn xác nhận mã đề để ghép đúng; không dùng tên thư mục để tự suy ra. Hiện không có dữ liệu Part 1 để soạn bài học cho các năm 2018–2022, 2024 và 2025.
+Đặt transcript/audio Part 1 đúng năm và đúng mã đề vào workspace, rồi dùng `$toeic-part1-study` cập nhật các file đang ghi thiếu nguồn. Với file Reading gộp nhiều đề, cần nguồn xác nhận mã đề để ghép đúng; không dùng tên thư mục để tự suy ra. Hiện không có dữ liệu Part 1 để soạn bài học cho các năm 2017–2022, 2024 và 2025.
