@@ -1,5 +1,5 @@
 TOEIC PART 1 - TẤT CẢ CÂU HỎI TRONG CÁC ĐỀ
-Nguồn: 77 đề (40 đề ETS, 37 đề sách khác). Trích nguyên văn từ các file script trong repo.
+Nguồn: 97 đề (50 đề ETS, 47 đề sách khác). Trích nguyên văn từ các file script trong repo (Succeed in TOEIC và ETS 2025: OCR từ bản scan, đã soát).
 
 ======================================================================
 ETS 2022 - TEST1   [ETS_2022/TEST1/SCRIPT_TEST1.txt]
@@ -1170,6 +1170,396 @@ ETS 2024 - TEST10   [ETS_2024/TEST10/SCRIPT_TEST10.txt]
 (B) An awning is shading a parking area.
 (C) Some signs are posted on a brick building.
 (D) Some furniture is propping open a door.
+
+======================================================================
+ETS 2025 - TEST1   [ETS_2025/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+1. W-Am
+(A) He's looking at a mobile phone.
+(B) He's boarding a train.
+(C) He's putting on his glasses.
+(D) He's placing his bag under a seat.
+
+2. M-Au
+(A) She's kneeling to check an oven.
+(B) She's washing some baking pans.
+(C) She's cutting a piece of bread.
+(D) She's sliding a tray into a rack.
+
+3. W-Br
+(A) Bricks are piled in the back of a truck.
+(B) A man is emptying a wheelbarrow.
+(C) Poles are being taken out of the ground.
+(D) A man is holding a power tool.
+
+4. M-Cn
+(A) The woman is hanging up an apron.
+(B) The man is pushing a shopping cart.
+(C) The man is entering a grocery store.
+(D) The woman is helping a customer.
+
+5. W-Am
+(A) A woman is strolling along the pier.
+(B) Tourists are posing for a photograph.
+(C) Some boats are docked in a harbor.
+(D) Some awnings extend over a canal.
+
+6. M-Cn
+(A) A fan is hanging from the ceiling.
+(B) Two chairs are positioned side by side.
+(C) A table has been moved next to a window.
+(D) A rug has been unrolled on the floor.
+
+======================================================================
+ETS 2025 - TEST2   [ETS_2025/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+1. M-Au
+(A) They're wiping off a desk.
+(B) They're examining a camera.
+(C) They're lifting a computer monitor.
+(D) They're holding some files.
+
+2. M-Cn
+(A) She's writing notes on a clipboard.
+(B) She's sliding open a glass door.
+(C) There are products stacked on shelves.
+(D) There are binders on a counter.
+
+3. W-Br
+(A) The men are on opposite sides of a table.
+(B) One of the men is wrapping a box in plastic.
+(C) The men are moving some shelving.
+(D) One of the men is unpacking some stationery supplies.
+
+4. M-Cn
+(A) Some people are gathered around a display.
+(B) Some people are standing behind a vehicle.
+(C) One of the people is searching through a suitcase.
+(D) One of the people is picking up a piece of furniture.
+
+5. M-Au
+(A) Some windows overlook a busy street.
+(B) Some cars are stopped at an intersection.
+(C) Some lines are being painted in a parking lot.
+(D) Some trees are growing by a building.
+
+6. W-Am
+(A) A framed picture is mounted on the wall.
+(B) Some books are scattered on a rug.
+(C) A bench is being placed on the floor.
+(D) Some light fixtures are being installed.
+
+======================================================================
+ETS 2025 - TEST3   [ETS_2025/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+1. M-Cn
+(A) She's entering a building.
+(B) She's holding a toolbox.
+(C) She's hammering a nail.
+(D) She's putting on a hard hat.
+
+2. W-Am
+(A) The man is pointing out a window.
+(B) The man is standing by a bridge.
+(C) The man is wiping off a surface.
+(D) The man is looking at his watch.
+
+3. W-Br
+(A) The woman is hanging up a note.
+(B) The man is staring at a computer.
+(C) The woman is reaching for a document.
+(D) The man is adjusting his glasses.
+
+4. M-Au
+(A) A presenter is writing on a whiteboard.
+(B) Some people are raising their hands.
+(C) Aman is leaning against a podium.
+(D) The audience is seated facing a screen.
+
+5. W-Br
+(A) Some people have gathered on a sidewalk.
+(B) A bus has stopped at a traffic light.
+(C) Some cars are being driven down the street.
+(D) The door to a building has been opened.
+
+6. M-Cn
+(A) A supermarket is crowded with shoppers.
+(B) Vegetables are growing in a garden.
+(C) Empty crates have been placed on shelves.
+(D) Some produce is displayed for sale.
+
+======================================================================
+ETS 2025 - TEST4   [ETS_2025/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+1. W-Br
+(A) She's putting on a pair of gloves.
+(B) She's harvesting some fruit.
+(C) She's holding a basket full of soil.
+(D) She's watering some plants.
+
+2. W-Am
+(A) The man is connecting some sound equipment.
+(B) The man is playing a musical instrument.
+(C) The man is adjusting his headphones.
+(D) The man is singing into a microphone.
+
+3. M-Au
+(A) Trees are being planted next to a waterway.
+(B) The people are using exercise machines.
+(C) There are skyscrapers in the distance.
+(D) The woman is reaching down to tie her shoe.
+
+4. W-Br
+(A) Some outdoor steps are being swept.
+(B) There are lamps on either side of a window.
+(C) Some window ledges are decorated with flowerpots.
+(D) Railings have been installed on a staircase.
+
+5. M-Cn
+(A) One of the women is carrying a handbag on her arm.
+(B) One of the women is pressing a button on the wall.
+(C) Some people are waiting for an elevator to arrive.
+(D) The man is showing his mobile phone to the women.
+
+6. M-Au
+(A) Some people are lining up at a ticketing machine.
+(B) Airline staff are greeting some passengers.
+(C) A flight attendant is gesturing toward some curtains.
+(D) Travelers are placing luggage in storage compartments.
+
+======================================================================
+ETS 2025 - TEST5   [ETS_2025/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+1. W-Am
+(A) He is delivering a package.
+(B) He is wrapping a container in paper.
+(C) He is looking into a cardboard box.
+(D) He is wiping off the surface of a kitchen table.
+
+2. W-Br
+(A) He is stacking items on a supermarket shelf.
+(B) He is placing some products into a bag.
+(C) He is holding the handle of a shopping cart.
+(D) He is labeling some merchandise with price tags.
+
+3. M-Cn
+(A) The man is plugging in a laptop.
+(B) The man is leaning against a wall.
+(C) One of the women is pointing at a binder.
+(D) One of the women is talking on a mobile phone.
+
+4. M-Au
+(A) A woman is rolling up a hose.
+(B) Some water has been left in a bucket.
+(C) A woman is digging up flowers from the ground.
+(D) Some bushes have been planted outdoors.
+
+5. M-Au
+(A) One of the workers is hanging up a lab coat.
+(B) One of the workers is operating some laboratory equipment.
+(C) One of the workers is unpacking a microscope.
+(D) One of the workers is filling a glass bottle with a liquid.
+
+6. W-Am
+(A) A waiting area is crowded with customers.
+(B) A television is mounted on the wall.
+(C) Some chairs are arranged in a circle.
+(D) Some windows are covered with curtains.
+
+======================================================================
+ETS 2025 - TEST6   [ETS_2025/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+1. W-Am
+(A) The woman is rinsing a paintbrush in a sink.
+(B) The woman is painting a picture on an easel.
+(C) The woman is visiting an art gallery.
+(D) The woman is holding a tube of paint.
+
+2. M-Cn
+(A) He's tying a cloth apron.
+(B) He's pouring beans into a coffee machine.
+(C) He's handing a beverage to a customer.
+(D) He's picking up an empty cup.
+
+3. W-Br
+(A) A food truck has been parked in a field.
+(B) A seating area has been set up outside.
+(C) Some people are waiting in tine to place orders.
+(D) There is a row of lampposts behind a building.
+
+4. M-Au
+(A) Some of the shoes are lined up on the floor.
+(B) Clothing has been folded and stacked.
+(C) A handbag has been left on top of a basket.
+(D) Hats are being stored on some shelves.
+
+5. W-Br
+(A) A moving van has been driven into a garage.
+(B) Boxes have been piled on a cart.
+(C) A sofa is being carried across a driveway.
+(D) Workers are unloading some packing materials.
+
+6. M-Cn
+(A) The woman is climbing a staircase in a bookstore.
+(B) The woman is adjusting the height of a stepladder.
+(C) Some display furniture has been placed by a window.
+(D) Some books are being removed from a backpack.
+
+======================================================================
+ETS 2025 - TEST7   [ETS_2025/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+1. M-Au
+(A) The man is carrying pieces of wood.
+(B) The man is charging a power tool.
+(C) The man is assembling some furniture.
+(D) The man is cleaning up a workshop.
+
+2. W-Br
+(A) Some people are gathered on a balcony.
+(B) Someone is polishing the sliding doors.
+(C) Some tree branches have been trimmed.
+(D) Some outdoor railings have been removed.
+
+3. M-Cn
+(A) One of the women is addressing a group.
+(B) The man is removing his jacket.
+(C) Some of the people are waiting in a line.
+(D) One of the women is plugging in a machine.
+
+4. W-Am
+(A) A wheel is being stored in a cabinet.
+(B) The man is sitting on a bench outdoors.
+(C) A tree has fallen across a bike path.
+(D) The man is inspecting a wheel.
+
+5. M-Au
+(A) Some artwork is hanging on a wall.
+(B) Reading materials have been left on a sofa.
+(C) Some windows are being installed.
+(D) Some potted plants have fallen on the floor.
+
+6. W-Br
+(A) There are some restaurant menus stacked in a pile.
+(B) There's an awning stretching over a walkway.
+(C) He is wiping his hands on his apron.
+(D) He's spraying water on the pavement.
+
+======================================================================
+ETS 2025 - TEST8   [ETS_2025/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+1. W-Br
+(A) He's glancing at a window.
+(B) He's reading a posted notice.
+(C) He's lifting a paper off of a printer.
+(D) He's pointing at a bulletin board.
+
+2. M-Au
+(A) The counter is covered with gardening tools.
+(B) Some potted plants are being watered.
+(C) Some baskets are lined up against the wall.
+(D) A floral arrangement is being assembled
+
+3. W-Am
+(A) The woman is walking past some storefronts.
+(B) The woman is crossing an intersection.
+(C) The woman is chaining her bicycle to a bench.
+(D) The woman is pushing a glass door.
+
+4. M-Cn
+(A) A hotel employee is assisting a guest.
+(B) Some luggage is being organized on a cart.
+(C) A light fixture has been suspended over a desk.
+(D) Some travelers are standing in front of an elevator.
+
+5. W-Br
+(A) One of the men is holding a kitchen knife.
+(B) One of the men is stacking bowls in a sink.
+(C) Food is being cooked on a stove.
+(D) They're sorting vegetables into containers.
+
+6. W-Am
+(A) A toolbox has been left open.
+(B) Rolls of fabric are propped against a wall.
+(C) Some power cords have been plugged in.
+(D) Machines have been set up at a construction site.
+
+======================================================================
+ETS 2025 - TEST9   [ETS_2025/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+1. M-Cn
+(A) She's getting into a vehicle.
+(B) She's clearing snow from a window.
+(C) She's bending down to pick up a scarf.
+(D) She's shoveling some snow.
+
+2. W-Br
+(A) They're carrying furniture into an office.
+(B) They're working at computers.
+(C) They're using vacuums to clean a carpet.
+(D) They're unpacking some cardboard boxes.
+
+3. M-Au
+(A) He's hanging up a pair of jeans.
+(B) He's reaching into a stack of clothing.
+(C) He's checking his appearance in a mirror.
+(D) He's placing a shopping basket on a shelf.
+
+4. W-Br
+(A) There are some lights on the wall being repaired.
+(B) There are traffic signs attached to the ceiling.
+(C) There are metal railings lining both sides of a road.
+(D) There is a pedestrian walkway in a tunnel.
+
+5. M-Au
+(A) One of the workers is laying some bricks.
+(B) One of the workers is pointing toward the roof.
+(C) The workers are positioned on ladders.
+(D) The workers are unloading some solar panels.
+
+6. W-Am
+(A) Cups and glasses have been arranged on a shelf.
+(B) A dinner table is set for a meal.
+(C) There is an appliance mounted on the wall.
+(D) Empty plates have been left on a counter.
+
+======================================================================
+ETS 2025 - TEST10   [ETS_2025/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+1. M-Cn
+(A) One of the men is sawing some boards.
+(B) One of the men is putting the lid on a bucket.
+(C) The men are laying a piece of flooring.
+(D) Some window glass is leaning against a wall.
+
+2. W-Br
+(A) She's switching off a machine.
+(B) She's cutting some fabric with scissors.
+(C) She's measuring a table.
+(D) She's making clothing in a workroom.
+
+3. M-Au
+(A) One of the women is using some medical equipment.
+(B) The women are across the desk from each other.
+(C) One of the women is taking a clipboard from a shelf.
+(D) The women are shaking hands.
+
+4. W-Am
+(A) Some loose papers are covering part of a keyboard.
+(B) A phone cord is being connected.
+(C) Some computer monitors are being repositioned.
+(D) A partition is set up next to a workstation.
+
+5. W-Br
+(A) The man is photographing a city skyline.
+(B) The woman is unfolding a tourist map.
+(C) The woman is gesturing toward some buildings.
+(D) The man is grasping the straps of his backpack.
+
+6. M-Cn
+(A) Some statues have been placed in a park.
+(B) A stone staircase has been built by a bridge.
+(C) A trash bin is being emptied.
+(D) Some decorations have been hung from trees.
 
 ======================================================================
 ETS 2027 - TEST1   [ETS_2027/TEST1/SCRIPT_TEST1.txt]
@@ -2801,6 +3191,724 @@ Rainbow TOEIC - TEST5   [Rainbow_TOEIC/TEST5/SCRIPT_TEST5.txt]
 (B) She’s clapping her hands.
 (C) She’s reading a book.
 (D) Some books are open.
+
+======================================================================
+Succeed in TOEIC - TEST1   [Succeed_in_TOEIC/TEST1/SCRIPT_TEST1.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your bo test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. by Choose the best answer A, B, C or D.
+EXAMPLE:
+Now listen to the four statements.
+You will hear:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement (D) best describes what you see in the picture. Therefore, you should choose answer (D).
+
+1.
+(A) A woman is giving birth.
+(B) A woman is touching her own stomach.
+(C) A woman is going to have a baby.
+(D) A pregnant woman is wearing sleeves.
+
+2.
+(A) There are candles centered on the table.
+(B) They are being served food.
+(C) They are on unusual seats.
+(D) They are in a bathroom.
+
+3.
+(A) They are pushing babies in strollers.
+(B) The babies are being carried.
+(C) They are walking on a sidewalk.
+(D) They are on a busy street.
+
+4.
+(A) He is gesturing.
+(B) She has something on her lap.
+(C) They are sitting next to each other.
+(D) He is listening to her.
+
+5.
+(A) He is dressed casually.
+(B) She is holding the microphone.
+(C) She is dressed formally.
+(D) She is addressing him.
+
+6.
+(A) The stepladder is not in use.
+(B) They are kneeling.
+(C) They are polishing a cabinet.
+(D) There is a hammer on the ground.
+
+7.
+(A) One man is pointing at another.
+(B) One man is referring to a plan.
+(C) Both men have their hands in their pockets.
+(D) One man is wearing a suit jacket.
+
+8.
+(A) A man is clapping.
+(B) A woman is holding a trophy.
+(C) They are in an auditorium.
+(D) A woman is clasping her hands together.
+
+9.
+(A) They are behind a counter.
+(B) He is wearing a vest.
+(C) She is wearing her hair down.
+(D) They are exiting the building.
+
+10.
+(A) He is being weighed.
+(B) She has a stethoscope around her neck.
+(C) A woman is on a scale.
+(D) He is assisting her.
+
+======================================================================
+Succeed in TOEIC - TEST2   [Succeed_in_TOEIC/TEST2/SCRIPT_TEST2.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+Now listen to the four statements.
+
+1.
+(A) They are applauding the speaker.
+(B) The speaker is gesturing with her hands.
+(C) The speaker is behind the podium.
+(D) They are looking away from the speaker.
+
+2.
+(A) The plane is taking off.
+(B) They are seated in an airplane.
+(C) The passengers are disembarking.
+(D) They are boarding from outside.
+
+3.
+(A) Both men are wearing ties.
+(B) The woman speaking is wearing glasses.
+(C) All the women are crossing their legs.
+(D) Two people are speaking at once.
+
+4.
+(A) Papers are scattered on the table.
+(B) They are seated across from each other.
+(C) They are all looking at the same document.
+(D) Notebooks are in a pile on the table.
+
+5.
+(A) He is saluting a flag.
+(B) He has something strapped on his shoulder.
+(C) She is not pleased with him.
+(D) She is avoiding eye contact.
+
+6.
+(A) One man is wearing jeans.
+(B) The woman is holding her bag.
+(C) The man wearing a vest has a beard.
+(D) The woman doesn't have a nametag.
+
+7.
+(A) She has glasses.
+(B) They are working at a computer.
+(C) He is not seated.
+(D) There is a stool between them.
+
+8.
+(A) A man is helping the woman in front.
+(B) The man in front is working with the woman.
+(C) The man in front is not typing at the moment.
+(D) There are two men seated in the front row.
+
+9.
+(A) They are ordering food.
+(B) She is glancing at his menu.
+(C) She is standing next to him.
+(D) She is eating a chip.
+
+10.
+(A) The man in shorts is kneeling on the ground.
+(B) The standing man is holding a tool.
+(C) The man with the tool is wearing a belt.
+(D) The smiling man is wearing a shirt.
+
+======================================================================
+Succeed in TOEIC - TEST3   [Succeed_in_TOEIC/TEST3/SCRIPT_TEST3.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+Now listen to the four statements.
+EXAMPLE:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement D best describes what you see in the picture. Therefore, you should choose answer D.
+
+1.
+(A) The men are acting.
+(B) One man is taking a photograph.
+(C) The man with the camera is pointing.
+(D) The man with the headset is laughing.
+
+2.
+(A) They are both wearing glasses.
+(B) A man is receiving an award.
+(C) A man is speaking into the microphone.
+(D) They are in a board meeting.
+
+3.
+(A) There is one woman in the front row.
+(B) There are no empty seats.
+(C) They are at the movie theater.
+(D) A man is speaking.
+
+4.
+(A) The patient is wearing a mask.
+(B) The doctor is explaining something.
+(C) The nurse is seated.
+(D) The doctor is writing at his desk.
+
+5.
+(A) They are boarding an airplane.
+(B) The airplane is taking off.
+(C) The airplane is grounded.
+(D) They are inside an airplane.
+
+6.
+(A) The two males are being interviewed.
+(B) The boy is wearing a t-shirt.
+(C) The man has one free hand.
+(D) The girl is holding a cool drink.
+
+7.
+(A) The man is waving.
+(B) The man is wearing sunglasses.
+(C) The woman is wearing a cap.
+(D) The woman is receiving a diploma.
+
+8.
+(A) They are sharing a meal.
+(B) The worker is behind the counter.
+(C) The customer is eating vegetables.
+(D) They are preparing food.
+
+9.
+(A) The floor is wooden.
+(B) The woman is getting a massage.
+(C) The man is wearing orange.
+(D) The curtains are closed.
+
+10.
+(A) The man is wearing a uniform.
+(B) The girls are in school.
+(C) The man is in the doorway.
+(D) The girls are wearing nametags.
+
+======================================================================
+Succeed in TOEIC - TEST4   [Succeed_in_TOEIC/TEST4/SCRIPT_TEST4.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+Now listen to the four statements.
+EXAMPLE:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement D best describes what you see in the picture. Therefore, you should choose answer D.
+
+1.
+(A) The blonde woman is writing a lab report.
+(B) The blonde woman is wearing a watch.
+(C) The blonde woman is teaching biology.
+(D) The blonde woman is wearing protective goggles.
+
+2.
+(A) The weather is warm.
+(B) They are fighting in a war.
+(C) They are promoting peace.
+(D) They are in the middle of the street.
+
+3.
+(A) There are two water bottles
+(B) The man is writing in green marker.
+(C) They are at separate tables.
+(D) The woman is asking a question.
+
+4.
+(A) A woman is wearing a backpack.
+(B) There are boxes on the table.
+(C) They each have a laptop.
+(D) There are flowers in a vase.
+
+5.
+(A) They are running in a group.
+(B) They are hiking in the woods.
+(C) They are wearing helmets.
+(D) They are in the street.
+
+6.
+(A) They have glasses full of juice.
+(B) They are acting professionally.
+(C) They each have a plate of food.
+(D) They have bibs around their necks.
+
+7.
+(A) A man and a woman are arguing.
+(B) Both men are wearing ties.
+(C) A woman is smiling.
+(D) A man has curly hair.
+
+8.
+(A) The woman is wearing a dress.
+(B) There is an iron on the woman's table.
+(C) The woman is measuring fabric.
+(D) There is a pile of clothes on the floor.
+
+9.
+(A) The man has one hand on the wheel.
+(B) The man has sunglasses on the top of his head.
+(C) The windows are shut.
+(D) There are two people in the car.
+
+10.
+(A) He is wearing a backpack.
+(B) He is standing upright.
+(C) He is posing for a picture.
+(D) He is in a photography studio.
+
+======================================================================
+Succeed in TOEIC - TEST5   [Succeed_in_TOEIC/TEST5/SCRIPT_TEST5.txt]
+======================================================================
+Now listen to the four statements.
+EXAMPLE:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement D best describes what you see in the picture. Therefore, you should choose answer D.
+
+1.
+(A) She is in her car.
+(B) She is writing a ticket.
+(C) She is opening the car door.
+(D) She is breaking the law.
+
+2.
+(A) She is talking to an individual.
+(B) She has long hair.
+(C) Her hands are on the podium.
+(D) There are three microphones.
+
+3.
+(A) The woman is sitting between the two men.
+(B) The man in the middle is drinking water.
+(C) The man on the right is speaking.
+(D) The woman's elbows are on the table.
+
+4.
+(A) The man's ears are covered.
+(B) The man is flying an airplane.
+(C) The man is looking toward the sky.
+(D) The man is in the open air.
+
+5.
+(A) The older man is wearing a robe.
+(B) The officers are arresting someone.
+(C) One man's hands are on his waist.
+(D) They are talking around a table.
+
+6.
+(A) The man in the suit is holding the book with both hands.
+(B) The woman is listening to the story.
+(C) The man in the middle is wearing a sweatshirt.
+(D) They are writing a children's story.
+
+7.
+(A) The animal is in a cage.
+(B) The child is frightened of the animal.
+(C) The woman is holding the child.
+(D) The child is reaching towards the animal.
+
+8.
+(A) It is light outside.
+(B) The car is not moving.
+(C) The women are out of the car.
+(D) A man is signaling to the car.
+
+9.
+(A) There is a window at the back of the room.
+(B) The market is not inside.
+(C) There is a small number of people in the building.
+(D) The items are displayed on a shelf.
+
+10.
+(A) The woman is handing cash to the cashier.
+(B) The woman is waiting in line.
+(C) The woman's jacket is buttoned.
+(D) The woman is at a hardware store.
+
+======================================================================
+Succeed in TOEIC - TEST6   [Succeed_in_TOEIC/TEST6/SCRIPT_TEST6.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+Now listen to the four statements.
+EXAMPLE:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement D best describes what you see in the picture. Therefore, you should choose answer D.
+
+1.
+(A) His feet are on his desk.
+(B) He is talking on the phone.
+(C) There are two plants on his desk.
+(D) He is turned away from the computer.
+
+2.
+(A) She's wearing a helmet.
+(B) She's wearing jeans.
+(C) She's on a busy road.
+(D) She's riding her bike at a fast pace.
+
+3.
+(A) They are on a motorboat.
+(B) The man in the back is wearing sun glasses.
+(C) There are a lot of rapids.
+(D) Only one man is currently paddling.
+
+4.
+(A) She is talking to the man with the beard.
+(B) She is wearing a necklace.
+(C) She is gesturing with her hands.
+(D) He is standing next to her.
+
+5.
+(A) They are both wearing ties over their T-shirts.
+(B) They are reading off a computer screen.
+(C) They are both holding papers.
+(D) One boy is laughing at the other.
+
+6.
+(A) The stage is crowded.
+(B) The seats are full of people.
+(C) There is a bright backdrop behind the speaker.
+(D) People are entering the auditorium.
+
+7.
+(A) The police officers are stopping a crime.
+(B) They are dressed in uniform.
+(C) They are arguing.
+(D) Only one is wearing a hat.
+
+8.
+(A) He is playing basketball.
+(B) He is very calm.
+(C) He is crossing his legs.
+(D) He is upset.
+
+9.
+(A) He is speaking into a microphone.
+(B) His jacket is unbuttoned.
+(C) Both his hands are full.
+(D) He is pointing.
+
+10.
+(A) Their backs are to the white board.
+(B) The man is wearing a jacket with his tie.
+(C) They are writing with chalk.
+(D) The woman is speaking to the man next to her.
+
+======================================================================
+Succeed in TOEIC - TEST7   [Succeed_in_TOEIC/TEST7/SCRIPT_TEST7.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+EXAMPLE:
+Now listen to the four statements.
+You will hear:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement (D) best describes what you see in the picture. Therefore, you should choose answer (D).
+
+1.
+(A) They are boarding.
+(B) They are disembarking.
+(C) They are traveling with luggage.
+(D) The train is moving.
+
+2.
+(A) They are singing.
+(B) Only one is wearing a T-shirt.
+(C) They are all playing guitars.
+(D) Two musicians are sharing a microphone.
+
+3.
+(A) His back is to the flags.
+(B) He is facing the flags.
+(C) He is in between the flags.
+(D) The flags are blocking him from view.
+
+4.
+(A) The car is moving quickly.
+(B) The cones have been knocked over.
+(C) The sirens on the top are bright.
+(D) The car appears to be stationary.
+
+5.
+(A) Glass is on a round table.
+(B) Both men with tools are wearing gloves.
+(C) The man with the hat is leaning forward.
+(D) They are all wearing protective goggles.
+
+6.
+(A) The seats are being filled.
+(B) He is alone on the plane.
+(C) He is seated.
+(D) He is carrying luggage.
+
+7.
+(A) The older woman's arms are crossed.
+(B) A girl is wearing a skirt.
+(C) A girl is holding a red briefcase.
+(D) They are having a formal discussion.
+
+8.
+(A) Only the women are singing.
+(B) Both women are wearing earrings.
+(C) The man is singing a solo.
+(D) This is a profile shot of the singers.
+
+9.
+(A) Both men are standing.
+(B) A man has hurt his elbow.
+(C) A man is treating an injury.
+(D) Both men are wearing shorts.
+
+10.
+(A) The waiter has appetizers on his tray.
+(B) A woman is wearing a headscarf.
+(C) The women are across from one another.
+(D) The waiter is pouring drinks.
+
+======================================================================
+Succeed in TOEIC - TEST8   [Succeed_in_TOEIC/TEST8/SCRIPT_TEST8.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+EXAMPLE:
+Now listen to the four statements.
+You will hear:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement (D) best describes what you see in the picture. Therefore, you should choose answer (D).
+
+1.
+(A) The men are in uniform.
+(B) Neither is wearing a hat.
+(C) They are entering the car.
+(D) They are standing by the car's rear.
+
+2.
+(A) She's sitting on the porch.
+(B) She's reading on the couch.
+(C) She's barefoot.
+(D) She's wearing a sweatshirt.
+
+3.
+(A) The trombone player is playing.
+(B) The saxophone player is wearing a dress.
+(C) Some people are resting their instruments on their laps.
+(D) The band conductor is visible.
+
+4.
+(A) They are reading books,
+(B) They have sunglasses on their heads.
+(C) They are wearing sandals.
+(D) They are sitting in the same manner.
+
+5.
+(A) Only one is not wearing an orange helmet.
+(B) They are in an old, dilapidated house.
+(C) The house is not finished being built.
+(D) Some have tools.
+
+6.
+(A) He is looking up at the women.
+(B) He has one hand in his pocket.
+(C) He is bending down towards the women.
+(D) He is holding a bottle of soda.
+
+7.
+(A) The two men on the right-hand side are holding papers.
+(B) They are all looking at the bald man.
+(C) Two men have beverages.
+(D) The men with the beards also have glasses.
+
+8.
+(A) They are at a podium.
+(B) One man is wearing a headdress.
+(C) Their hands are at their sides.
+(D) They are wearing matching robes.
+
+9.
+(A) There is a fire in the fireplace.
+(B) She is reading to children.
+(C) Only the children are on the floor.
+(D) The door is partially open.
+
+10.
+(A) She is balancing her checkbook.
+(B) She is having soda with her meal.
+(C) She is spending money.
+(D) She is grasping dollar bills.
+
+======================================================================
+Succeed in TOEIC - TEST9   [Succeed_in_TOEIC/TEST9/SCRIPT_TEST9.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what the speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+EXAMPLE:
+Now listen to the four statements.
+You will hear:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement (D) best describes what you see in the picture. Therefore, you should choose answer (D).
+
+1.
+(A) They are fixing their car.
+(B) They are having a picnic.
+(C) They are sitting next to each other.
+(D) The table is round.
+
+2.
+(A) There is a traffic jam.
+(B) He has parked his car.
+(C) The car has been in a crash.
+(D) He is leaving the parking lot.
+
+3.
+(A) The people are getting on the ferry boat.
+(B) The sea is calm.
+(C) The ferry boat is sinking.
+(D) There is a storm at sea.
+
+4.
+(A) He can't swim.
+(B) He's sunbathing.
+(C) He has fallen in the water.
+(D) He's in the open air.
+
+5.
+(A) He's reading the contract.
+(B) He's bought a newspaper.
+(C) He's mailing a letter.
+(D) He's written a book.
+
+6.
+(A) They are cycling up the big hill.
+(B) They are on different motorcycles.
+(C) The police officer is stopping them.
+(D) They are wearing helmets.
+
+7.
+(A) The car is by the sidewalk.
+(B) The car has hit the tree.
+(C) It is a beautiful forest.
+(D) She is getting into the car.
+
+8.
+(A) They are sitting opposite each other.
+(B) She has lost her glasses.
+(C) They are looking at the same thing.
+(D) He is wearing a suit.
+
+9.
+(A) He has fallen asleep.
+(B) He is with his friends.
+(C) He is cutting the grass.
+(D) He is relaxing.
+
+10.
+(A) He is working hard.
+(B) He is selling potatoes.
+(C) There are a lot of people working together.
+(D) His car is stuck.
+
+======================================================================
+Succeed in TOEIC - TEST10   [Succeed_in_TOEIC/TEST10/SCRIPT_TEST10.txt]
+======================================================================
+Directions: For each question, you will see a picture and you will hear four short statements. The statements will be spoken just one time. They will not be printed in your test book so you must listen carefully to understand what thé speaker says. When you hear the four statements, look at the picture and choose the statement that best describes what you see in the picture. Choose the best answer A, B, C or D.
+EXAMPLE:
+Now listen to the four statements.
+You will hear:
+(A) He is on the phone.
+(B) She is driving the car.
+(C) She is typing on the computer.
+(D) He is sitting next to her.
+Statement (D) best describes what you see in the picture. Therefore, you should choose answer (D).
+
+1.
+(A) A lot of the men aren't working.
+(B) All the men are involved in the work.
+(C) They have finished their work.
+(D) They will start working soon.
+
+2.
+(A) He's working on the roof.
+(B) He is climbing a ladder.
+(C) He is sunbathing.
+(D) He is throwing a ball.
+
+3.
+(A) He's talking in a phone booth.
+(B) He's fixing his car.
+(C) He's drawing a map.
+(D) He's leaning on his car.
+
+4.
+(A) He is buying some bread.
+(B) He's cooking the dinner.
+(C) He works in a bakery.
+(D) He's eating some bread.
+
+5.
+(A) He's facing the crowd.
+(B) The crowd is aggressive.
+(C) He's ready for action.
+(D) He's firing his gun.
+
+6.
+(A) They are at a market.
+(B) They are in a restaurant.
+(C) They are on a farm
+(D) They are growing vegetables.
+
+7.
+(A) All the children are holding hands.
+(B) The children are in the street.
+(C) The children are walking away.
+(D) The children are sitting down.
+
+8.
+(A) They are fishing.
+(B) They are buying their lunch.
+(C) They are getting out of the river.
+(D) They are eating by the river.
+
+9.
+(A) She is riding a horse.
+(B) She is running in the park.
+(C) She is cycling on the grass.
+(D) She has fallen off her bike.
+
+10.
+(A) They are feeding the birds.
+(B) The birds are flying away.
+(C) They are chasing the birds.
+(D) She is feeding the baby.
 
 ======================================================================
 Tomato TOEIC Compact Part 1 2 - TEST1   [Tomato_TOEIC_Compact_Part_1_2/TEST1/SCRIPT_TEST1.txt]
