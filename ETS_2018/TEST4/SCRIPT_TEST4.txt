@@ -417,7 +417,7 @@ W-Br: Thanks for checking on that. But ... do you think we could wait to replace
 tight schedule here at the factory for the next couple of weeks—a lot of orders are being shipped out.
 
 M-Au: The top layer of rubber is wearing thin in several places, so I think we’d better take care of it today. It
-shouldn’t take long, though. I’m pretty sure I’ll only need an hour to put a new belt on the machine. 11-2 MI,
+shouldn’t take long, though. I’m pretty sure I’ll only need an hour to put a new belt on the machine.
 
 50. What does the man say he recently did?
 (A) Placed an order
@@ -502,7 +502,7 @@ you a copy. You’ll have plenty of time to review it in advance of the conferen
 
 Questions 59-61 refer to the following conversation.
 
-M-Au: Bruce Koplow here for KORF radio. Joining me today is economist Janine Kang, author of Best Practices in
+M-Au: Bruce Koplow here for KQRF radio. Joining me today is economist Janine Kang, author of Best Practices in
 Investing. So Janine ... tell us about your book.
 
 W-Am: Sure. I wrote it to help investors with little experience understand how to manage their finances.
@@ -745,7 +745,7 @@ it’s a busy time of year. There’s really nothing we can do, so please ask cu
 (D) Clothing
 
 81. Why have store displays been rearranged?
-(A) To prepare for-renovations
+(A) To prepare for renovations
 (B) To promote some new products
 (C) To make space for discounted stock
 (D) To make popular items more accessible

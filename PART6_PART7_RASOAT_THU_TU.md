@@ -15,12 +15,12 @@ Không thêm nội dung tiếng Anh, không đoán đáp án và không sửa t�
 
 ## Các file đã sửa
 
-- ETS_2017/TEST1/ETS2017.txt
+- ETS_2017/TEST1/ETS2017.txt (nay tách thành TEST1–TEST5)
 - ETS_2018/TEST1/ETS2018.txt (nay tách thành TEST1–TEST5)
-- ETS_2019/TEST1/ETS2019.txt
-- ETS_2020/TEST1/ETS2020.txt
-- ETS_2021/TEST1/ETS2021.txt
-- ETS_2022/TEST1/ETS2022.txt
+- ETS_2019/TEST1/ETS2019.txt (nay tách thành TEST1–TEST10)
+- ETS_2020/TEST1/ETS2020.txt (nay tách thành TEST1–TEST10)
+- ETS_2021/TEST1/ETS2021.txt (nay tách thành TEST1–TEST5)
+- ETS_2022/TEST1/ETS2022.txt (nay tách thành TEST1–TEST10)
 - ETS_2023/TEST1/ETS2023.txt
 - ETS_2023/TEST6/ETS2023.txt
 - ETS_2024/TEST1/ETS2024.txt
@@ -59,52 +59,52 @@ Các khối dưới đây có nhãn câu/lựa chọn không liền mạch hoặ
 - ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 172.
 - ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 186.
 - ETS_2017/TEST1/ETS2017.txt: đề 1, Part 7, nhóm bắt đầu 191.
-- ETS_2017/TEST1/ETS2017.txt: đề 2, Part 7, nhóm bắt đầu 186.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 159.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 164.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 176.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 181.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 186.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 191.
-- ETS_2017/TEST1/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 196.
-- ETS_2017/TEST1/ETS2017.txt: đề 4, Part 6, nhóm bắt đầu 135.
-- ETS_2017/TEST1/ETS2017.txt: đề 4, Part 7, nhóm bắt đầu 155.
-- ETS_2017/TEST1/ETS2017.txt: đề 4, Part 7, nhóm bắt đầu 176.
-- ETS_2017/TEST1/ETS2017.txt: đề 5, Part 7, nhóm bắt đầu 176.
-- ETS_2017/TEST1/ETS2017.txt: đề 5, Part 7, nhóm bắt đầu 186.
+- ETS_2017/TEST2/ETS2017.txt: đề 2, Part 7, nhóm bắt đầu 186.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 159.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 164.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 176.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 181.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 186.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 191.
+- ETS_2017/TEST3/ETS2017.txt: đề 3, Part 7, nhóm bắt đầu 196.
+- ETS_2017/TEST4/ETS2017.txt: đề 4, Part 6, nhóm bắt đầu 135.
+- ETS_2017/TEST4/ETS2017.txt: đề 4, Part 7, nhóm bắt đầu 155.
+- ETS_2017/TEST4/ETS2017.txt: đề 4, Part 7, nhóm bắt đầu 176.
+- ETS_2017/TEST5/ETS2017.txt: đề 5, Part 7, nhóm bắt đầu 176.
+- ETS_2017/TEST5/ETS2017.txt: đề 5, Part 7, nhóm bắt đầu 186.
 - ETS_2018/TEST1/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 176.
 - ETS_2018/TEST4/ETS2018.txt: đề 1, Part 6, nhóm bắt đầu 131.
 - ETS_2018/TEST4/ETS2018.txt: đề 1, Part 6, nhóm bắt đầu 143.
 - ETS_2018/TEST4/ETS2018.txt: đề 1, Part 7, nhóm bắt đầu 176.
-- ETS_2019/TEST1/ETS2019.txt: đề 4, Part 7, nhóm bắt đầu 147.
-- ETS_2019/TEST1/ETS2019.txt: đề 8, Part 6, nhóm bắt đầu 131.
-- ETS_2019/TEST1/ETS2019.txt: đề 10, Part 7, nhóm bắt đầu 161.
-- ETS_2020/TEST1/ETS2020.txt: đề 2, Part 7, nhóm bắt đầu 147.
-- ETS_2020/TEST1/ETS2020.txt: đề 3, Part 7, nhóm bắt đầu 164.
-- ETS_2020/TEST1/ETS2020.txt: đề 3, Part 7, nhóm bắt đầu 168.
-- ETS_2020/TEST1/ETS2020.txt: đề 4, Part 7, nhóm bắt đầu 164.
-- ETS_2020/TEST1/ETS2020.txt: đề 4, Part 7, nhóm bắt đầu 176.
-- ETS_2020/TEST1/ETS2020.txt: đề 5, Part 7, nhóm bắt đầu 158.
-- ETS_2020/TEST1/ETS2020.txt: đề 6, Part 7, nhóm bắt đầu 153.
-- ETS_2020/TEST1/ETS2020.txt: đề 7, Part 7, nhóm bắt đầu 159.
-- ETS_2020/TEST1/ETS2020.txt: đề 8, Part 7, nhóm bắt đầu 172.
-- ETS_2020/TEST1/ETS2020.txt: đề 9, Part 7, nhóm bắt đầu 196.
+- ETS_2019/TEST4/ETS2019.txt: đề 4, Part 7, nhóm bắt đầu 147.
+- ETS_2019/TEST8/ETS2019.txt: đề 8, Part 6, nhóm bắt đầu 131.
+- ETS_2019/TEST10/ETS2019.txt: đề 10, Part 7, nhóm bắt đầu 161.
+- ETS_2020/TEST2/ETS2020.txt: đề 2, Part 7, nhóm bắt đầu 147.
+- ETS_2020/TEST3/ETS2020.txt: đề 3, Part 7, nhóm bắt đầu 164.
+- ETS_2020/TEST3/ETS2020.txt: đề 3, Part 7, nhóm bắt đầu 168.
+- ETS_2020/TEST4/ETS2020.txt: đề 4, Part 7, nhóm bắt đầu 164.
+- ETS_2020/TEST4/ETS2020.txt: đề 4, Part 7, nhóm bắt đầu 176.
+- ETS_2020/TEST5/ETS2020.txt: đề 5, Part 7, nhóm bắt đầu 158.
+- ETS_2020/TEST6/ETS2020.txt: đề 6, Part 7, nhóm bắt đầu 153.
+- ETS_2020/TEST7/ETS2020.txt: đề 7, Part 7, nhóm bắt đầu 159.
+- ETS_2020/TEST8/ETS2020.txt: đề 8, Part 7, nhóm bắt đầu 172.
+- ETS_2020/TEST9/ETS2020.txt: đề 9, Part 7, nhóm bắt đầu 196.
 - ETS_2021/TEST1/ETS2021.txt: đề 1, Part 6, nhóm bắt đầu 131.
 - ETS_2021/TEST1/ETS2021.txt: đề 1, Part 7, nhóm bắt đầu 172.
-- ETS_2021/TEST1/ETS2021.txt: đề 3, Part 7, nhóm bắt đầu 153.
+- ETS_2021/TEST3/ETS2021.txt: đề 3, Part 7, nhóm bắt đầu 153.
 - ETS_2022/TEST1/ETS2022.txt: đề 1, Part 7, nhóm bắt đầu 153.
 - ETS_2022/TEST1/ETS2022.txt: đề 1, Part 7, nhóm bắt đầu 191.
-- ETS_2022/TEST1/ETS2022.txt: đề 3, Part 7, nhóm bắt đầu 164.
-- ETS_2022/TEST1/ETS2022.txt: đề 5, Part 7, nhóm bắt đầu 159.
-- ETS_2022/TEST1/ETS2022.txt: đề 7, Part 7, nhóm bắt đầu 155.
-- ETS_2022/TEST1/ETS2022.txt: đề 7, Part 7, nhóm bắt đầu 164.
-- ETS_2022/TEST1/ETS2022.txt: đề 7, Part 7, nhóm bắt đầu 191.
-- ETS_2022/TEST1/ETS2022.txt: đề 8, Part 6, nhóm bắt đầu 139.
-- ETS_2022/TEST1/ETS2022.txt: đề 8, Part 7, nhóm bắt đầu 158.
-- ETS_2022/TEST1/ETS2022.txt: đề 9, Part 7, nhóm bắt đầu 153.
-- ETS_2022/TEST1/ETS2022.txt: đề 9, Part 7, nhóm bắt đầu 161.
-- ETS_2022/TEST1/ETS2022.txt: đề 10, Part 6, nhóm bắt đầu 139.
-- ETS_2022/TEST1/ETS2022.txt: đề 10, Part 7, nhóm bắt đầu 155.
+- ETS_2022/TEST3/ETS2022.txt: đề 3, Part 7, nhóm bắt đầu 164.
+- ETS_2022/TEST5/ETS2022.txt: đề 5, Part 7, nhóm bắt đầu 159.
+- ETS_2022/TEST7/ETS2022.txt: đề 7, Part 7, nhóm bắt đầu 155.
+- ETS_2022/TEST7/ETS2022.txt: đề 7, Part 7, nhóm bắt đầu 164.
+- ETS_2022/TEST7/ETS2022.txt: đề 7, Part 7, nhóm bắt đầu 191.
+- ETS_2022/TEST8/ETS2022.txt: đề 8, Part 6, nhóm bắt đầu 139.
+- ETS_2022/TEST8/ETS2022.txt: đề 8, Part 7, nhóm bắt đầu 158.
+- ETS_2022/TEST9/ETS2022.txt: đề 9, Part 7, nhóm bắt đầu 153.
+- ETS_2022/TEST9/ETS2022.txt: đề 9, Part 7, nhóm bắt đầu 161.
+- ETS_2022/TEST10/ETS2022.txt: đề 10, Part 6, nhóm bắt đầu 139.
+- ETS_2022/TEST10/ETS2022.txt: đề 10, Part 7, nhóm bắt đầu 155.
 - ETS_2023/TEST10/ETS2023.txt: đề 1, Part 7, nhóm bắt đầu 158.
 - ETS_2023/TEST10/ETS2023.txt: đề 1, Part 7, nhóm bắt đầu 164.
 - ETS_2023/TEST10/ETS2023.txt: đề 1, Part 7, nhóm bắt đầu 196.

@@ -20,7 +20,7 @@ PART 1
 (C) A man is speaking to a group of people.
 (D) A woman is raising her hand.
 
-4. W-Br
+4. W-Am
 (A) Stones are rolling down a hill.
 (B) Some jewelry is on display.
 (C) A man is climbing some stairs.
@@ -314,7 +314,7 @@ M-Au: Hi, welcome to Royal Stationery. How may I help you?
 W-Am: Well, I was wondering if you could help me find something. I have to mail some photographs, so I need some large
 envelopes that won’t bend.
 
-M-Au: Hmm...l’m not sure if we have those here. Let me ask my colleague... Hey, Omar, do you know if we have card-stock
+M-Au: Hmm...I’m not sure if we have those here. Let me ask my colleague... Hey, Omar, do you know if we have card-stock
 envelopes?
 
 M-Cn: Yeah, we do, just not on this floor. Let me show you. Follow me, please.
@@ -628,7 +628,7 @@ share larger than Bowlton’s.
 
 M-Au: That’s right. I think acquiring the company would be the right move.
 
-W-Am: Well, now that I’m reading the report, I’m not sure....l see that Yantz’s profits went down last quarter—maybe it
+W-Am: Well, now that I’m reading the report, I’m not sure....I see that Yantz’s profits went down last quarter—maybe it
 isn’t such a good idea.
 
 [Graphic]
@@ -861,7 +861,7 @@ making a copy of your photo ID card? The copy machine is right over here.
 (C) He is pointing out that the office will close soon.
 (D) He recommends that a project date be extended.
 
-94. What does the speaker ask the listeners to t
+94. What does the speaker ask the listeners to do?
 (A) Submit their résumés
 (B) Confirm their contact information
 (C) Make a copy of their identification

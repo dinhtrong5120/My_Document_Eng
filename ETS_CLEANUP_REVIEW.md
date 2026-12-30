@@ -4,16 +4,16 @@ ETS2023 là mẫu tham chiếu và được giữ nguyên. Công cụ: `python3 
 
 Đã thống nhất UTF-8/LF, khoảng trắng và độ dài dấu trống; tách tiêu đề/số câu bị dính; nối câu hỏi và lựa chọn xuống dòng; bỏ footer chuyển trang và nhãn TEST; chuyển số dưới chỗ trống PART 6 thành `(131) -------` khi xác định duy nhất một vị trí; tách nhóm bài bằng dòng trống.
 
-Không tự bổ sung câu, đáp án, thông tin mail hoặc sửa từ tiếng Anh chưa có căn cứ. Giữ file gộp tại vị trí cũ vì chưa đủ bằng chứng về mã đề/phiên bản để tách và đánh số lại an toàn. Số đề dưới đây được đếm theo PART 5.
+Không tự bổ sung câu, đáp án, thông tin mail hoặc sửa từ tiếng Anh chưa có căn cứ. Các file gộp năm 2017–2022 nay đã tách theo tiêu đề TEST có trong file, mỗi đề một thư mục. Số đề dưới đây được đếm theo PART 5.
 
 | File | Số đề Reading | Dòng thừa bỏ | Chỗ trống gắn số | Ghi chú |
 | --- | ---: | ---: | ---: | --- |
-| ETS_2017/TEST1/ETS2017.txt | 5 | 150 | 5 | Gộp 5 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2017/TEST1–TEST5/ETS2017.txt | 5 | 150 | 5 | Lúc làm sạch là file gộp 5 đề, nay đã tách mỗi đề một thư mục; Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2018/TEST1–TEST5/ETS2018.txt | 5 | 247 | 10 | Lúc làm sạch là file gộp 5 đề, nay đã tách mỗi đề một thư mục; Header mail rời cần đối chiếu; Số chỗ trống PART 6 chưa gắn được chắc chắn |
-| ETS_2019/TEST1/ETS2019.txt | 10 | 320 | 34 | Gộp 10 đề; giữ vị trí file gốc; Header mail rời cần đối chiếu; Số chỗ trống PART 6 chưa gắn được chắc chắn |
-| ETS_2020/TEST1/ETS2020.txt | 10 | 386 | 39 | Gộp 10 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
-| ETS_2021/TEST1/ETS2021.txt | 5 | 147 | 15 | Gộp 5 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
-| ETS_2022/TEST1/ETS2022.txt | 10 | 393 | 35 | Gộp 10 đề; giữ vị trí file gốc; Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2019/TEST1–TEST10/ETS2019.txt | 10 | 320 | 34 | Lúc làm sạch là file gộp 10 đề, nay đã tách mỗi đề một thư mục; Header mail rời cần đối chiếu; Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2020/TEST1–TEST10/ETS2020.txt | 10 | 386 | 39 | Lúc làm sạch là file gộp 10 đề, nay đã tách mỗi đề một thư mục; Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2021/TEST1–TEST5/ETS2021.txt | 5 | 147 | 15 | Lúc làm sạch là file gộp 5 đề, nay đã tách mỗi đề một thư mục; Số chỗ trống PART 6 chưa gắn được chắc chắn |
+| ETS_2022/TEST1–TEST10/ETS2022.txt | 10 | 393 | 35 | Lúc làm sạch là file gộp 10 đề, nay đã tách mỗi đề một thư mục; Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2024/TEST1/ETS2024.txt | 1 | 44 | 14 | Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2024/TEST10/ETS2024.txt | 1 | 33 | 10 | Số chỗ trống PART 6 chưa gắn được chắc chắn |
 | ETS_2024/TEST2/ETS2024.txt | 1 | 7 | 6 | Số chỗ trống PART 6 chưa gắn được chắc chắn |
@@ -29,7 +29,6 @@ Không tự bổ sung câu, đáp án, thông tin mail hoặc sửa từ tiếng
 ## Cần đối chiếu nguồn
 
 - ETS2024/TEST5 trống; ETS2025/TEST1 chỉ có câu 32–100, không có transcript và Reading.
-- Các năm 2017–2022 có nhiều đề gộp trong một file. Không coi tên thư mục TEST1 hiện tại là bằng chứng file chỉ chứa một đề.
 - OCR hai cột có thể xen câu hỏi và lựa chọn (ví dụ ETS2019, đề thứ ba, câu 101/105); cần PDF/ảnh gốc để khôi phục thứ tự chính xác.
 - Bảng, lịch, hội thoại, địa chỉ và phần thân bài đọc được giữ xuống dòng để tránh ghép sai cấu trúc.
 - Header mail bị mất nhãn hoặc xáo trộn, chữ sai OCR, hình minh họa và chỗ trống bị mất nét chưa thể xác nhận chỉ từ TXT. Không suy đoán để lấp dữ liệu thiếu.
