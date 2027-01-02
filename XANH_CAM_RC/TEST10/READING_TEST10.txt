@@ -1,16 +1,18 @@
 XANH CAM TOEIC RC - TEST 10 - READING
 
 READING TEST
+
 In the Reading test, you will read a variety of texts and answer several different types of reading
-comprehension questions. The entire Reading test will last 75 minutes. There are three parts, and
-directions are given for each part. You are encouraged to answer as many questions as possible within
-the time allowed.
+comprehension questions. The entire Reading test will last 75 minutes. There are three parts, and directions
+are given for each part. You are encouraged to answer as many questions as possible within the time allowed.
+
 You must mark your answers on the separate answer sheet. Do not write your answers in your test book.
 
 PART 5
-Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given
-below each sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C),
-or (D) on your answer sheet.
+
+Directions: A word or phrase is missing in each of the sentences below. Four answer choices are given below
+each sentence. Select the best answer to complete the sentence. Then mark the letter (A), (B), (C), or (D) on
+your answer sheet.
 
 101. Ms. Floyd will ------- the information to all of her employees.
 (A) forwarded
@@ -21,7 +23,7 @@ or (D) on your answer sheet.
 102. ------- the recent economic crisis, Richland Manufacturing has increased its workforce by 15 percent.
 (A) About
 (B) Instead
-(C) very
+(C) Very
 (D) Despite
 
 103. The HR department will throw a party to ------- Ariel Pacheco, the new chief financial officer.
@@ -30,35 +32,35 @@ or (D) on your answer sheet.
 (C) transfer
 (D) retire
 
-104. Switzerland’s most ------- chocolatier will soon be expanding into Germany.
+104. Switzerland's most ------- chocolatier will soon be expanding into Germany.
 (A) popularity
 (B) popularly
 (C) popular
 (D) popularize
 
-105. The ------- of discount chain stores to the Akron Mall can bring in more low-budget shoppers.
+105. Norman Technologies' sales ------- in the last quarter even though it introduced a new product.
+(A) fall
+(B) falls
+(C) fell
+(D) fallen
+
+106. The ------- of discount chain stores to the Akron Mall can bring in more low-budget shoppers.
 (A) addition
 (B) vendor
 (C) service
 (D) position
 
-106. Mr. Cohen is conducting a survey to see if more serving staff members should -------.
+107. Mr. Cohen is conducting a survey to see if more serving staff members should -------.
 (A) have hired
 (B) be hiring
 (C) hire
 (D) be hired
 
-107. When returning books ------- library hours, please use the book drop box near the entrance.
+108. When returning books ------- of library hours, please use the book drop box near the entrance.
 (A) across
 (B) outside
 (C) until
 (D) except
-
-108. Norman Technologies’ sales ------- in the last quarter even though it introduced a new product.
-(A) fail
-(B) falls
-(C) fell
-(D) fallen
 
 109. ------- customers are encouraged to join a membership of Ramsey Sporting for extra rewards points.
 (A) Frequent
@@ -66,33 +68,34 @@ or (D) on your answer sheet.
 (C) Repeated
 (D) Quick
 
-110. The ideal candidate for this job would ------- have extensive experience in marketing.
+110. The ideal candidate for this job ------- would have extensive experience in marketing.
 (A) open
 (B) opened
 (C) opens
 (D) opening
 
-111. Don’t forget to confirm the shipping address ------- filing a new contract.
+111. Don't forget to confirm the shipping address ------- filing a new contract.
 (A) from
 (B) to
 (C) when
 (D) until
 
-112. Ripley Power, Inc. has produced a new solar panel that is ------- more innovative than any other of its kind.
+112. Ripley Power, Inc. has produced a new solar panel that is ------- more innovative than any other of its
+     kind.
 (A) considerable
 (B) considerably
 (C) considering
 (D) considered
 
-113. The CEO of Neo Producers ------- the press that his company’s acquisition of Eastland Company has almost been
-finalized.
+113. The CEO of Neo Producers ------- the press that his company's acquisition of Eastland Company has almost
+     been finalized.
 (A) told
 (B) stated
 (C) spoke
 (D) mentioned
 
-114. All inquiries regarding the new accounting software will be answered ------- by the manager of the technical
-support team.
+114. All inquiries regarding the new accounting software will be ------- answered by the manager of the
+     technical support team.
 (A) currently
 (B) personally
 (C) smoothly
@@ -104,8 +107,8 @@ support team.
 (C) completing
 (D) completed
 
-116. Due to Ms. Reyes’ plan to retire in September, Dorsey Industries decided to recruit her ------- from inside the
-company.
+116. Due to Ms. Reyes' plan to retire in September, Dorsey Industries decided to recruit her ------- from
+     inside the company.
 (A) achievement
 (B) replacement
 (C) ceremony
@@ -123,7 +126,8 @@ company.
 (C) Whereas
 (D) Besides
 
-119. Special holiday bonuses will be given to the salespeople ------- sales figures exceeded their annual goals.
+119. Special holiday bonuses will be given to the salespeople ------- sales figures exceeded their annual
+     goals.
 (A) who
 (B) which
 (C) that
@@ -135,19 +139,20 @@ company.
 (C) dedicated
 (D) dependent
 
-121. BoBo Tech’s new tablet ------- highly profitable, so the company decided to continue producing it.
+121. BoBo Tech's new tablet ------- highly profitable, so the company decided to continue producing it.
 (A) proved
 (B) created
 (C) earned
 (D) applied
 
-122. Mr. Gates held training sessions for all of the sales floor associates ------- installing the new cash registers.
+122. Mr. Gates held training sessions for all of the sales floor associates ------- before installing the new
+     cash registers.
 (A) right
 (B) almost
 (C) often
 (D) more
 
-123. Longwood Seniors’ Community is well-known for having a ------- and safe neighborhood.
+123. Longwood Seniors' Community is well-known for having a ------- and safe neighborhood.
 (A) relaxation
 (B) relax
 (C) relaxed
@@ -159,23 +164,24 @@ company.
 (C) in order to
 (D) on behalf of
 
-125. Competition for employment at successful companies is strong, so job applicants should write impressive résumés.
+125. Chester Hall was ------- designed to accommodate a wide variety of musical performances.
+(A) punctually
+(B) intentionally
+(C) aggressively
+(D) enormously
+
+126. ------- for employment at successful companies is strong, so job applicants should write impressive
+     résumés.
 (A) Competitor
 (B) Compete
 (C) Competitive
 (D) Competition
 
-126. Board members gathered at the Middleton Chester Hall to decide ------- they should sell the company.
+127. Board members gathered at the Middleton branch to decide ------- they should sell the company.
 (A) whose
 (B) what
 (C) who
 (D) whether
-
-127. Chester Hall was ------- designed to accommodate a wide variety of musical performances.
-(A) punctually
-(B) intentionally
-(C) aggressively
-(D) enormously
 
 128. Rainbow Café is always crowded with tourists thanks to its ------- to the National History Museum.
 (A) navigation
@@ -183,141 +189,209 @@ company.
 (C) necessity
 (D) proximity
 
-129. Hirohito Robostars has announced that its new assembly robot will be ------- at the Tokyo Expo this summer.
+129. Hirohito Robostars has announced that its new assembly robot will be ------- at the Tokyo Expo this
+     summer.
 (A) decreased
 (B) referred
 (C) unveiled
 (D) urged
 
-130. Travis Barber, a sales team head, requested that he ------- one-on-one interviews with all new salespeople.
+130. Travis Barber, a sales team head, requested that he ------- one-on-one interviews with all new
+     salespeople.
 (A) conducted
 (B) conducts
 (C) conduct
 (D) will conduct
 
 PART 6
-Directions: Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four
-answer choices for each question are given below the text. Select the best answer to complete the text.
-Then mark the letter (A), (B), (C), or (D) on your answer sheet.
 
-131. I’d like to inform you about a ------- in our quarterly catalog.
+Directions: Read the texts that follow. A word, phrase, or sentence is missing in parts of each text. Four
+answer choices for each question are given below the text. Select the best answer to complete the text. Then
+mark the letter (A), (B), (C), or (D) on your answer sheet.
+
+Questions 131-134 refer to the following letter.
+
+Huiling Lee
+Pasir Pajang Road
+Singapore 619998
+
+Dear Ms. Lee,
+
+I'd like to inform you about a ------- (131) in our quarterly catalog. We have discontinued the CTR-60
+external hard drive, so it should not have been included. I have enclosed the updated copy of the catalog.
+------- (132). Your order for the CTR-60 has been canceled. If you place a new order ------- (133) the next
+two weeks, you will be eligible for free shipping due to our autumn sale, which runs until October 10. -------
+(134) that your order is received in time, we recommend placing it via our Web site, www.ophirelectronics.com.
+
+Sincerely,
+
+Ophir Electronics
+
+131.
 (A) misprint
 (B) collection
 (C) price
 (D) promotion
 
-132. We have discontinued the CTR-60 external hard drive, so it should not have been included. -------.
+132.
 (A) We have resolved the safety issue found in earlier versions.
 (B) These can be downloaded at no cost to the customer.
 (C) The hard drive can store more data than ever before.
 (D) It will show you exactly what we have available at this time.
 
-133. If you place a new order ------- the next two weeks, you will be eligible for free shipping.
+133.
 (A) thanks to
 (B) since
 (C) instead of
 (D) within
 
-134. ------- that your order is received in time, we recommend placing it via our Web site.
+134.
 (A) Ensured
 (B) To ensure
 (C) Ensures
 (D) Having ensured
 
-135. We have arranged for him to visit our company on May 22. Mr. Gupte ------- a number of strategies for maximizing
-social media for product promotion.
+Questions 135-138 refer to the following memo.
+
+To: All Romani Consulting staff
+From: Philip Shealey
+Date: May 4
+Re: Yamal Gupte
+
+Hello Everyone,
+
+Because so many people participated in the first two professional development skills events, we're pleased to
+bring you this ------- (135) workshop led by Yamal Gupte. We have arranged for him to visit our company on May
+22. Mr. Gupte ------- (136) a number of strategies for maximizing social media for product promotion. This is
+the only workshop that is available to all staff members. ------- (137). Mr. Gupte is a leading motivation
+speaker, so this is a fantastic opportunity to learn from him. Ms. Yates in the administration office is
+responsible for ------- (138) a participant list, so please talk to her to sign up.
+
+Thank you.
+
+135.
 (A) private
 (B) weekly
 (C) initial
 (D) recent
 
-136. Mr. Gupte ------- a number of strategies for maximizing social media for product promotion.
+136.
 (A) will introduce
 (B) introduced
 (C) will have introduced
 (D) has been introduced
 
-137. Mr. Gupte is a leading motivation speaker, so this is a fantastic opportunity to learn from him. -------.
+137.
 (A) For several years, Mr. Gupte operated a small Web site.
 (B) Each activity comes with its own handbook.
 (C) The others are for management-level employees only.
 (D) You probably have at least one social media account.
 
-138. Ms. Yates in the administration office is responsible for ------- a participant list.
+138.
 (A) who created
 (B) creates
 (C) having created
 (D) the creation of
 
-139. We have set a goal of ------- our contents in five different languages by the end of next year.
+Questions 139-142 refer to the following e-mail.
+
+To: Fang Jin <fangjin@grand-mail.net>
+From: Noah Cole <n.cole@hartway101.net>
+Date: September 16
+Subject: Freelance Project
+
+Dear Mr. Jin,
+
+I am the editor of a Web site that posts news from the cosmetics industry. We have set a goal of ------- (139)
+our contents in five different languages by the end of next year. Since performing English to Chinese
+translation is your ------- (140), I think you would be perfect for this project. If you're not working in the
+cosmetics industry, some of our articles may seem ------- (141) boring, but they are useful to many companies
+around the world. We have hundreds of articles that need to be translated. To see if we can work well
+together, I'd like to have you translate five articles at first. ------- (142). Please let me know your
+availability.
+
+Thank you!
+
+Noah Cole
+
+139.
 (A) offers
 (B) offering
 (C) offer
 (D) offered
 
-140. Since performing English to Chinese translation is your -------, I think you would be perfect for this project.
+140.
 (A) capacity
 (B) requirement
 (C) specialty
 (D) response
 
-141. If you’re not working in the cosmetics industry, some of our articles may seem ------- boring.
+141.
 (A) else
 (B) rather
 (C) soon
 (D) still
 
-142. To see if we can work well together, I’d like to have you translate five articles at first. -------.
+142.
 (A) If possible, the cosmetics should be shipped quickly.
 (B) Sadly, we were disappointed with the level of service.
 (C) These visitors can learn a lot from the provided information.
-(D) If this is successful, we’ll give you a full-time contract.
+(D) If this is successful, we'll give you a full-time contract.
 
-143. The road would provide an alternative to route 1-94. ------- the city is exploring ways to relieve this pressure
-without putting an unnecessary burden on taxpayers.
+Questions 143-146 refer to the following article.
+
+Relief for Commuters on the Horizon
+
+January 5—At a meeting held at City Hall yesterday, the Detroit Highway Association (DHA) announced plans to
+create a toll road to ease traffic congestion in the western part of the city. ------- (143). Commuters who
+use the current road often complain about the traffic backups, especially during rush hour. ------- (144), the
+city is exploring ways to relieve this pressure without putting an unnecessary burden on taxpayers. Work could
+begin on the new road as early as this summer. A committee has been set up to ------- (145) bids from
+contractors. A ------- (146) by committee members will be made on April 1.
+
+143.
 (A) The area has seen a decrease in population.
 (B) The city welcomes workers from all over the state.
-(C) The road would provide an alternative to route 1-94.
+(C) The road would provide an alternative to route I-94.
 (D) The DHA is pleased with the final result.
 
-144. Commuters who use the current road often complain about the traffic backups, especially during rush hour. -------
-the city is exploring ways to relieve this pressure.
+144.
 (A) In conclusion
 (B) As a result
 (C) In contrast
 (D) For instance
 
-145. A committee has been set up to ------- bids from contractors.
+145.
 (A) accept
 (B) insist
 (C) convince
 (D) launch
 
-146. A ------- by committee members will be made on April 1.
+146.
 (A) decided
 (B) decide
 (C) decision
 (D) decisive
 
 PART 7
-Directions: In this part you will read a selection of texts, such as magazine and newspaper articles,
-e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best
-answer for each question and mark the letter (A), (B), (C), or (D) on your answer sheet.
 
-Directions: In this part you will read a selection of texts, such as magazine and newspaper articles,
-e-mails, and instant messages. Each text or set of texts is followed by several questions. Select the best
-answer for each question and mark the letter (A), (B), (C), or (D) on your answer sheet.
+Directions: In this part you will read a selection of texts, such as magazine and newspaper articles, e-mails,
+and instant messages. Each text or set of texts is followed by several questions. Select the best answer for
+each question and mark the letter (A), (B), (C), or (D) on your answer sheet.
+
 Questions 147-148 refer to the following notice.
-Tony’s Steakhouse
-ENJOY AN APPETIZER ON THE HOUSE!
-After eating at any of Tony’s Steakhouse locations, go online to www.tonyssteak.com/
-survey to win a coupon for a FREE appetizer of your choice with the purchase of any
-meal!
-If you are placing a takeout order on the phone and want to apply an appetizer coupon
-to your bill, please be sure to mention it before coming to pick up your order to ensure
-that your total is accurate.
 
-147. What is indicated about Tony’s Steakhouse?
+Tony's Steakhouse
+
+ENJOY AN APPETIZER ON THE HOUSE!
+
+After eating at any of Tony's Steakhouse locations, go online to www.tonyssteak.com/survey to win a coupon for
+a FREE appetizer of your choice with the purchase of any meal!
+
+If you are placing a takeout order on the phone and want to apply an appetizer coupon to your bill, please be
+sure to mention it before coming to pick up your order to ensure that your total is accurate.
+
+147. What is indicated about Tony's Steakhouse?
 (A) It offers reward points to diners.
 (B) It has multiple locations.
 (C) It has a separate takeout menu.
@@ -330,15 +404,16 @@ that your total is accurate.
 (D) Use a pick-up counter
 
 Questions 149-150 refer to the following product review.
+
 Armor Shell
-Even though I’m not a professional photographer, I have enjoyed taking pictures of everyday
-moments with my high-end digital camera, DP-150. I do my best to handle it with care, but
-getting worn out and scratched is unavoidable in daily use. Sometimes it slips out of my hand and
-drops on the floor. That is why I tried the Armor Shell casing to protect my cam ra from cracking
-or breaking. Even though it has been bumped into walls and objects, there hav been no signs of
-damage since using Armor Shell. I recommend this product to everyone with a digital camera. If
-you are skeptical; it offers a 100% satisfaction policy. You can always return it for a full refund if
-you are not happy with it.
+
+Even though I'm not a professional photographer, I have enjoyed taking pictures of everyday moments with my
+high-end digital camera, DP-150. I do my best to handle it with care, but getting worn out and scratched is
+unavoidable in daily use. Sometimes it slips out of my hand and drops on the floor. That is why I tried the
+Armor Shell casing to protect my camera from cracking or breaking. Even though it has been bumped into walls
+and objects, there have been no signs of damage since using Armor Shell. I recommend this product to everyone
+with a digital camera. If you are skeptical, it offers a 100% satisfaction policy. You can always return it
+for a full refund if you are not happy with it.
 
 149. What product is reviewed?
 (A) An earphone set
@@ -346,42 +421,40 @@ you are not happy with it.
 (C) A battery charger
 (D) A camera case
 
-150. What is mentioned about the product? experts.
-(A) It received favorable reviews from industry
+150. What is mentioned about the product?
+(A) It received favorable reviews from industry experts.
 (B) It has a money-back guarantee.
 (C) It is lighter than other similar products.
 (D) It is heat and water resistant.
 
 Questions 151-152 refer to the following text message chain.
-Troy Whitlock
-10:11 A.M.
-The Getz Corporation representatives will be here this afternoon to present
-ideas for our spring ad campaign.
-Lian Zou
-10:12 A.M.
-That’s for our Angus Athletic line, right?
-Troy Whitlock
-10:14 A.M.
-Yes. Some of the product developers will be there. Are you going?
-Lian Zou
-10:15 A.M.
-Probably not. I was disappointed that the meeting is scheduled to take
-place in Conference Room C. That’s too small to include many people.
-Troy Whitlock
-It’s been changed.
-Lian Zou
-10:16 A.M.
-10:19 A.M.
-Ohl really? Where is it now?
-Troy Whitlock
-10:21 A.M.
-In the main conference room. The first presenter will be Carol Dodson
-at 1 P.M.
-Lian Zou
-10:22 A.M.
-Okay. In that case, I’ll be there as long as my manager says itß okay.
 
-151. At 10:16 A.M., what does Mr. Whitlock mean when he writes, “It’s been changed”?
+Troy Whitlock   10:11 A.M.
+The Getz Corporation representatives will be here this afternoon to present ideas for our spring ad campaign.
+
+Lian Zou   10:12 A.M.
+That's for our Angus Athletic line, right?
+
+Troy Whitlock   10:14 A.M.
+Yes. Some of the product developers will be there. Are you going?
+
+Lian Zou   10:15 A.M.
+Probably not. I was disappointed that the meeting is scheduled to take place in Conference Room C. That's too
+small to include many people.
+
+Troy Whitlock   10:16 A.M.
+It's been changed.
+
+Lian Zou   10:19 A.M.
+Oh, really? Where is it now?
+
+Troy Whitlock   10:21 A.M.
+In the main conference room. The first presenter will be Carol Dodson at 1 P.M.
+
+Lian Zou   10:22 A.M.
+Okay. In that case, I'll be there as long as my manager says it's okay.
+
+151. At 10:16 A.M., what does Mr. Whitlock mean when he writes, "It's been changed"?
 (A) A new policy was approved.
 (B) A meeting will start late.
 (C) Attendance is now mandatory.
@@ -390,23 +463,22 @@ Okay. In that case, I’ll be there as long as my manager says itß okay.
 152. Who most likely is Ms. Dodson?
 (A) A product developer
 (B) A Getz Corporation employee
-(C) Ms. Zou’s manager
+(C) Ms. Zou's manager
 (D) An Angus Athletic investor
 
 Questions 153-155 refer to the following notice.
+
 Upcoming Events
-Aurora Theater will be featuring a series of performances this summer from
-July 6 through August 30. Jackie Astor, who just took over as the theater’s
-head manager last month, announced that she wants to do something new
-this summer. Unlike previous years, this summer will solely feature solo artists.
-The move was praised by Nancy Short in her article in the May edition of
-Monthly Entertainment in Aurora. Some of the upcoming solo acts include
-Mario Torres doing stand-up comedy, Jillian Villa playing Mozart on the piano,
-and Hector Fray performing monologues based on Shakespeare’s original
-works. In Ms. Short’s May article, she mentioned, “It’s not every day you get to
-enjoy an outdoor concert solo by a recipient of a Golden Piano prize.” Anyone
-interested can find more details regarding the event on Aurora Theater’s Web
-site, www.auroratheater.com, or by picking up a pamphlet at the box office.
+
+Aurora Theater will be featuring a series of performances this summer from July 6 through August 30. Jackie
+Astor, who just took over as the theater's head manager last month, announced that she wants to do something
+new this summer. Unlike previous years, this summer will solely feature solo artists. The move was praised by
+Nancy Short in her article in the May edition of Monthly Entertainment in Aurora. Some of the upcoming solo
+acts include Mario Torres doing stand-up comedy, Jillian Villa playing Mozart on the piano, and Hector Fray
+performing monologues based on Shakespeare's original works. In Ms. Short's May article, she mentioned, "It's
+not every day you get to enjoy an outdoor concert solo by a recipient of a Golden Piano prize." Anyone
+interested can find more details regarding the event on Aurora Theater's Web site, www.auroratheater.com, or
+by picking up a pamphlet at the box office.
 
 153. What is mentioned about the theater?
 (A) Its stage is too small for large groups.
@@ -420,42 +492,35 @@ site, www.auroratheater.com, or by picking up a pamphlet at the box office.
 (C) A journalist
 (D) A director
 
-155. 290 BEPI 100081 1 RC Who has won an award?
+155. Who has won an award?
 (A) Hector Fray
 (B) Nancy Short
 (C) Mario Torres
 (D) Jillian Villa
 
 Questions 156-157 refer to the following contract form.
+
 Project Adjustment Details
-Contractor: Connie McCarthy - McCarthy Roofing & Siding — 444
-Hardenville, MO 65666
-Client: Gregory_ Houston — 4425 Court Street, Olivette, MO 63132
+
+Contractor: Connie McCarthy - McCarthy Roofing & Siding - 444 Bronson Road, Hardenville, MO 65666
+Client: Gregory Houston - 4425 Court Street, Olivette, MO 63132
 Begin On: 7 August
 Finish By: 16 August
-Bronson
-Road,
-This document specifies the adjustments made to the original contract signed
-28 July.
-Additional / Cancelled Work: Weatherproof paint will be used on the siding
-instead of regular paint as per request of Mr.
-Original Fee (Including Labor & Materials):
+
+This document specifies the adjustments made to the original contract signed on 28 July.
+
+Additional / Cancelled Work: Weatherproof paint will be used on the siding instead of regular paint as per
+request of Mr. Houston.
+Original Fee (Including Labor & Materials): $4,700
 Net Fee Change: $400
 Final Agreed Upon Cost: $5,100
-Other Notes: 10% ($510) is due on the start
-upon completion of the specified work.
-Houston.
-$4,700
-date. The remainder ($4,590)
-Client:
-Gregory Houston
-is
-on
-due
-I
-I
-Contractor: CQL!ßLmcCgrÉhg
-Connie McCarthy
+Other Notes: 10% ($510) is due on the start date. The remainder ($4,590) is due upon completion of the
+specified work.
+
+Contractor: Connie McCarthy
+            Connie McCarthy
+Client: Gregory Houston
+        Gregory Houston
 
 156. Why was the original contract altered?
 (A) A different material was selected.
@@ -470,24 +535,28 @@ Connie McCarthy
 (D) $5,100
 
 Questions 158-160 refer to the following e-mail.
+
 To: Lorna Parnell <lornaparnell@exactagencyteam.com>
 From: Asif Mustafi <asif.mustafi@miventerprises.net>
 Date: August 15
 Subject: Photos
+
 Dear Ms. Parnell,
-Thank you for letting me know about the watermark on the photos you downloaded from our collection
-for your advertising campaign. As you correctly pointed out, your photos should not have our watermark
-on them because you are a paid subscriber. It seems the problem stems from the fact that your
-assistant sent the purchase request from a personal e-mail account rather than from your business
-—[2]—. As we process thousands of requests for images each day, we use an automated
-account.
-system. The request was flagged as a “One-Time Request,” which contains a watermark so the image
-can’t be copied, when it should have been a “Paid Subscriber Request,” which is the full version for
-corporate use. I have updated the request on our system manually. —[31—
-In the future, as long as you process requests using the e-mail address registered on the system, you
-should have no further difficulties. Once again, please accept my apologies for any inconvenience
-caused.
+
+Thank you for letting me know about the watermark on the photos you downloaded from our collection for your
+advertising campaign. As you correctly pointed out, your photos should not have our watermark on them because
+you are a paid subscriber. —[1]—. It seems the problem stems from the fact that your assistant sent the
+purchase request from a personal e-mail account rather than from your business account. —[2]—. As we process
+thousands of requests for images each day, we use an automated system. The request was flagged as a "One-Time
+Request," which contains a watermark so the image can't be copied, when it should have been a "Paid Subscriber
+Request," which is the full version for corporate use. I have updated the request on our system manually.
+—[3]—.
+
+In the future, as long as you process requests using the e-mail address registered on the system, you should
+have no further difficulties. —[4]—. Once again, please accept my apologies for any inconvenience caused.
+
 Best regards,
+
 Asif Mustafi
 Customer Service Manager
 MIV Enterprises
@@ -504,29 +573,34 @@ MIV Enterprises
 (C) The system upgrade requirements
 (D) The preferred login method
 
-160. In which of the positions marked [1], [2], [3] and [4] does the following sentence best belong? “You should now be
-able to log in normally and download the correct version of the files you need.”
+160. In which of the positions marked [1], [2], [3] and [4] does the following sentence best belong?
+"You should now be able to log in normally and download the correct version of the files you need."
 (A) [1]
 (B) [2]
 (C) [3]
 (D) [4]
 
 Questions 161-164 refer to the following notice.
+
 Rational Running
-Rational Running is coming to Lewiston on Sunday, April 7! Find a local business that is
-willing to sponsor you to run in this fundraising event. The more people who run, the more
-will be raised!
-All of the money raised by Rational Running events is used to support local food drives. The
-proceeds from this event will go to the Lewiston Soup Kitchen. Volunteering to participate in
-this event as either a runner or an assistant coordinator also counts as community service time.
-See a Soup Kitchen representative to get a validation signature.
-The race will be held at Lewiston High School on its outdoor track. Anyone who lives nearby
-and is not participating in the event is encouraged to come and cheer on the runners.
-A check-in booth will be set up by the north side of the bleachers. The booth will also be
-selling memorabilia t-shirts. Also, volunteers will hand out flyers that feature the names of
-each runner and all of his or her sponsors.
-For more information about volunteering or making a donation to the Lewiston Soup Kitchen,
-please visit www.lewistonrationalrunning.org.
+
+Rational Running is coming to Lewiston on Sunday, April 7! Find a local business that is willing to sponsor
+you to run in this fundraising event. The more people who run, the more will be raised!
+
+All of the money raised by Rational Running events is used to support local food drives. The proceeds from
+this event will go to the Lewiston Soup Kitchen. Volunteering to participate in this event as either a runner
+or an assistant coordinator also counts as community service time. See a Soup Kitchen representative to get a
+validation signature.
+
+The race will be held at Lewiston High School on its outdoor track. Anyone who lives nearby and is not
+participating in the event is encouraged to come and cheer on the runners.
+
+A check-in booth will be set up by the north side of the bleachers. The booth will also be selling memorabilia
+t-shirts. Also, volunteers will hand out flyers that feature the names of each runner and all of his or her
+sponsors.
+
+For more information about volunteering or making a donation to the Lewiston Soup Kitchen, please visit
+www.lewistonrationalrunning.org.
 
 161. What is the main purpose of the notice?
 (A) To encourage people to exercise regularly
@@ -540,8 +614,8 @@ please visit www.lewistonrationalrunning.org.
 (C) An animal shelter
 (D) A farm
 
-163. What is mentioned about participating runners? participating.
-(A) They receive official recognition for
+163. What is mentioned about participating runners?
+(A) They receive official recognition for participating.
 (B) They are required to pay a registration fee.
 (C) They are expected to attend an orientation.
 (D) They will be given a free t-shirt.
@@ -553,22 +627,29 @@ please visit www.lewistonrationalrunning.org.
 (D) From a local newspaper
 
 Questions 165-167 refer to the following letter.
+
 Fitness Magazine
 PO Box 51854
 Denver, CO 80907
+
 3 September
+
 Jacquie Berman
 1872 Berry Street
 Colorado Springs, CO 80903
+
 Dear Ms. Berman,
-Congratulations on renewing your subscription to Fitness Magazine for another year! Your renewal
-also qualifies you for a free trial subscription to any other magazine run by our publisher. That’s
-two months longer than normal four-month trial periods. Enclosed you can find a full list of our
-publisher’s magazines.
-Now that you have been reading our magazine for a year, we would like to hear from you. Please fill
-out the survey on the back side of this page and return it to us. For your convenience, we included a
-pre-addressed postage-paid envelope so that you don’t have to go to the post office.
+
+Congratulations on renewing your subscription to Fitness Magazine for another year! Your renewal also
+qualifies you for a free trial subscription to any other magazine run by our publisher. That's two months
+longer than normal four-month trial periods. Enclosed you can find a full list of our publisher's magazines.
+
+Now that you have been reading our magazine for a year, we would like to hear from you. Please fill out the
+survey on the back side of this page and return it to us. For your convenience, we included a pre-addressed
+postage-paid envelope so that you don't have to go to the post office.
+
 Sincerely,
+
 Michael Boles
 Customer Service Representative
 
@@ -590,41 +671,40 @@ Customer Service Representative
 (C) Write a comment online
 (D) Update her contact information
 
-Questions 168-17 i refer to the following online chat discussion.
-John Bautista
-[9:54 A.M.]
-Satya Kamei
-[9:55 AM.]
-Kun Quan
-[9:56 A.M.]
-Maura Genovesi
-[9:57 A.M.]
-Satya Kamei
-[9:59 A.M.]
-John Bautista
-[10:01 A.M.]
-Kun Quan
-[10:02 A.M.]
-John Bautista
-[10:03 A.M.]
-Maura Genovesi
-[10:06 A.M.]
-Are there any questions you have before this afternoon’s planning meeting? I’m so
-pleased that Eunha Baek agreed to give a talk at our museum.
-Me too. I’ve read several of her studies in journals, and I’m looking forward to hearing
-more about her research. The Marshall Center agreed to let us rent the hall for half
-off the usual rate.
-That’s wonderful news!
-Yes, it is! I didn’t think they would go for it.
-Well, since it’s a weekday, they didn’t think they’d get a booking at the standard rate.
-Everything is coming together perfectly, isn’t it?
-Yes and no. I just found out that the Regional Music Association will hold a rock
-festival at Flynn Auditorium on the same night. People will be highly interested in that.
-That just means we need to promote our event more heavily. I can contact the editor
-of the Stoneybrook Times to see if we can get some free news coverage.
-Thank you! Let’s have Renee Abraham cater the refreshments again. She did a great
-job last time.
-Great idea. I’ll call her before our meeting to see if she is available.
+Questions 168-171 refer to the following online chat discussion.
+
+John Bautista [9:54 A.M.]
+Are there any questions you have before this afternoon's planning meeting? I'm so pleased that Eunha Baek
+agreed to give a talk at our museum.
+
+Satya Kamei [9:55 A.M.]
+Me too. I've read several of her studies in journals, and I'm looking forward to hearing more about her
+research. The Marshall Center agreed to let us rent the hall for half off the usual rate.
+
+Kun Quan [9:56 A.M.]
+That's wonderful news!
+
+Maura Genovesi [9:57 A.M.]
+Yes, it is! I didn't think they would go for it.
+
+Satya Kamei [9:59 A.M.]
+Well, since it's a weekday, they didn't think they'd get a booking at the standard rate. Everything is coming
+together perfectly, isn't it?
+
+John Bautista [10:01 A.M.]
+Yes and no. I just found out that the Regional Music Association will hold a rock festival at Flynn Auditorium
+on the same night. People will be highly interested in that.
+
+Kun Quan [10:02 A.M.]
+That just means we need to promote our event more heavily. I can contact the editor of the Stoneybrook Times
+to see if we can get some free news coverage.
+
+John Bautista [10:03 A.M.]
+Thank you! Let's have Renee Abraham cater the refreshments again. She did a great job last time.
+
+Maura Genovesi [10:06 A.M.]
+Great idea. I'll call her before our meeting to see if she is available.
+
 SEND
 
 168. What event are the participants in the discussion organizing?
@@ -633,14 +713,14 @@ SEND
 (C) An academic lecture
 (D) A museum grand opening
 
-169. At 9:57 A.M, what does Ms. Genovesi most likely mean when she writes, “I didn’t think they would go for •it”? event
-to be held, booked. someone else.
-(A) She did not think the city would allow the
-(B) She is surprised that a venue wasn’t
-(C) She thought a committee would elect
-(D) She doubted that a discount rate would be
+169. At 9:57 A.M, what does Ms. Genovesi most likely mean when she writes, "I didn't think they would go for
+     it"?
+(A) She did not think the city would allow the event to be held.
+(B) She is surprised that a venue wasn't booked.
+(C) She thought a committee would elect someone else.
+(D) She doubted that a discount rate would be given.
 
-170. given. 17.1. What does Mr. Bautista think will happen?
+170. What does Mr. Bautista think will happen?
 (A) A competing event will draw a lot of people.
 (B) A newspaper will be delivered early.
 (C) A crowd will be difficult to handle.
@@ -653,27 +733,28 @@ to be held, booked. someone else.
 (D) A musician
 
 Questions 172-175 refer to the following notice.
-NOTICE TO ALL HIGHTOWN LITHO CUSTOMERS:
-From October II to 14, the largest machine (DC 10506) at the Rockford branch
-will be out of service due to regular maintenance and upgrades being made by the
-manufacturer. These adjustments will help us to improve our turnaround time on large
-orders by up to 15%.—[1]—. However, this will mean that the following ser ices will
-be temporarily unavailable in Rockford during that. time: AO & A1 copies, banners (both
-cloth and vinyl), billboard posters, and plastic signage larger than A2. There will be no
-change to operations in Cedar Falls and Westerville, —[2]—
-We are still accepting print jobs for the above types, but they will all be processed at
-our Cedar Falls branch. Shipping charges usually apply when work is outsourced to
-another branch, but these will be waived during the maintenance work. —[3]—
-We expect normal service to resume in Rockford from October 15.—[4]—. Customers
-should speak to one of our representatives to see how this affects requested projects
-or e-mail our headquarters at customerservices@hightownlitho.com. Customers may
-also visit www.hightownlitho.com for more information.
-296 100081 1 RC
 
-172. What is the purpose of the notice? branch
+NOTICE TO ALL HIGHTOWN LITHO CUSTOMERS:
+
+From October 11 to 14, the largest machine (DC 10506) at the Rockford branch will be out of service due to
+regular maintenance and upgrades being made by the manufacturer. These adjustments will help us to improve our
+turnaround time on large orders by up to 15%. —[1]—. However, this will mean that the following services will
+be temporarily unavailable in Rockford during that time: A0 & A1 copies, banners (both cloth and vinyl),
+billboard posters, and plastic signage larger than A2. There will be no change to operations in Cedar Falls
+and Westerville. —[2]—.
+
+We are still accepting print jobs for the above types, but they will all be processed at our Cedar Falls
+branch. Shipping charges usually apply when work is outsourced to another branch, but these will be waived
+during the maintenance work. —[3]—.
+
+We expect normal service to resume in Rockford from October 15. —[4]—. Customers should speak to one of our
+representatives to see how this affects requested projects or e-mail our headquarters at
+customerservices@hightownlitho.com. Customers may also visit www.hightownlitho.com for more information.
+
+172. What is the purpose of the notice?
 (A) To announce a temporary store closure
 (B) To introduce a newly available service
-(C) To announce the opening of an additional
+(C) To announce the opening of an additional branch
 (D) To inform customers of reduced services
 
 173. What advantage does the company hope to gain?
@@ -688,71 +769,49 @@ also visit www.hightownlitho.com for more information.
 (C) At the Cedar Falls branch
 (D) At the Westerville branch
 
-175. In which of the positions marked [1], [3] and [4] does the following sentence best belong? “Please allow an
-additional day for deliveries in this case.”
+175. In which of the positions marked [1], [2], [3] and [4] does the following sentence best belong?
+"Please allow an additional day for deliveries in this case."
 (A) [1]
 (B) [2]
 (C) [3]
 (D) [4]
 
 Questions 176-180 refer to the following advertisement and e-mail.
+
 Pearl Beach Vacation Rentals
-Take a few days to escape from the stress of daily life and enjoy relaxing in a rental house
-located right on Pearl Beach! Choose from one Of the options below. Whether you’re coming
-With your family members or a group of friends, we have a place to match your needs, all with
-u
-1
-1
-1
-beachfront views.
-Rental Property
-Couple Suite
-Honeymoon Suite
-Family Retreat
-Party House
-Features
-1 Bedroom (2 guests)
-Buffet Passes
-1 Bedroom (2 guests)
-Room service on Request
-2 Bedrooms (up to 4 guests)
-Barbecue Pit
-3 Bedrooms (6 guests)
-Barbecue Pit
-Daily Rate ($)
-Although rooms can accommodate more than the suggested number of guests, there is a $20
-per person per night fee. Extra beds are available for extra costs. Food menus differ based on
-the season.
+
+Take a few days to escape from the stress of daily life and enjoy relaxing in a rental house located right on
+Pearl Beach! Choose from one of the options below. Whether you're coming with your family members or a group
+of friends, we have a place to match your needs, all with beachfront views.
+
+Rental Property | Features                                      | Daily Rate ($)
+Couple Suite    | 1 Bedroom (2 guests), Buffet Passes           | 140
+Honeymoon Suite | 1 Bedroom (2 guests), Room service on Request | 170
+Family Retreat  | 2 Bedrooms (up to 4 guests), Barbecue Pit     | 260
+Party House     | 3 Bedrooms (6 guests), Barbecue Pit           | 310
+
+Although rooms can accommodate more than the suggested number of guests, there is a $20 per person per night
+fee. Extra beds are available for extra costs. Food menus differ based on the season.
+
 *Any child under the age of 4 will be exempt from all extra fees.
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
+
 TO: Pearl Beach Vacation Rentals <custserv@pbvr.com>
 FROM: John Woodall <j.woodall@jmail.net>
 DATE: 8 March
 SUBJECT: Rental questions
-I plan on taking a trip with my wife and son this summer, and we are interested in spending a few
-days at one of your properties. We have stayed at other resorts run by your parent company, Global
-Resorts, and really enjoyed them. There are a few questions I have about your properties before I
-make a reservation, though. First, are we allowed to have an extra person in the room? Our son is
-only 2 years old and still sleeps in the same room with us. Also, we would prefer to have our meals
-in private in the guest room. Finally, I would like to know if the area your resort is located in has
-stores and restaurants to wander around at on foot or if your resort offers a shuttle bus service. I
-have a tight budget and want to save some money on transportation such as renting a car or taking
-a taxi.
+
+I plan on taking a trip with my wife and son this summer, and we are interested in spending a few days at one
+of your properties. We have stayed at other resorts run by your parent company, Global Resorts, and really
+enjoyed them. There are a few questions I have about your properties before I make a reservation, though.
+First, are we allowed to have an extra person in the room? Our son is only 2 years old and still sleeps in the
+same room with us. Also, we would prefer to have our meals in private in the guest room. Finally, I would like
+to know if the area your resort is located in has stores and restaurants to wander around at on foot or if
+your resort offers a shuttle bus service. I have a tight budget and want to save some money on transportation
+such as renting a car or taking a taxi.
+
 Thank you in advance.
+
 John Woodall
-298 100081 1 RO
 
 176. What feature do the properties of Pearl Beach Vacation Rentals have in common?
 (A) The number of bedrooms
@@ -770,11 +829,11 @@ John Woodall
 (A) It is a subsidiary company.
 (B) It normally has a wait list.
 (C) It has a famous kitchen staff.
-(D) It only operates during the summer,
+(D) It only operates during the summer.
 
 179. What is implied about Mr. Woodall?
 (A) He travels for business often.
-(B) He won’t pay for an extra bed.
+(B) He won't pay for an extra bed.
 (C) He prefers to cook meals himself.
 (D) He has been to Pearl Beach before.
 
@@ -785,25 +844,32 @@ John Woodall
 (D) He does not intend to rent a car.
 
 Questions 181-185 refer to the following flyer and online form.
+
 Bristow Cultural Museum
-Sign up for a membership at Bristow Cultural Museum to enjoy a variety of benefits. For a small
-monthly fee of $25, you can:
-- Receive a copy of the museum’s monthly newsletter
-- Receive daily “This Day In History” text messages
+
+Sign up for a membership at Bristow Cultural Museum to enjoy a variety of benefits. For a small monthly fee of
+$25, you can:
+
+- Receive a copy of the museum's monthly newsletter
+- Receive daily "This Day In History" text messages
 - Get early access to cultural event tickets, as well as $5 off any event ticket (Normally $20)
-- Enter museum exhibit areas for free (Normally $ 10)
-Cultural events such as theatrical or musical performances are held every weekend- Visit the
-museum’s Web site for a schedule of upcoming events. Weather permitting, events are held
-outdoors from April to September. All outdoor cultural events are provided to all museum visitors
-for free.
-+ www.bristowcu!turalmuseum.org/tickets
+- Enter museum exhibit areas for free (Normally $10)
+
+Cultural events such as theatrical or musical performances are held every weekend. Visit the museum's Web site
+for a schedule of upcoming events. Weather permitting, events are held outdoors from April to September. All
+outdoor cultural events are provided to all museum visitors for free.
+
+www.bristowculturalmuseum.org/tickets
+
 Bristow Cultural Museum
 Event Tickets
+
 Event Date: 7 February
 Event: Traditional Russian Dance
 Ticket Price: $15.00
 Number of Tickets: 2
 Total Cost: $30.00
+
 Personal Information
 Name: Elias Dorsey
 Address: 944 Ridge Drive, Bristow
@@ -811,14 +877,14 @@ Phone Number: 555-8592
 Card Type: Visa
 Name On Card: ELIAS DORSEY
 Card Number: xxxx-xxxx-xxxx-7021
-I agree to the terms of membership:
-Yes
+
+I agree to the terms of membership: Yes
 
 181. What is the main purpose of the flyer?
 (A) To advertise a performance
 (B) To introduce a new exhibition
 (C) To recruit qualified employees
-(D) To publipize a membership program
+(D) To publicize a membership program
 
 182. What is implied about Bristow Cultural Museum?
 (A) It has an outdoor stage.
@@ -832,93 +898,98 @@ Yes
 (C) Members get discounted tickets for them.
 (D) All of them are musical concerts.
 
-184. What is most likely true about Mr. Dorsey? Museum.
-(A) He is an employee of Bristow Cultural
+184. What is most likely true about Mr. Dorsey?
+(A) He is an employee of Bristow Cultural Museum.
 (B) He gets a discount when viewing exhibits.
 (C) He pays $25 every month.
 (D) He has recently been to Russia.
 
-185. What is suggested about the event Traditional Russian Dance? outdoors.
+185. What is suggested about the event Traditional Russian Dance?
 (A) Its tickets have been sold out.
-(B) It was originally scheduled to be held
+(B) It was originally scheduled to be held outdoors.
 (C) It will be held indoors.
 (D) All of the dancers are coming from Russia.
 
 Questions 186-190 refer to the following letters and invoice.
+
 Eastland Sports Memorabilia
 623 Stafford Road
 Eastland, TX 76448
+
 July 18
+
 To Whom It May Concern:
-I have been an avid collector of baseball cards and collectibles for approximately seven years. I was
-pleased to come across your shop recently while visiting some relatives in Eastland. I purchased several
-items at that time. However, when I got home and took a closer look at the items, I became concerned
-that one of them was fake. The signature on the baseball autographed by Alfonzo Deluca is quite different
-from those on the other signed posters and baseball cards that I have of him. Of course, if this is not his
-real signature on the ball, it is completely worthless to a collector like me. I would like you to look into
-this matter as soon as possible. I have enclosed a copy of the invoice for your convenience. I await your
-response.
+
+I have been an avid collector of baseball cards and collectibles for approximately seven years. I was pleased
+to come across your shop recently while visiting some relatives in Eastland. I purchased several items at that
+time. However, when I got home and took a closer look at the items, I became concerned that one of them was
+fake. The signature on the baseball autographed by Alfonzo Deluca is quite different from those on the other
+signed posters and baseball cards that I have of him. Of course, if this is not his real signature on the
+ball, it is completely worthless to a collector like me. I would like you to look into this matter as soon as
+possible. I have enclosed a copy of the invoice for your convenience. I await your response.
+
 Sincerely,
+
 Luis Sullivan
-CUSTOMER INVOICE EASTLAND SPORTS MEMORABILIA
-623 Stafford Road, Eastland, TX 76448 254-555-6211
-Date: June 29
-Item #
-Customer: Luis Sullivan
-Description
-Baseball display case (empty, wooden base, glass sides)
-Leather-bound baseball card binder (displays 9 cards/page)
-Wildcats Championship Baseball signed by Alfonzo Deluca
-Wildcats Stadium Home Plate (1994 season)
-Eagles batting practice jersey worn by Alex McManus (1999 season)
-Total
-Price
-$49.99
-$39.99
-$495.99
-$565.99
-$295.99
-$1,447.95
+
+CUSTOMER INVOICE • EASTLAND SPORTS MEMORABILIA
+623 Stafford Road, Eastland, TX 76448 • 254-555-6211
+
+Date: June 29   Customer: Luis Sullivan
+
+Item # | Description                                                         | Price
+1094   | Baseball display case (empty, wooden base, glass sides)             | $49.99
+1722   | Leather-bound baseball card binder (displays 9 cards/page)          | $39.99
+2948   | Wildcats Championship Baseball signed by Alfonzo Deluca             | $495.99
+2659   | Wildcats Stadium Home Plate (1994 season)                           | $565.99
+3029   | Eagles batting practice jersey worn by Alex McManus (1999 season)   | $295.99
+                                                                     Total | $1,447.95
+
 Do you have sports memorabilia or collectible items to sell? Call us today to get a quote.
-302 10001-11 1 RC
 
 Luis Sullivan
 3271 Troy Avenue
 Whitestone, NY 11357
+
 July 23
+
 Dear Mr. Sullivan,
-Regarding your most recent purchase from Eastland Sports Memorabilia, I can assure you that all of
-our items are certified by an independent agency, and the certificate for the item you mentioned is
-enclosed. For baseballs, sometimes the signature is slightly different because of the difficulty of
-writing on a rounded surface. If you still feel that the purchase is unsatisfactory, we would be happy
-to refund the full price. However, in this case I would recommend taking action quickly because we
-can only process returns within 45 days of the purchase date.
-No matter what you decide to do, I will send you an additional baseball display case for you to keep
-as our gift.
+
+Regarding your most recent purchase from Eastland Sports Memorabilia, I can assure you that all of our items
+are certified by an independent agency, and the certificate for the item you mentioned is enclosed. For
+baseballs, sometimes the signature is slightly different because of the difficulty of writing on a rounded
+surface. If you still feel that the purchase is unsatisfactory, we would be happy to refund the full price.
+However, in this case I would recommend taking action quickly because we can only process returns within 45
+days of the purchase date.
+
+No matter what you decide to do, I will send you an additional baseball display case for you to keep as our
+gift.
+
 Sincerely,
+
 William Mason
 
-186. What is the purpose of Mr. Sullivan’s letter? bill
+186. What is the purpose of Mr. Sullivan's letter?
 (A) To complain about a shipping problem
 (B) To report some broken merchandise
-(C) To request a refund for an overcharge on a
-(D) To question a product’s authenticity
+(C) To request a refund for an overcharge on a bill
+(D) To question a product's authenticity
 
-187. •187. Which item does Mr. Mason offer to refund?
+187. Which item does Mr. Mason offer to refund?
 (A) 1094
 (B) 2948
 (C) 2659
 (D) 3029
 
 188. What is implied about Eastland Sports Memorabilia?
-(A) It has a branch near Mr. Sullivan’s home.
+(A) It has a branch near Mr. Sullivan's home.
 (B) It offers an expedited shipping option.
 (C) It purchases used items from customers.
 (D) It has been open for about seven years.
 
-189. What is indicated by Mr. Mason? store.
+189. What is indicated by Mr. Mason?
 (A) A receipt should be included with a request.
-(B) Returns must be made in person at the
+(B) Returns must be made in person at the store.
 (C) The price of an item has recently changed.
 (D) A solution is available for a limited time.
 
@@ -929,48 +1000,55 @@ William Mason
 (D) $495.99
 
 Questions 191-195 refer to the following memo, e-mail, and article.
+
 To: All Balentine Labs Employees
 From: Saeko Nagao
 Re: Please read
+
 March 3
-A group of chemistry students from the Lavelle Institute is scheduled to visit our headquarters on
-Thursday, March 17. I want to make sure that you don’t forget our company regulations on visitors,
-the same ones discussed prior to the press event last month. Employees may answer general
-questions about the work duties and our existing products on the market. For the sake of company
-privacy, you are not to discuss any current projects. It is important that we keep our trade secrets
-secure. During the visiC, the site manager will give the students a tour, and then they will attend a
-question-and-answer session led by the director of the research department. Your cooperation is
-appreciated,
-From:
-Detes
-Subject:0
+
+A group of chemistry students from the Lavelle Institute is scheduled to visit our headquarters on Thursday,
+March 17. I want to make sure that you don't forget our company regulations on visitors, the same ones
+discussed prior to the press event last month. Employees may answer general questions about the work duties
+and our existing products on the market. For the sake of company privacy, you are not to discuss any current
+projects. It is important that we keep our trade secrets secure. During the visit, the site manager will give
+the students a tour, and then they will attend a question-and-answer session led by the director of the
+research department. Your cooperation is appreciated.
+
+E-mail
+To:       Saeko Nagao <saeko.negao@balentinelabs.com>
+From:     Karen Dupree <dupreek@lavelleinstitute.edu>
+Date:     March 10
+Subject:  Upcoming Visit
+
 Dear Ms. Nagao,
-Saeko Nagao <saeko.negao@balentinelabs.com>
-Karen Dupree <dupreek@lavelleinstitute.edu>
-March 10
-Upcoming Visit
+
 I regret to inform you that my class will not be able to visit your facility on the day we had planned.
-Unfortunately, there were some scheduling problems. We would still very much like to see your
-operations, if possible. We are available for any of the following: Tuesday, March 15 (9—noon), Friday,
-March 18 (2—5), or Saturday, March 19 (1—4). Please let me know if any of these time slots work with
-your schedule, and thank you for accommodating us.
+Unfortunately, there were some scheduling problems. We would still very much like to see your operations, if
+possible. We are available for any of the following: Tuesday, March 15 (9–noon), Friday, March 18 (2–5), or
+Saturday, March 19 (1–4). Please let me know if any of these time slots work with your schedule, and thank you
+for accommodating us.
+
 Warmest regards,
+
 Karen Dupree
 Instructor, Chemistry Department, Lavelle Institute
-304 100081 1 RC
 
-Lavelle Institute April Newsletter—Vol. 254
+Lavelle Institute April Newsletter–Vol. 254
+
 Students See Laboratory Jobs in Action
 By Corey Ramey
-A group of undergraduates from Lavelle Institute’s chemistry department, along with instructor Karen
-Dupree, visited Balentine Labs last month. They toured the facility, saw equipment demonstrations,
-and learned about the operations there. Even though it was a weekend, the facility was still as busy
-as ever, as it is open seven days a week to accommodate time-sensitive research. “l learned a great
-deal from the tour,” said second-year student Cynthia Lester.
-“We are particularly proud to show off our recently opened building extension,” said Mira Prakash
-as she responded to inquiries from the group at a special session following the tour. “Thanks to the
-new space, we are now running trials with patients right here at our headquarters. This is saving us a
-lot of time and hassle because we don’t need to try to find clinic space for this purpose.”
+
+A group of undergraduates from Lavelle Institute's chemistry department, along with instructor Karen Dupree,
+visited Balentine Labs last month. They toured the facility, saw equipment demonstrations, and learned about
+the operations there. Even though it was a weekend, the facility was still as busy as ever, as it is open
+seven days a week to accommodate time-sensitive research. "I learned a great deal from the tour," said
+second-year student Cynthia Lester.
+
+"We are particularly proud to show off our recently opened building extension," said Mira Prakash as she
+responded to inquiries from the group at a special session following the tour. "Thanks to the new space, we
+are now running trials with patients right here at our headquarters. This is saving us a lot of time and
+hassle because we don't need to try to find clinic space for this purpose."
 
 191. Why did Ms. Nagao send the memo?
 (A) To announce a regulation change
@@ -978,13 +1056,13 @@ lot of time and hassle because we don’t need to try to find clinic space for t
 (C) To remind employees of a policy
 (D) To introduce a job opportunity
 
-192. In the memo, the word “secure” in paragraph i , line 6, is closest in meaning to
+192. In the memo, the word "secure" in paragraph 1, line 6, is closest in meaning to
 (A) confident
 (B) closed
 (C) protected
 (D) fastened
 
-193. When did Ms. Dupree’s group most likely visit Balentine Labs?
+193. When did Ms. Dupree's group most likely visit Balentine Labs?
 (A) March 15
 (B) March 17
 (C) March 18
@@ -996,56 +1074,61 @@ lot of time and hassle because we don’t need to try to find clinic space for t
 (C) She is the head of a department.
 (D) She is planning another tour soon.
 
-195. What is suggested about Balentine Labs? for the first time. graduates. research.
-(A) It is conducting on-site trials with patients
-(B) It exclusively hires Lavelle Institute
-(C) It has difficulty recruiting patients for its
+195. What is suggested about Balentine Labs?
+(A) It is conducting on-site trials with patients for the first time.
+(B) It exclusively hires Lavelle Institute graduates.
+(C) It has difficulty recruiting patients for its research.
 (D) It runs a free clinic to provide medical care.
 
 Questions 196-200 refer to the following advertisement, form, and e-mail.
-Morris Fabrics
-Don’t replace your old furniture, Instead, why not have the worn fabric replaced
-by our skilled technicians at a fraction of the cost of buying new? Here at
-Morris Fabrics, we have been upholstering furniture with only the finest-quality
-materials for nearly twenty years. Our staff members are trained and managed
-to the highest standards, and we have an experienced crew that concentrates
-solely on working with chairs and sofas that are over one hundred years old.
-For orders of five or more similar items, we will be offering a discount of 20%
-until the end of September. This is perfect for hotels and offices. Contact us at
-(302) 555-9898 or visit www.morrisfabrics.com for more information.
-Work Order #3299
-Employee: Holly Weston #145
-Completion due: September 25
-Customer name: David Greaves
-Date: September 23
-Scheduled delivery date: September 26
-Details: 6 Mahogany Georgian-style chairs. Each to be stripped of all seating fabric.
-Replacement fabric Burgundy Felt (#13437B) to be applied using standard pinning. Ensure
-double seam on the underside. Repolish worn areas on front bar and arms. Check for loose
-crossbars on legs. Apply transparent adhesive, if required.
 
 Morris Fabrics
-From,
-David Greaves <david.greaves@localmail.net>
-IDaté
-September 28
-’tSUbjecti*ß Additional request
+
+Don't replace your old furniture. Instead, why not have the worn fabric replaced by our skilled technicians at
+a fraction of the cost of buying new? Here at Morris Fabrics, we have been upholstering furniture with only
+the finest-quality materials for nearly twenty years. Our staff members are trained and managed to the highest
+standards, and we have an experienced crew that concentrates solely on working with chairs and sofas that are
+over one hundred years old.
+
+For orders of five or more similar items, we will be offering a discount of 20% until the end of September.
+This is perfect for hotels and offices. Contact us at (302) 555-9898 or visit www.morrisfabrics.com for more
+information.
+
+Work Order #3299
+
+Employee: Holly Weston #145                Date: September 23
+Completion due: September 25               Scheduled delivery date: September 26
+Customer name: David Greaves
+
+Details: 6 Mahogany Georgian-style chairs. Each to be stripped of all seating fabric. Replacement fabric
+Burgundy Felt (#13437B) to be applied using standard pinning. Ensure double seam on the underside. Re-polish
+worn areas on front bar and arms. Check for loose crossbars on legs. Apply transparent adhesive, if required.
+
+To       Morris Fabrics <customerservices@morrisfabrics.com>
+From     David Greaves <david.greaves@localmail.net>
+Date     September 28
+Subject  Additional request
+
 To Whom It May Concern:
-I was extremely pleased with the quality of work on my most recently order, and I was pleasantly surprised
-to receive my chairs a day earlier than scheduled. The work done on them is fantastic, especially considering
-the price. Having had the chance to look at the chairs in place in my entrance hall, I now realize that the new
-covering does not go with the curtains I currently have. I was wondering if you sell fabric. If I could get
-an additional 36 yards of the same fabric, I could have curtains made that would be exactly the same as the
+
+I was extremely pleased with the quality of work on my most recently order, and I was pleasantly surprised to
+receive my chairs a day earlier than scheduled. The work done on them is fantastic, especially considering the
+price. Having had the chance to look at the chairs in place in my entrance hall, I now realize that the new
+covering does not go with the curtains I currently have. I was wondering if you sell fabric. If I could get an
+additional 36 yards of the same fabric, I could have curtains made that would be exactly the same as the
 chairs.
-Please e-mail me back to arrange a time for me to come in and look at the fabric again, if it’s available, as
+
+Please e-mail me back to arrange a time for me to come in and look at the fabric again, if it's available, as
 well as some other complementary options.
+
 Yours sincerely,
+
 David Greaves
 
-196. What is suggested about Morris Fabrics? online. pieces.
-(A) It has a photo gallery of finished projects
+196. What is suggested about Morris Fabrics?
+(A) It has a photo gallery of finished projects online.
 (B) It accepts used furniture for recycling.
-(C) It has a team that specializes in antique
+(C) It has a team that specializes in antique pieces.
 (D) It has recently changed ownership.
 
 197. What is true about Mr. Greaves?
@@ -1060,7 +1143,7 @@ David Greaves
 (C) Recommend some product styles
 (D) Put some curtains on reserve
 
-199. In the e-mail, the phrase “go with” in paragraph 1, line 4, is closest in meaning to
+199. In the e-mail, the phrase "go with" in paragraph 1, line 4, is closest in meaning to
 (A) provide
 (B) match
 (C) accept
@@ -1071,32 +1154,26 @@ David Greaves
 (B) On September 25
 (C) On September 26
 (D) On September 27
-Stop! This is the end of the test. If you finish before time is called,
-you may go back to Part 5, 6, and 7 and check your work.
-TEST 10 307
-
-Stop! This is the end of the test. If you finish before time is called,
-you may go back to Part 5, 6, and 7 and check your work.
 
 ANSWER KEY
 
-  101 (B)    102 (D)    103 (A)    104 (C)    105 (C)
-  106 (A)    107 (D)    108 (B)    109 (A)    110 (D)
-  111 (C)    112 (B)    113 (A)    114 (B)    115 (C)
-  116 (B)    117 (C)    118 (A)    119 (D)    120 (B)
-  121 (A)    122 (A)    123 (D)    124 (C)    125 (B)
-  126 (D)    127 (D)    128 (D)    129 (C)    130 (C)
-  131 (A)    132 (D)    133 (D)    134 (B)    135 (A)
-  136 (A)    137 (C)    138 (D)    139 (B)    140 (C)
-  141 (B)    142 (D)    143 (C)    144 (B)    145 (A)
-  146 (C)    147 (B)    148 (A)    149 (D)    150 (B)
-  151 (D)    152 (B)    153 (B)    154 (C)    155 (D)
-  156 (A)    157 (B)    158 (B)    159 (C)    160 (C)
-  161 (C)    162 (B)    163 (A)    164 (C)    165 (C)
-  166 (B)    167 (B)    168 (C)    169 (D)    170 (A)
-  171 (C)    172 (D)    173 (A)    174 (C)    175 (C)
-  176 (B)    177 (B)    178 (A)    179 (B)    180 (D)
-  181 (D)    182 (A)    183 (D)    184 (C)    185 (C)
-  186 (D)    187 (B)    188 (C)    189 (D)    190 (B)
-  191 (C)    192 (C)    193 (D)    194 (C)    195 (A)
-  196 (C)    197 (B)    198 (B)    199 (B)    200 (B)
+101 (B)   102 (D)   103 (A)   104 (C)   105 (C)
+106 (A)   107 (D)   108 (B)   109 (A)   110 (D)
+111 (C)   112 (B)   113 (A)   114 (B)   115 (C)
+116 (B)   117 (C)   118 (A)   119 (D)   120 (B)
+121 (A)   122 (A)   123 (D)   124 (C)   125 (B)
+126 (D)   127 (D)   128 (D)   129 (C)   130 (C)
+131 (A)   132 (D)   133 (D)   134 (B)   135 (A)
+136 (A)   137 (C)   138 (D)   139 (B)   140 (C)
+141 (B)   142 (D)   143 (C)   144 (B)   145 (A)
+146 (C)   147 (B)   148 (A)   149 (D)   150 (B)
+151 (D)   152 (B)   153 (B)   154 (C)   155 (D)
+156 (A)   157 (B)   158 (B)   159 (C)   160 (C)
+161 (C)   162 (B)   163 (A)   164 (C)   165 (C)
+166 (B)   167 (B)   168 (C)   169 (D)   170 (A)
+171 (C)   172 (D)   173 (A)   174 (C)   175 (C)
+176 (B)   177 (B)   178 (A)   179 (B)   180 (D)
+181 (D)   182 (A)   183 (D)   184 (C)   185 (C)
+186 (D)   187 (B)   188 (C)   189 (D)   190 (B)
+191 (C)   192 (C)   193 (D)   194 (C)   195 (A)
+196 (C)   197 (B)   198 (B)   199 (B)   200 (B)
